@@ -7,11 +7,10 @@ BookToC: false
 
 {{< figure caption="Lasers in competition in Portugal" src="images/laser-solo.jpg" >}}
 
-[Where do I stand?]({{< relref "/docs/annexes/self-evaluation" >}}) · [Plan a sail]({{< relref "/docs/annexes/passage" >}})
-
-## Practice and mock assessments
-
-{{< workshops >}}
+{{< wrapper "home_menu" >}}
+    {{< button_link title="Where do I stand?" relref="/docs/annexes/self-evaluation" class="book-btn" >}}
+    {{< button_link title="Plan a sail" relref="/docs/annexes/passage" class="book-btn" >}}
+{{< /wrapper >}}
 
 ## Lessons
 {{< wrapper "home_menu" >}}
@@ -24,6 +23,10 @@ BookToC: false
     {{< button_link title="🗺 Buoyage and charts" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
     {{< button_link title="🏁 Regatta" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
+
+## Practice and mock assessments
+
+{{< workshops >}}
 
 This theoretical course is inspired by Antoine Rogues' work for the [ex level 5 ffv in catamaran](http://glenans.arogues.org/niveau5.pdf).
 
