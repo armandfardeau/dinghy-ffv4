@@ -11,16 +11,16 @@
   <ul>
     <li class="flex align-center">
       <img src="{{ "svg/translate.svg" | relURL }}" class="book-icon" alt="Languages" />
-      {{ $.Site.Language.LanguageName }}
+      {{ $.Site.Language.Label }}
     </li> 
   </ul>
 
   <ul class="book-languages-list">
-    {{ range .Site.Languages }}{{ with index $translations .Lang }}
+    {{ range hugo.Sites }}{{ with index $translations .Language.Lang }}
     <li class="{{ if (eq $.Site.Language .Language) }}active{{ end }}">
       <a href="{{ .Permalink }}" class="flex align-center">
         <img src="{{ "svg/translate.svg" | relURL }}" class="book-icon" alt="Languages" />
-        {{ .Language.LanguageName }}
+        {{ .Language.Label }}
       </a>
     </li>
     {{ end }}{{ end }}

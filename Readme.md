@@ -5,8 +5,10 @@ This project is done with Hugo cms and aims to help prepare the passage of level
 
 # Local development:
 ```bash
-docker-compose up
+docker compose up --build
 ```
-then visit `http://localhost:1313/dinghy-ffv4/`
+Then visit `http://localhost:1313/dinghy-ffv4/`
 
-`main` branch is deployed automatically
+For local Markdown linting, use the Ruby version in `.ruby-version` and run `bundle install`.
+
+The `main` branch is deployed automatically

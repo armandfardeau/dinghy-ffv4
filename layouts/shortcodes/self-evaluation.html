@@ -1,6 +1,6 @@
 {{- $seJS := resources.Get "self-evaluation.js" | resources.ExecuteAsTemplate "self-evaluation.js" . | resources.Minify | resources.Fingerprint }}
 <script defer src="{{ $seJS.RelPermalink }}" integrity="{{ $seJS.Data.Integrity }}"></script>
-{{- $se := resources.Get "self-evaluation.scss" | resources.ExecuteAsTemplate "self-evaluation.scss" . | resources.ToCSS | resources.Minify | resources.Fingerprint }}
+{{- $se := resources.Get "self-evaluation.scss" | resources.ExecuteAsTemplate "self-evaluation.scss" . | css.Sass | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $se.RelPermalink }}" integrity="{{ $se.Data.Integrity }}">
 
 <div class="self-evaluator">
