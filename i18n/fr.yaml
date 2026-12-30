@@ -231,8 +231,6 @@
 - id: level_7_section_3_subsection_1_item_1_title
   translation: "Connaître les règles d’accès et de préservation des sites naturels."
 - id: level_7_section_3_subsection_2_item_1_title
-  translation: "Choisir une zone de navigation en fonction des dangers et des"
-- id: level_7_section_3_subsection_2_item_1_title
   translation: "Choisir une zone de navigation en fonction des dangers et des informations météo disponibles permettant un retour facile y compris en cas de détérioration des conditions."
 - id: level_7_section_3_subsection_2_item_2_title
   translation: "Savoir se situer sur le plan d’eau."
@@ -241,9 +239,7 @@
 - id: level_8_section_1_subsection_1_item_1_title
   translation: "Coordonner les actions de barre-écoute déplacement pour optimiser la vitesse"
 - id: level_8_section_1_subsection_1_item_2_title
-  translation: "Adapter constamment les réglages et la conduite en fonction de"
-- id: level_8_section_1_subsection_2_item_1_title
-  translation: "l’allure et des variations de vent et de mer, pour optimiser la vitesse."
+  translation: "Adapter constamment les réglages et la conduite en fonction de l’allure et des variations de vent et de mer, pour optimiser la vitesse."
 - id: level_8_section_1_subsection_2_item_1_title
   translation: "Coordonner les actions de barre-écoute-déplacement, pour optimiser le gain au vent ou le gain sous le vent."
 - id: level_8_section_1_subsection_3_item_1_title

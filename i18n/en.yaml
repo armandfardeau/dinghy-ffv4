@@ -231,8 +231,6 @@
 - id: level_7_section_3_subsection_1_item_1_title
   translation: "Know the rules of access and preservation of natural sites."
 - id: level_7_section_3_subsection_2_item_1_title
-  translation: "Choose a navigation area according to the dangers and the"
-- id: level_7_section_3_subsection_2_item_1_title
   translation: "Choose a navigation area according to the dangers and the available weather information allowing an easy return even in case of deteriorating conditions."
 - id: level_7_section_3_subsection_2_item_2_title
   translation: "Knowing where you are on the water."
@@ -241,9 +239,7 @@
 - id: level_8_section_1_subsection_1_item_1_title
   translation: "Coordinate the actions of bar-listening movement to optimize the speed"
 - id: level_8_section_1_subsection_1_item_2_title
-  translation: "Constantly adapt the settings and conduct according to"
-- id: level_8_section_1_subsection_2_item_1_title
-  translation: "the pace and variations in wind and sea, to optimize the speed."
+  translation: "Continuously adjust sail trim and steering to the point of sail and changing wind and sea conditions to maximize speed."
 - id: level_8_section_1_subsection_2_item_1_title
   translation: "Coordinate helm-listening-moving actions, to optimize windward or leeward gain."
 - id: level_8_section_1_subsection_3_item_1_title
