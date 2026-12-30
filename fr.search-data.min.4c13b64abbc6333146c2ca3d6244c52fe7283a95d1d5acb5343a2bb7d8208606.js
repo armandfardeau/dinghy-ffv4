@@ -618,4 +618,21 @@ OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
 Those-icons
 Ludomił Sawicki
 `}),e.add({id:54,href:"/dinghy-ffv4/docs/",title:"Cours de voile légère",section:"Cours théorique Niveau 4 FFV",content:`Retrouvez les cours de dériveur par thème, de la météo à la régate, et préparez votre prochaine sortie.
-Météo Vents Mécanique du dériveur Réglages Manœuvres Marées Balisage et carte Régate Auto-évaluation Préparer une sortie `})})()
+Météo Vents Mécanique du dériveur Réglages Manœuvres Marées Balisage et carte Régate Auto-évaluation Préparer une sortie `}),e.add({id:55,href:"/dinghy-ffv4/docs/annexes/glossary/",title:"Lexique de la voile légère",section:"Cours de voile légère",content:`Retrouvez les termes du dériveur et ouvrez chaque définition pour accéder au cours illustré.
+Abattre — Éloigner l’avant du bateau de la direction d’où vient le vent.
+Brise de mer — Vent local qui souffle de la mer vers la terre lorsque la terre se réchauffe plus vite que l’eau.
+Dessalage — Chavirage du dériveur. Le redresser s’appelle le ressalage.
+Empannage — Changement d’amure au cours duquel l’arrière du bateau passe dans le lit du vent.
+Écoute — Bout qui sert à régler une voile. On borde en le tirant et on choque en le relâchant.
+Gîte — Inclinaison latérale du bateau, notamment sous l’effet du vent dans les voiles.
+Heure-marée — Sixième de la durée entre deux marées extrêmes successives. Elle ne dure pas toujours 60 minutes.
+Isobare — Ligne qui relie les points de même pression atmosphérique sur une carte.
+Layline — Ligne depuis laquelle on peut rejoindre la marque au près sans virer à nouveau si les conditions restent stables.
+Lofer — Rapprocher l’avant du bateau de la direction d’où vient le vent.
+Marnage — Différence de hauteur d’eau entre une pleine mer et une basse mer consécutives.
+Molle — Baisse passagère de la force du vent.
+Régate — Compétition à la voile qui peut comporter plusieurs courses.
+Risée — Renforcement passager du vent, parfois visible sous forme de rides plus sombres à la surface.
+Vent apparent — Vent perçu à bord, qui dépend aussi de la vitesse et du cap du bateau.
+Virement de bord — Changement d’amure au cours duquel l’avant du bateau passe face au vent.
+`})})()

@@ -577,5 +577,22 @@ OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
 `}),e.add({id:52,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
-`}),e.add({id:54,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
+`}),e.add({id:54,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
+Apparent wind — The wind felt on board, which also depends on the boat’s speed and heading.
+Bear away — Turn the bow away from the wind.
+Capsize — The dinghy overturns. Bringing it upright again is called righting.
+Gust — A short increase in wind speed, sometimes visible as darker ripples on the water.
+Gybe — A change of tack in which the stern passes through the wind.
+Head up — Turn the bow towards the wind.
+Heel — The sideways tilt of a boat, for example under wind pressure on the sails.
+Isobar — A line connecting points of equal air pressure on a chart.
+Layline — A line from which a boat can fetch the windward mark without another tack if conditions hold.
+Lull — A temporary drop in wind speed.
+Regatta — A sailing competition that may include several races.
+Sea breeze — A local wind blowing onshore as land heats more quickly than water.
+Sheet — A line used to trim a sail. Pull it in to sheet in and let it out to ease.
+Tack — A change of tack in which the bow passes through the wind.
+Tidal hour — One sixth of the interval between successive high and low waters. It may differ from 60 minutes.
+Tidal range — The difference in water height between consecutive high and low tides.
+`}),e.add({id:55,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
 Weather Wind Dinghy mechanics Sail trim Manoeuvres Tides Buoyage and charts Racing Self-evaluation Plan a sail `})})()
