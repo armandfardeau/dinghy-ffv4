@@ -1,4 +1,4 @@
-{{- $workshops := sort (where .Site.RegularPages "Params.practice" "gt" 0) "Params.practice" -}}
+{{- $workshops := partial "docs/workshops.html" .Site -}}
 {{- if eq (.Get 0) "sidebar" -}}
 <ul>
   {{ range $workshops }}
@@ -6,7 +6,7 @@
   {{ end }}
 </ul>
 {{- else -}}
-<div class="home_menu">
+<div class="home_menu" id="workshops">
   {{ range $workshops }}
     <a class="book-btn" href="{{ .RelPermalink }}">{{ .Title }}</a>
   {{ end }}
