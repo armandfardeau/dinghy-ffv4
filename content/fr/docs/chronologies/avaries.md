@@ -24,10 +24,10 @@ Comptez les personnes et regardez où le vent et le courant vous poussent. Si un
 
 Pour une courte distance abritée, vérifiez si la pagaie permet vraiment de progresser. Pour un remorquage, convenez avec le pilote du point de traction prévu sur le support, du signal d’arrêt et de la procédure de largage. Maintenez mains et pieds hors des boucles, surveillez les à-coups et signalez immédiatement tout problème. Répétez d’abord à terre sans charge.
 
-**Le stick casse à 100 m de la cale. La barre est intacte. Que vérifiez-vous avant de décider si vous pouvez rejoindre la cale sans assistance ?**
+**Le stick casse. La barre et le safran sont intacts. Comment continuez-vous à diriger le bateau ?**
 
 {{< details title="Correction" >}}
-En eau libre, vérifiez que vous pouvez tenir la barre directement sans déséquilibrer le bateau, changer de cap et ralentir. Observez où le vent et le courant vous poussent et si d’autres bateaux manœuvrent devant la cale. Si vous ne pouvez pas interrompre l’approche en cas d’obstacle, demandez de l’aide.
+Rapprochez-vous de la barre pour la tenir directement en main. Adaptez votre position pour garder le bateau à plat. Le stick ne sert qu’à prolonger la barre pour pouvoir la manœuvrer à distance.
 {{< /details >}}
 
 **Après une avarie, votre bateau dérive droit vers la côte, située à 0,2 mille nautique sous le vent. À une vitesse constante de 1 nœud, dans combien de minutes atteindrez-vous la côte ?**
