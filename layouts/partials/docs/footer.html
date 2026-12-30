@@ -15,7 +15,7 @@
 
     {{ if and .File .Site.Params.BookRepo .Site.Params.BookEditPath }}
     <div>
-        <a class="flex align-center" href="{{ .Site.Params.BookRepo }}/{{ .Site.Params.BookEditPath }}/{{ .Site.Params.contentDir }}/{{ replace .File.Path "\\" "/" }}" target="_blank" rel="noopener">
+        <a class="flex align-center" href="{{ .Site.Params.BookRepo }}/{{ .Site.Params.BookEditPath }}/content/{{ .Language.Lang }}/{{ replace .File.Path "\\" "/" }}" target="_blank" rel="noopener">
         <img src="{{ "svg/edit.svg" | relURL }}" class="book-icon" alt="Edit" />
         <span>{{ i18n "Edit this page" }}</span>
         </a>
@@ -23,8 +23,10 @@
     {{ end }}
 
     {{ if and .File .Site.Params.BookRepo .Site.Params.BookIssuePath }}
+    {{ $title := i18n "issue_title" . }}
+    {{ $body := i18n "issue_body" . }}
     <div>
-        <a class="flex align-center" href="{{ .Site.Params.BookRepo }}/{{ .Site.Params.BookIssuePath }}" target="_blank" rel="noopener">
+        <a class="flex align-center" href="{{ .Site.Params.BookRepo }}/{{ .Site.Params.BookIssuePath }}?title={{ $title }}&amp;body={{ $body }}" target="_blank" rel="noopener">
         <img src="{{ "svg/issue.svg" | relURL }}" class="book-icon" alt="Issue" />
         <span>{{ i18n "Add an issue" }}</span>
         </a>
