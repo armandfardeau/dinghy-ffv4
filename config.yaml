@@ -4,7 +4,9 @@ baseURL: https://armandfardeau.github.io/dinghy-ffv4/
 title: Dériveur - FFV4
 theme: book
 defaultContentLanguage: fr
-googleAnalytics: "UA-49235758-5"
+services:
+  googleAnalytics:
+    id: "UA-49235758-5"
 
 # Book configuration
 disablePathToLower: true
@@ -24,12 +26,12 @@ markup:
 # And https://gohugo.io/content-management/multilingual/#translation-by-content-directory
 languages:
   fr:
-    languageName: Français
+    label: Français
     contentDir: content/fr
     weight: 1
   en:
     title: Dinghy - FFV4
-    languageName: English
+    label: English
     contentDir: content/en
     weight: 1
 
