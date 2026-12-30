@@ -52,17 +52,11 @@ It is noted vv.
 Apparent wind Wind that is felt in the face on a moving boat. It is the sum of the wind speed and the surface wind.
 It is noted va.
 Wind behavior # Wind that gives Change in wind direction favorable to the sailboat. Wind that refuses Change in wind direction unfavorable to the sailboat `}),e.add({id:4,href:"/dinghy-ffv4/en/docs/chronologies/",title:"🔂 Chronologies",section:"Dinghy sailing lessons",content:`Calling for help and planning a safe return
-The cape # To stop at the cape with a laser, you must:
-Position the boat between beam and close hauled ease the sail all the way down Trim the boom vang Take up the tack fully Reversing # Going astern in a laser is relatively simple, just push the boom against the wind and steer in the opposite direction. Be careful, the helm tends to go all the way to one side or the other, you have to be gentle to avoid pivoting to the crosswind.
-Beach start # A beach start is always optional. In certain sea conditions, it is important to minimize arrivals and therefore not return because of an oversight. So, before leaving, check the condition of the boat and its crew/rider:
-Weather and tide: analyzed Boat correctly rigged, cunningham shocked, boom vang shocked. Clear listening Tightened cork(s) Crew/Steward: properly dressed, lifejacket tight. Departure paths: thoughtful (often one edge is more profitable than another) Once these actions are verified:
-launch the boat, as upwind as possible. In the event of an important shore-break, the waves will predominate over the boat&rsquo;s orientation. Hold the boat by the bow, avoiding that the boat touches the bottom again, or tie it up. Raise the boat. Start: Depending on wind direction, make a reverse start. Move far enough away before stopping the backstroke. If the start is not made in reverse, avoid at all costs to start downwind. The helmsman controls the trajectory and takes care of the collision avoidance. You must therefore look ahead! Do not accelerate too fast (getting too close to the beach can make the situation tricky).
-Beach arrival # A beach arrival must be prepared before starting. Depending on the sea and/or wind conditions, this maneuver can become difficult. The goal is to have the boat as upwind as possible.
-Beware of other boats and bathers.
-It is advisable to raise the rudder (horizontally to keep the direction) and raise the daggerboard as much as possible (boom vang down, so that the boom does not block if the boat is tacking). As soon as possible, it will be necessary to remove it completely.
-In case of sea wind # Arriving downwind: Untie the figure eight knot at the end of the boom. Let the sail go downwind. Coming in astern: Get as close as possible and luff the windward end. If the wind is not quite perpendicular to the beach, visualize the trajectory in order to start the reverse at the right place. If the wind is onshore # Get to the right point. Be careful, the wind will often become almost zero near the beach.
-Wind parallel to the beach # Arrive at a slow speed and luff gradually to reach the beach as close to the wind as possible.
+Heaving to and sailing backwards # Practise slowing down in open water under supervision. Check drift against a landmark. When moving astern the rudder responds in reverse and may swing suddenly. Keep movements small and check behind you.
+Launching and landing # Check rig, drain plug, personal kit, sheets and a route clear of swimming areas. Arrange shore help for the trolley. Keep control of the boat.
+Choose an approach point and an escape route. Slow down while retaining steerage. Adjust foils for depth and boat design with your instructor. Keep the intended mainsheet arrangement.
 Breaking waves on the beach # Watch several sets before committing. If waves close out the landing area or exceed your skills, keep sea room, use your agreed alternative if accessible and seek assistance.
+Adapting to wind, waves and beach landings
 `}),e.add({id:5,href:"/dinghy-ffv4/en/docs/annexes/clouds_recognition/",title:"Appendix: Recognizing clouds",section:"Dinghy sailing lessons",content:`A distinction is made between layered or stratiform clouds and ball or cumuliform clouds.
 On the altitude side, the names of the highest clouds are composed with the prefix &ldquo;cirro&rdquo;, those of medium altitude with the prefix &ldquo;alto&rdquo;:
 in the lower stage (from the ground to 2 km altitude), we encounter stratus (S) and stratocumulus (Sc). in the middle stage (from 2 to 5 or even 7 km of altitude), the altocumulus (Ac) and the altostratus (As). in the upper level (more than 5 km of altitude), we find the cirrus (Ci), the cirrocumulus (Cc) and the cirrostratus (Cs), composed of ice crystals. The nimbostratus (Ns), the cumulus (Cu) and the cumulonimbus (Cn) have an important vertical development and occupy several &ldquo;stages&rdquo;. Clouds are classified into ten genera according to their shape and the altitude of their base. The different cloud genera themselves encompass several subcategories that further clarify this classification.
@@ -389,7 +383,19 @@ The boat stops after a tack with the jib hard in. What would you compare?
 Answer Hold the same exit angle, ease the jib slightly and trim as speed returns. Swap roles and compare distance to regain speed. The helm calls for a gybe but the lazy sheet is caught. What is the response?
 Answer “Wait, sheet caught.” If clear, steady the boat, free the unloaded line and confirm readiness again. If room is tight, avoid the hazard first. Back to my checklist
 RS500, Rigging Guide · RYA, entrapment
-`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Dinghy sailing lessons",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
+`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/chronologies/vent-et-mer/",title:"Adapting to wind, waves and beach landings",section:"🔂 Chronologies",content:` One baseline leg, one change # In clear water with an instructor, choose two landmarks and a point of sail. Compare two runs of equal duration. Record progress towards the goal, stalls and fatigue. Allow for the return before starting.
+01Observe02Change one control03Compare
+Light wind. Move smoothly, minimise helm movement and let the sail fill before pointing higher. On flat water move slightly forward if the transom drags. In chop watch the bow and move back towards the centre if it buries.
+Breeze. Spot gusts upwind. Prepare to hike and keep the sheet free to run. Upwind try a flatter sail using class controls and ease progressively to limit heel. If you can no longer bear away or slow down on demand, shorten the outing before exhaustion.
+Waves. Upwind in regular non-breaking waves, try heading up slightly on the face and bearing away a little after the crest to accelerate. Compare a straighter course in short chop. Downwind watch for bow burying and rolling. Move weight progressively and anticipate accidental gybes.
+Decide from the beach # Offshore wind. Easy launching may hide stronger wind outside. Check upwind progress immediately and allow for a lull near shore.
+Onshore wind. Check that you can sail clear on departure. On return leave enough room to slow and abort before swimmers or surf.
+Alongshore wind. Watch drift along the beach. Approach from the side that leaves an escape route and account for current.
+The boat points high but slams to a stop at each wave. What would you test?
+Answer Sail a few degrees lower to build speed, trim accordingly and compare windward progress over two minutes. Pointing higher can lose distance. The beach is no longer usable. Should you wait just outside the breakers?
+Answer Maintain sea room while still able to manoeuvre. Choose the agreed alternative early if reachable and request assistance before losing control. Back to my checklist
+ILCA, light wind · ILCA, strong wind · RYA, weather and tides
+`}),e.add({id:52,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Dinghy sailing lessons",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
 01Habitat02Local rules03Alternative route
 A Natura 2000 site protects habitats and species. Check maritime authority, municipal and site manager notices for orders applicable on your planned date. Record date, boundary, season and activity covered. Check signs and buoys on site. If access remains uncertain choose a confirmed alternative.
 Read the shore without disturbance # Upper beach. Bretagne Vivante monitors Kentish plover breeding in the islands. Eggs and chicks blend into shingle or sand. Keep boats and trolleys on permitted access routes. If birds alarm or leave their roost, move away calmly.
@@ -398,10 +404,10 @@ Bananec exercise # A beach looks empty. A rope protects the upper shore and wind
 Answer Leave the rope in place. If the group cannot land and store boats without encroaching, use the authorised alternative. A photo or the 2025 monitoring report cannot establish today’s permission. The boat floats over sand but the chain crosses seagrass. Is this suitable?
 Answer No. Consider the entire swept area as wind and tide change. On return share litter and rope offcut collection, equipment stowage and reporting damage to the club. Back to my checklist
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:52,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
+`}),e.add({id:53,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
-`}),e.add({id:54,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
+`}),e.add({id:55,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
 Apparent wind — The wind felt on board, which also depends on the boat’s speed and heading.
 Bear away — Turn the bow away from the wind.
 Capsize — The dinghy overturns. Bringing it upright again is called righting.
@@ -418,5 +424,5 @@ Sheet — A line used to trim a sail. Pull it in to sheet in and let it out to e
 Tack — A change of tack in which the bow passes through the wind.
 Tidal hour — One sixth of the interval between successive high and low waters. It may differ from 60 minutes.
 Tidal range — The difference in water height between consecutive high and low tides.
-`}),e.add({id:55,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
+`}),e.add({id:56,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
 Weather Wind Dinghy mechanics Sail trim Manoeuvres Tides Buoyage and charts Racing Self-evaluation Plan a sail `})})()
