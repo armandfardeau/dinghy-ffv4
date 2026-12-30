@@ -1,0 +1,13 @@
+<ol class="course-steps" role="list">
+  {{ range $i, $label := .Params }}
+    <li>
+      {{ if $i }}
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+          <path d="M1 12h20m-8-8 8 8-8 8" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      {{ end }}
+      <span aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
+      {{ $label }}
+    </li>
+  {{ end }}
+</ol>

@@ -8,7 +8,7 @@ weight: 30
 
 Sur une carte de l’archipel, repérez Saint-Nicolas, Bananec et Penfret. Distinguez la zone où vous pouvez naviguer, celle où vous pouvez mouiller et celle où vous pouvez débarquer. Une autorisation dans l’une ne règle pas les deux autres.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Habitat → Règles locales → Autre itinéraire"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Habitat</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Règles locales</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Autre itinéraire</text></svg>
+{{< course-steps "Habitat" "Règles locales" "Autre itinéraire" >}}
 
 Un site Natura 2000 vise la conservation d’habitats et d’espèces. Pour décider, recherchez auprès de la préfecture maritime, de la commune et du gestionnaire les arrêtés applicables le jour prévu. Notez la date, les limites, la période et l’activité visée. Vérifiez les panneaux et bouées en place. Si l’accès reste incertain, choisissez un autre site confirmé.
 

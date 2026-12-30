@@ -8,7 +8,7 @@ weight: 27
 
 Take two different coloured lines, a ring and a round post. The **working end** is the part you move. The **standing part** takes the load. Tie each knot unloaded, then swap roles. Trace the line, dress the knot and leave a tail suitable for the rope.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Choose → Tie → Inspect"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Choose</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Tie</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Inspect</text></svg>
+{{< course-steps "Choose" "Tie" "Inspect" >}}
 
 ## Six knots and their limits
 

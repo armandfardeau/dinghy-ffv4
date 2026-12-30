@@ -124,6 +124,14 @@ figure {
       justify-content: space-around;
       margin-bottom: 2rem;
 
+      gap: 1rem;
+
+      @media (max-width: 576px) {
+        &.practice-nav {
+          flex-direction: column;
+        }
+      }
+
       .book-btn {
         font-size: .875rem;
         color: $blue;
@@ -139,24 +147,14 @@ figure {
         padding: 1rem !important;
         transition: .2s ease-in-out;
 
-        &:first-of-type {
-          margin: 0 1rem 0 0;
-          &::before {
-            content: "⬅️";
-            margin-right: 0.5rem;
-          }
+        &:first-of-type:not(.practice-index)::before {
+          content: "⬅️";
+          margin-right: 0.5rem;
         }
 
-        &:nth-child(2) {
-          margin: 0 1rem 0 0;
-        }
-
-        &:last-of-type {
-          margin: 0 0 0 0;
-          &::after {
-            content: "➡️";
-            margin-left: 0.5rem;
-          }
+        &:last-of-type:not(.practice-index)::after {
+          content: "➡️";
+          margin-left: 0.5rem;
         }
 
         @media (max-width: 576px) {
@@ -312,5 +310,55 @@ figure {
     p, tr, aside { break-inside: avoid; }
     h2 { break-after: avoid; }
     aside { height: 32mm; border: 1px solid #777; }
+  }
+}
+
+// Match the Mermaid state diagrams in the direct and indirect links lesson.
+.markdown .course-steps {
+  $arrow: #9370db;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+
+  li {
+    position: relative;
+    display: grid;
+    place-content: center;
+    gap: .4rem;
+    padding: 1rem .5rem;
+    margin: 0;
+    text-align: center;
+    color: black;
+    background: #ececff;
+    border: 2px solid $arrow;
+    border-radius: .55rem;
+  }
+
+  span { font-weight: 600; }
+
+  svg {
+    position: absolute;
+    color: $arrow;
+    top: 50%;
+    right: calc(100% + 1rem + 2px);
+    transform: translate(50%, -50%);
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+
+    li {
+      grid-auto-flow: column;
+      gap: .75rem;
+      padding: .6rem;
+    }
+
+    svg {
+      top: calc(-1rem - 2px);
+      right: 50%;
+      transform: translate(50%, -50%) rotate(90deg);
+    }
   }
 }

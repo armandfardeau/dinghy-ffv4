@@ -8,7 +8,7 @@ weight: 29
 
 En eau libre, avec un encadrant, fixez deux repères et une allure. Comparez deux passages de durée identique. Notez la distance gagnée vers le but, le nombre d’arrêts et la fatigue. Gardez une marge pour rentrer avant de commencer.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Observer → Modifier un réglage → Comparer"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Observer</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Modifier un réglage</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Comparer</text></svg>
+{{< course-steps "Observer" "Modifier un réglage" "Comparer" >}}
 
 **Petit temps.** Déplacez-vous doucement, limitez les mouvements de barre et laissez la voile se remplir avant de chercher du cap. Sur eau plate, avancez légèrement si le tableau arrière traîne. Dans le clapot, surveillez l’étrave. Si elle s’enfonce, recentrez-vous.
 

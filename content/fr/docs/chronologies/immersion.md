@@ -10,7 +10,7 @@ Vérifiez la température de l’eau, le vent, la durée d’exposition et le d�
 
 Prévoyez eau potable accessible, pauses, protection solaire, lunettes retenues et vêtements secs à terre. Surveillez mutuellement la précision des gestes. Des erreurs répétées peuvent signaler la fatigue avant même que l’équipier ne se plaigne.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Avant le départ → Après la chute → Après la sortie"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Avant le départ</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Après la chute</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Après la sortie</text></svg>
+{{< course-steps "Avant le départ" "Après la chute" "Après la sortie" >}}
 
 ## Deux risques différents
 

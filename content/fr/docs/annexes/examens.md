@@ -9,7 +9,7 @@ weight: 32
 
 Deux situations fictives en mer en France. Prévoyez 15 minutes par sujet, papier, crayon et calculatrice. Rédigez les cinq réponses du sujet avant d’ouvrir la correction. Pour chaque réponse, sélectionnez le nombre de critères remplis (0, 1 ou 2), puis calculez votre score sur 10. Les textes saisis restent sur cette page. Ce barème sert à réviser. Aucun score ne valide un niveau fédéral. Reprenez toute erreur d’alerte ou de prévention des collisions avec un encadrant avant de naviguer.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Décider → Justifier → Vérifier"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Décider</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Justifier</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Vérifier</text></svg>
+{{< course-steps "Décider" "Justifier" "Vérifier" >}}
 
 ## Sujet A — Revenir avant la bascule
 

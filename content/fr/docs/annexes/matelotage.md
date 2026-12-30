@@ -8,7 +8,7 @@ weight: 27
 
 Prenez deux bouts de couleurs différentes, un anneau et un support cylindrique. Le **courant** est le brin manipulé, le **dormant** la partie qui prend l’effort. Faites chaque montage sans charge, puis échangez les rôles. Le partenaire suit le trajet du bout, vérifie le serrage et garde une longueur libre adaptée au cordage.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Choisir → Nouer → Contrôler"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Choisir</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Nouer</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Contrôler</text></svg>
+{{< course-steps "Choisir" "Nouer" "Contrôler" >}}
 
 ## Six gestes et leurs limites
 

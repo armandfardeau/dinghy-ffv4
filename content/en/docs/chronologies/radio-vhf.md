@@ -8,7 +8,7 @@ weight: 22
 
 At sea in France, use marine **VHF channel 16** first to contact the CROSS rescue centre. Alternatively call **196** by telephone. Check battery, waterproofing, volume and access after capsize. Locate push-to-talk. Press to speak, release to listen. Learn digital selective calling (DSC) separately with your radio manual.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Where? → What danger? → Who needs what?"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Where?</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">What danger?</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Who needs what?</text></svg>
+{{< course-steps "Where?" "What danger?" "Who needs what?" >}}
 
 ## Which signal?
 
