@@ -25,7 +25,7 @@ BookToC: false
     {{< button_link title="🏁 Regatta" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
 
-## Practice and mock assessments
+## 📝 Practice and mock assessments {#practice-and-mock-assessments}
 
 {{< workshops >}}
 

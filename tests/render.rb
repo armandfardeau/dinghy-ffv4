@@ -5,9 +5,13 @@ root = ARGV.fetch(0, "public")
 { "fr" => "", "en" => "en" }.each do |lang, prefix|
   home = File.read(File.join(root, prefix, "index.html"))
   menu = home[%r{<div class=home_menu id=workshops>(.*?)</div>}m, 1]
-  titles = menu.to_s.scan(%r{href=["']?([^"' >]+)["']?>(.*?)</a>}m).to_h
+  workshop_link = %r{href=["']?([^"' >]+)["']?><span aria-hidden=["']?true["']?>([^<]+)</span> (.*?)</a>}m
+  entries = menu.to_s.scan(workshop_link)
+  titles = entries.to_h { |url, icon, title| [url, title] }
   workshops = titles.keys
-  abort "Missing workshops in #{lang}" if workshops.empty?
+  abort "Missing workshop icons in #{lang}" if workshops.empty? || entries.size != menu.scan(/<a\b/).size
+  abort "Duplicate workshop icons in #{lang}" unless entries.map { |entry| entry[1] }.uniq.size == entries.size
+  abort "Inconsistent workshop menus in #{lang}" unless home.scan(workshop_link) == entries * 2
   index_url = File.join("/dinghy-ffv4", prefix, "#workshops")
   workshops.each_with_index do |url, i|
     path = url.delete_prefix("/dinghy-ffv4/")
