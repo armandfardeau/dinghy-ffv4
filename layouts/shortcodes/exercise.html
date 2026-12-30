@@ -29,7 +29,7 @@
           <label><input required type="radio" name="{{ $id }}-{{ $q.id }}" value="{{ $j }}"> {{ $answer }}</label>
         {{ end }}
       {{ else }}
-        <label>{{ $q.unit }} <input type="text" inputmode="decimal" required pattern="[-+]?[0-9]+([.,][0-9]+)?"></label>
+        <label>{{ $q.unit }} <input type="text" inputmode="decimal" required pattern="-?[0-9]+([.,][0-9]+)?"></label>
       {{ end }}
       <details>
         <summary>{{ cond $fr "Correction" "Answer" }}</summary>
