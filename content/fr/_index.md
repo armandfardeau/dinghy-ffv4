@@ -10,11 +10,10 @@ display_share_buttons: true
 
 {{< figure caption="Laséristes en compétition au Portugal" src="images/laser-solo.jpg" >}}
 
-[Où en suis-je ?]({{< relref "/docs/annexes/self-evaluation" >}}) · [Préparer une sortie]({{< relref "/docs/annexes/passage" >}})
-
-## Ateliers et examens blancs
-
-{{< workshops >}}
+{{< wrapper "home_menu" >}}
+    {{< button_link title="Où en suis-je ?" relref="/docs/annexes/self-evaluation" class="book-btn" >}}
+    {{< button_link title="Préparer une sortie" relref="/docs/annexes/passage" class="book-btn" >}}
+{{< /wrapper >}}
 
 ## Cours
 {{< wrapper "home_menu" >}}
@@ -27,6 +26,10 @@ display_share_buttons: true
     {{< button_link title="🗺 Balisage et carte" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
     {{< button_link title="🏁 La régate" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
+
+## Ateliers et examens blancs
+
+{{< workshops >}}
 
 Ce cours théorique s'inspire du travail d'Antoine Rogues pour
 l'[ex niveau 5 ffv en catamaran](http://glenans.arogues.org/niveau5.pdf).
