@@ -7,7 +7,7 @@
         {{ $workshops := partial "docs/workshops.html" .Site }}
         {{ with $workshops.Next . }}
         <a class="book-btn" rel="prev" href="{{ .RelPermalink }}">
-            <span>{{ i18n "practice_previous" }}<br>{{ .Title }}</span>
+            <span>{{ .Title }}</span>
         </a>
         {{ end }}
         <a class="book-btn practice-index" href="{{ .Site.Home.RelPermalink }}#workshops">
@@ -15,7 +15,7 @@
         </a>
         {{ with $workshops.Prev . }}
         <a class="book-btn" rel="next" href="{{ .RelPermalink }}">
-            <span>{{ i18n "practice_next" }}<br>{{ .Title }}</span>
+            <span>{{ .Title }}</span>
         </a>
         {{ end }}
         {{ else }}

@@ -283,11 +283,5 @@
 - id: level_8_section_3_subsection_2_item_4_title
   translation: "Organize collective tasks."
 
-- id: practice_previous
-  translation: "Previous"
-
 - id: practice_index
   translation: "Practice and mock assessments"
-
-- id: practice_next
-  translation: "Next"
