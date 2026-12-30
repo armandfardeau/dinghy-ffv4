@@ -1,3 +1,5 @@
+- id: Table of Contents
+  translation: Table des matières
 - id: bottom_navigation
   translation: "Déjà fini? Essayez:"
 - id: share_buttons_title
@@ -8,6 +10,18 @@
   translation: "Temps de lecture: {{ . }} minutes environ"
 - id: Add an issue
   translation: Signaler un élément incorrect
+- id: issue_title
+  translation: "Correction proposée pour « {{ .Title }} »"
+- id: issue_body
+  translation: |
+    Page concernée — {{ .Permalink }}
+
+    ## Quel passage est incorrect ?
+
+    ## Quelle correction proposez-vous ?
+
+    ## Source (facultatif)
+
 - id: level_1_title
   translation: "Niveau Blanc"
 - id: level_2_title

@@ -6,9 +6,7 @@ BookToC: false
 
 {{< figure caption="Lasers in competition in Portugal" src="images/laser-solo.jpg" >}}
 
-Table of Contents :
-
-Table des matières :
+Table of Contents:
 {{< wrapper "home_menu" >}}
     {{< button_link title="🌦 Weather forecast" relref="/docs/meteorology" class="book-btn" >}}
     {{< button_link title="💨 The winds" relref="/docs/winds" class="book-btn" >}}

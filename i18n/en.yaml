@@ -1,3 +1,5 @@
+- id: Table of Contents
+  translation: Table of Contents
 - id: bottom_navigation
   translation: "Already finished? Try:"
 - id: share_buttons_title
@@ -8,6 +10,18 @@
   translation: "Reading time: {{ . }} minutes approximately"
 - id: Add an issue
   translation: Report an incorrect element
+- id: issue_title
+  translation: "Correction for “{{ .Title }}”"
+- id: issue_body
+  translation: |
+    Affected page — {{ .Permalink }}
+
+    ## Which passage is incorrect?
+
+    ## What correction do you suggest?
+
+    ## Source (optional)
+
 - id: level_1_title
   translation: "White level"
 - id: level_2_title
