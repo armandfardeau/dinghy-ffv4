@@ -28,3 +28,7 @@ Vous trouverez plus d'informations sur "Comment gréer un laser" en annexe.
 {{< /columns >}}
 
 Sur d'autres supports de dériveur, il est possible de **prendre un ris** ("ariser la voile"). Ceci consiste à réduire la surface d'une voile en la repliant en partie : l'objectif est d'adapter la surface de la voilure à la force du vent lorsque celui-ci forcit et d'abaisser le centre de poussée vélique. Un voilier qui porte la toile du temps est plus maniable, plus sûr et souvent plus rapide qu'un voilier qui en porte trop.
+
+## Choisir avant de gréer
+
+Comparez deux gréements compatibles avec la coque et le mât. Avec un équipage léger, des rafales prévues et du clapot au retour, choisissez la surface que vous pouvez tenir à plat et relever après dessalage. Par vent faible régulier, comparez la relance avec une surface supérieure. En double, tenez compte du poids total, de la coordination et des possibilités de réduction. Si aucun choix ne permet de garder le contrôle, reportez la sortie.

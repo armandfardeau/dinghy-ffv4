@@ -15,15 +15,15 @@ navigation:
 
 1. Préparation:
     * Mettre l'écoute claire
-    * Choquer le hale bas
+    * Choquer le hale-bas
 2. Abattée:
     * Abattre et choquer en grand
 3. Fin de l'abattée:
     * Relever la dérive
     * Amorcer la contre-gîte
     * Choquer de la bordure
-    * Choquer du cuningham
-    * Reprendre du hale bas
+    * Choquer du cunningham
+    * Reprendre du hale-bas
 
 {{< /columns >}}
 
