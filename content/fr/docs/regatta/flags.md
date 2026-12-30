@@ -1,4 +1,6 @@
 ---
+seoTitle: "Pavillons de régate et signaux de départ"
+description: "Identifiez les pavillons de la procédure de départ et distinguez le rappel individuel du rappel général grâce aux illustrations."
 title: "Les pavillons de régates"
 weight: 3
 display_reading_time: true
@@ -8,7 +10,7 @@ navigation:
   - "/docs/regatta/main_rules"
   - "laylines"
 ---
-Le comité de course symbolise une des extrémités de la ligne de départ - à terre ou en mer. Le pavillon orange indique que la ligne est mouillée. Une bouée établit l'autre extrémité.
+Pour [préparer votre départ]({{< relref "/docs/regatta/getting_off_to_a_good_start" >}}), repérez d’abord les deux extrémités de la ligne. Le bateau du comité de course matérialise une des extrémités de la ligne de départ - à terre ou en mer. Le pavillon orange indique que la ligne est mouillée. Une bouée établit l'autre extrémité.
 
 D'une régate à l'autre, la durée de la procédure de départ peut varier. Le plus souvent, c'est un décompte en minutes.
 

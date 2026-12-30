@@ -1,4 +1,6 @@
 ---
+seoTitle: "Dessalage en dériveur et manœuvre de ressalage"
+description: "Que veut dire dessaler en voile ? Distinguez dessalage et ressalage et révisez les étapes de la manœuvre avec votre équipage."
 title: "Ressalage"
 weight: 1
 display_reading_time: true
@@ -11,6 +13,8 @@ navigation:
 [Alerter et organiser le retour]({{< relref "/docs/chronologies/alert" >}})
 
 Comptez immédiatement les équipiers et vérifiez que personne ne reste coincé.
+
+**Dessaler** signifie que le dériveur chavire. **Ressaler**, c’est le redresser. Les schémas sur [l’équilibre du dériveur]({{< relref "/docs/dinghy_mecanic/balance" >}}) montrent comment les forces changent quand la coque s’incline.
 
 ## Évaluer la situation
 Dessaler n’est pas anodin. Selon les conditions, on peut se faire mal (et peur).

@@ -1,4 +1,6 @@
 ---
+seoTitle: "Virement et empannage en dériveur"
+description: "Comparez les deux changements d’amure, le rôle de la barre et la coordination des équipiers à chaque étape."
 title: "Virement et Empannage"
 weight: 3
 display_reading_time: true
@@ -7,6 +9,8 @@ navigation:
   - "/docs/chronologies"
   - "/docs/chronologies/abattee"
 ---
+Au **virement**, l’avant du bateau passe face au vent. À l’**empannage**, c’est l’arrière qui passe dans le lit du vent. Dans les deux cas, préparez le [changement de position de l’équipage]({{< relref "/docs/settings/positions" >}}).
+
 ## Virement
 
 Choisissez un repère pour la sortie. Vérifiez l’espace et le trafic, annoncez « Parés à virer ? » et attendez la réponse. Gardez de la vitesse.

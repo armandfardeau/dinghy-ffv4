@@ -1,4 +1,6 @@
 ---
+seoTitle: "Mouillage du bateau de sécurité"
+description: "Repérez sur les schémas les rôles respectifs du mouillage avant et du mouillage arrière du bateau de sécurité."
 title: "Annexe: Mouiller son bateau de sécurité"
 weight: 6
 display_reading_time: true
