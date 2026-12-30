@@ -21,3 +21,5 @@ Use the guide for the actual rig and ask your instructor to check it. Keep spars
 {{< figure caption="Outhaul at the boom end" src="../images/kit-bordure.jpg" >}}
 
 [ILCA rigging guide, London Corinthian Sailing Club](https://www.lcsc.org.uk/dinghies/dinghy-rigging-guides)
+
+[Choosing a knot and inspecting a repair]({{< relref "/docs/annexes/matelotage" >}})
