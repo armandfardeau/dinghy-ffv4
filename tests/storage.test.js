@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 
-function load(localStorage) {
+function load(localStorage, gtag) {
     const items = ['a', 'b', 'c'].map(id => ({
         id, checked: false, classList: { contains: name => name === 'evaluator-item' },
         addEventListener(event, callback) { this.toggle = () => {
@@ -15,7 +15,7 @@ function load(localStorage) {
         getElementsByClassName: name => name === 'evaluator-item' ? items : [],
         getElementById: id => items.find(item => item.id === id)
     };
-    vm.runInNewContext(fs.readFileSync('assets/self-evaluation.js', 'utf8'), { document, localStorage });
+    vm.runInNewContext(fs.readFileSync('assets/self-evaluation.js', 'utf8'), { document, localStorage, gtag });
     return items;
 }
 
@@ -37,4 +37,15 @@ test('blocked storage does not interrupt interaction', () => {
     const [a] = load({ getItem: blocked, setItem: blocked });
     a.toggle();
     assert.equal(a.checked, true);
+});
+
+test('only the first interaction reports a start without answers, never restored answers', () => {
+    const events = [];
+    const storage = { getItem: key => key === 'self-evaluator' ? '{"a":"1"}' : null, setItem() {} };
+    const [a,b] = load(storage, (...args) => events.push(args));
+    assert.equal(a.checked, true);
+    assert.deepEqual(events, []);
+    a.toggle();
+    b.toggle();
+    assert.deepEqual(events, [['event', 'self_evaluation_start']]);
 });
