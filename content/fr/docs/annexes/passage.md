@@ -36,3 +36,5 @@ Une zone proche, hors chenal et à distance des hauts-fonds, avec une voilure ma
 Au retour, confirmez votre arrivée au contact à terre. Répartissez rangement, contrôle du matériel et signalement des anomalies. Chacun explique une décision qu’il modifierait.
 
 [Préparation et sécurité](https://www.mer.gouv.fr/plaisance-et-loisirs-nautiques-decouvrez-les-bons-gestes-adopter) · [Guide de l’Office français de la biodiversité](https://www.ofb.gouv.fr/sites/default/files/Fichiers/Plaquettes%20et%20rapports%20instit/LivretEquipage_HD2_w.pdf)
+
+[Préserver les milieux de l’archipel des Glénan]({{< relref "/docs/annexes/glenan" >}})
