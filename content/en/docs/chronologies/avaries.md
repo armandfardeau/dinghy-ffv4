@@ -24,16 +24,16 @@ Account for everyone and check where wind and current are taking you. If anyone 
 
 For a short sheltered distance, check whether paddling actually makes progress. For a tow agree the designated attachment, stop signal and release procedure with the operator. Keep hands and feet out of loops, watch for snatch loads and report problems immediately. Rehearse unloaded ashore first.
 
-**The extension breaks 100 m from the slipway. Is distance enough to decide?**
+**You are sailing close-hauled on starboard tack. The port shroud breaks, but the mast stays up. Your crew suggests tacking to sail home. What could happen if you tack?**
 
 {{< details title="Answer" >}}
-No. Check tiller control, speed control, drift and traffic. A nearby downwind slipway may leave no room to abort.
+On this tack, the starboard shroud is to windward and supports the mast. After tacking, the broken port shroud would have to take that load. The mast could come down. Do not tack to sail home. Contact the safety boat and ask for assistance.
 {{< /details >}}
 
-**The lee shore is 0.2 nautical miles away. Drift towards it is one knot. How long in theory?**
+**After a breakdown, your boat drifts straight towards a shore 0.2 nautical miles downwind. At a constant speed of 1 knot, how many minutes will it take to reach the shore?**
 
 {{< details title="Answer" >}}
-At constant speed, 0.2 × 60 = 12 minutes to shore. Shallower hazards may come sooner. If control is lost, call now.
+At 1 knot, you cover 1 nautical mile in 60 minutes. For 0.2 nautical miles, that gives 0.2 × 60 = **12 minutes**. You could run aground before reaching the shore. If you have lost control of the boat, call for help immediately.
 {{< /details >}}
 
 [Back to my checklist]({{< relref "/docs/annexes/self-evaluation" >}})

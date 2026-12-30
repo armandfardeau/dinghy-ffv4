@@ -24,16 +24,16 @@ Comptez les personnes et regardez où le vent et le courant vous poussent. Si un
 
 Pour une courte distance abritée, vérifiez si la pagaie permet vraiment de progresser. Pour un remorquage, convenez avec le pilote du point de traction prévu sur le support, du signal d’arrêt et de la procédure de largage. Maintenez mains et pieds hors des boucles, surveillez les à-coups et signalez immédiatement tout problème. Répétez d’abord à terre sans charge.
 
-**Le stick casse à 100 m de la cale. Suffit-il de connaître la distance ?**
+**Vous naviguez au près, tribord amures. Le hauban bâbord casse, mais le mât reste en place. Votre équipier propose de virer de bord pour rentrer. Quel risque prenez-vous en virant ?**
 
 {{< details title="Correction" >}}
-Non. Vérifiez la barre, le contrôle de vitesse, la dérive et le trafic. Une cale proche sous le vent peut devenir une arrivée impossible à interrompre.
+Sur ce bord, le hauban tribord est au vent et retient le mât. Après le virement, ce serait au hauban bâbord de reprendre cet effort. Comme il est cassé, vous risquez de démâter. Ne virez pas pour rentrer. Prévenez le bateau de sécurité et demandez assistance.
 {{< /details >}}
 
-**La côte est à 0,2 mille sous le vent, la dérive vers elle atteint 1 nœud. Quel délai théorique ?**
+**Après une avarie, votre bateau dérive droit vers la côte, située à 0,2 mille nautique sous le vent. À une vitesse constante de 1 nœud, dans combien de minutes atteindrez-vous la côte ?**
 
 {{< details title="Correction" >}}
-À vitesse constante, 0,2 × 60 = 12 minutes jusqu’à la côte. Les hauts-fonds peuvent arriver plus tôt. Si le bateau est incontrôlable, alertez maintenant.
+À 1 nœud, vous parcourez 1 mille nautique en 60 minutes. Pour 0,2 mille, il faut donc 0,2 × 60 = **12 minutes**. Vous risquez de toucher le fond avant d’atteindre la côte. Si vous ne maîtrisez plus le bateau, alertez immédiatement.
 {{< /details >}}
 
 [Revenir à ma grille]({{< relref "/docs/annexes/self-evaluation" >}})
