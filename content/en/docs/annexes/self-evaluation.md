@@ -27,3 +27,5 @@ Start with the **blue stage** in this study guide for level 4. The eight colour 
 [FFVoile, CQP instructor regulations, pp. 54–55](https://formation.ffvoile.fr/media/h3pbak1l/re-glement_cqp_initateur_voile.pdf#page=54), consulted 30 December 2026. This checklist is a study adaptation. Confirm assessment arrangements with your club.
 
 {{< self-evaluation >}}
+
+[Two mock dinghy assessments]({{< relref "/docs/annexes/examens" >}})

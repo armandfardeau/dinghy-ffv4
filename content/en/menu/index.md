@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**Level 4 practice**]({{< relref "/docs/annexes/training" >}})
+
 - [**🌦 Weather forecast**]({{<relref"/docs/meteorology">}})
   - [General circulation]({{<relref"/docs/meteorology/general_circulation">}})
   - [Wind]({{<relref"/docs/meteorology/wind">}})

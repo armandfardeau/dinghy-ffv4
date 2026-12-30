@@ -1,0 +1,28 @@
+{{ $fr := eq .Lang "fr" }}
+<section id="practice-history"
+         data-unavailable="{{ cond $fr "Le stockage local est indisponible." "Local storage is unavailable." }}"
+         data-empty="{{ cond $fr "Aucun exercice terminé dans cette langue." "No activities completed in this language." }}"
+         data-review="{{ cond $fr "À revoir" "Review" }}">
+  <h2>{{ cond $fr "Ma progression" "My progress" }}</h2>
+  <p>{{ cond $fr "Ce navigateur garde les 20 derniers résultats dans cette langue. Les réponses écrites ne sont pas enregistrées." "This browser saves the last 20 results in this language. Written answers are not saved." }}</p>
+  <p role="status"></p>
+  <ol></ol>
+  <details hidden>
+    <summary>{{ cond $fr "Effacer cet historique" "Clear this history" }}</summary>
+    <button type="button">{{ cond $fr "Confirmer la suppression" "Confirm deletion" }}</button>
+  </details>
+  <template>
+    {{ range $id, $questions := index hugo.Data.exercises .Lang }}
+      {{ $lesson := cond (eq $id "quiz") "quiz" "examens" }}
+      {{ with $.Site.GetPage (printf "/docs/annexes/%s" $lesson) }}
+        <a data-set="{{ $id }}" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ end }}
+      {{ range $questions }}
+        {{ $q := . }}
+        {{ with $.Site.GetPage $q.lesson }}
+          <a data-question="{{ $id }}/{{ $q.id }}" href="{{ .RelPermalink }}">{{ $q.question }}</a>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  </template>
+</section>

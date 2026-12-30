@@ -1,0 +1,30 @@
+- id: a1
+  question: What duration and latest turnaround?
+  criteria:
+  - 1.5 / 3 = 0.5 hours or 30 minutes.
+  - 13:30 less 55 minutes gives **12:35**, provided progress holds.
+  lesson: /docs/annexes/passage
+- id: a2
+  question: How far and which way will you drift in 15 minutes without compensation?
+  criteria:
+  - 0.8 × 15 / 60 = 0.20 nautical miles.
+  - East. Plot the displacement on the chart.
+  lesson: /docs/tides/courants
+- id: a3
+  question: Corrected height 1.8 m, drying rock 0.7 m. Draught 0.9 m plus chosen allowance 0.4 m. Cross it?
+  criteria:
+  - Depth 1.8 − 0.7 = 1.1 m.
+  - You need 1.3 m. Go around and revise the return time.
+  lesson: /docs/tides/water_height_calculation
+- id: a4
+  question: The beach looks calm. Give two reasons to test the return close to launch.
+  criteria:
+  - Terrain can hide stronger offshore conditions.
+  - Returning requires windward progress with a novice. Check actual progress against landmarks.
+  lesson: /docs/meteorology/local_weather
+- id: a5
+  question: At noon the wind strengthens early and your fallback crosses a temporarily closed area. What changes?
+  criteria:
+  - Shorten the outing now.
+  - Use reachable permitted shelter without crossing the boundary or seek assistance if return is compromised.
+  lesson: /docs/annexes/passage

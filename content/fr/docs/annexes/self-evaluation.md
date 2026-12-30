@@ -27,3 +27,5 @@ Pour préparer le niveau 4, commencez par le **palier bleu** de cette grille de 
 [FFVoile, règlement CQP Initiateur Voile, p. 54–55](https://formation.ffvoile.fr/media/h3pbak1l/re-glement_cqp_initateur_voile.pdf#page=54), consulté le 30 décembre 2026. Cette grille pédagogique est une adaptation. Confirmez les modalités d’évaluation avec votre club.
 
 {{< self-evaluation >}}
+
+[Deux examens blancs en dériveur]({{< relref "/docs/annexes/examens" >}})

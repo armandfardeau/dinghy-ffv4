@@ -1,0 +1,5 @@
+<ol>
+  {{ range sort (where .Site.RegularPages "Params.practice" "gt" 0) "Params.practice" }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}
+</ol>
