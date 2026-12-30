@@ -9,7 +9,7 @@ weight: 32
 
 Two fictional scenarios at sea in France. Allow 15 minutes per paper with pencil, paper and calculator. Write all five answers before revealing the solutions. For each answer, select the number of criteria met (0, 1 or 2), then calculate your score out of 10. Written answers stay on this page. These are study scores only. No score certifies a federation level. Review any emergency or collision avoidance error with an instructor before sailing.
 
-{{< exam-steps "Decide" "Explain" "Check" >}}
+{{< course-steps "Decide" "Explain" "Check" >}}
 
 ## Paper A — Return before the shift
 

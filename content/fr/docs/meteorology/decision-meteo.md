@@ -8,7 +8,7 @@ weight: 31
 
 Choisissez le bulletin côtier de la zone. Distinguez heure d’émission et période de validité. Reportez sur une frise le départ, le point de demi-tour et le retour. Pour chaque heure clé, notez la direction **d’où vient** le vent, sa force moyenne, les rafales, la mer, la houle, les grains et la visibilité. Vérifiez les avis en cours, puis actualisez avant de partir.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Prévision → Observation → Décision"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Prévision</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Observation</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Décision</text></svg>
+{{< course-steps "Prévision" "Observation" "Décision" >}}
 
 **Sur la plage**, comparez les drapeaux, les rides au large et le déplacement des autres bateaux. Une bande sombre peut annoncer une risée, mais aussi provenir d’une ombre ou du courant. Cherchez un deuxième indice. Une dévente derrière une pointe peut cacher un vent plus soutenu à la sortie.
 

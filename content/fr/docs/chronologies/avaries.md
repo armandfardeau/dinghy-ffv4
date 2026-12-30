@@ -8,7 +8,7 @@ weight: 21
 
 Comptez les personnes et regardez où le vent et le courant vous poussent. Si une personne est en danger ou si la marge de manœuvre disparaît, alertez immédiatement. Ne laissez pas une tentative de réparation retarder l’appel.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Équipage → Dérive → Retour ou aide"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Équipage</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Dérive</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Retour ou aide</text></svg>
+{{< course-steps "Équipage" "Dérive" "Retour ou aide" >}}
 
 ## Ce qui fonctionne encore
 

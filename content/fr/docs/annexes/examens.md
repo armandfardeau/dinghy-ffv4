@@ -9,7 +9,7 @@ weight: 32
 
 Deux situations fictives en mer en France. Prévoyez 15 minutes par sujet, papier, crayon et calculatrice. Rédigez les cinq réponses du sujet avant d’ouvrir la correction. Pour chaque réponse, sélectionnez le nombre de critères remplis (0, 1 ou 2), puis calculez votre score sur 10. Les textes saisis restent sur cette page. Ce barème sert à réviser. Aucun score ne valide un niveau fédéral. Reprenez toute erreur d’alerte ou de prévention des collisions avec un encadrant avant de naviguer.
 
-{{< exam-steps "Décider" "Justifier" "Vérifier" >}}
+{{< course-steps "Décider" "Justifier" "Vérifier" >}}
 
 ## Sujet A — Revenir avant la bascule
 

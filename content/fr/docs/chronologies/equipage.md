@@ -8,7 +8,7 @@ weight: 28
 
 Au départ, répartissez grand-voile, foc, veille et observation des rafales. Ici le barreur tient la grand-voile. Adaptez les rôles au bateau. Les deux restent responsables de la veille. Un « attends » annule le départ de la manœuvre si l’espace le permet.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Parés ? → Paré ou attends → Cap stabilisé"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Parés ?</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Paré ou attends</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Cap stabilisé</text></svg>
+{{< course-steps "Parés ?" "Paré ou attends" "Cap stabilisé" >}}
 
 ## Virer à deux
 
