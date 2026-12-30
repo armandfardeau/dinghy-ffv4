@@ -1,0 +1,47 @@
+.markdown .skill-tree{container-type:inline-size}.markdown .skill-tree p{margin:.5rem 0 1rem}.markdown .skill-tree :focus-visible{outline:3px solid #1674b3;outline-offset:3px}.markdown .skill-tree nav{padding:1rem 0;scroll-margin-top:3rem}.markdown .skill-tree .tree-root{position:relative;width:fit-content;margin:auto;padding:.8rem 1.3rem;border-radius:2rem;background:#154764;color:#fff;text-align:center;font-weight:600}.markdown .skill-tree .tree-root span:not(:empty){display:inline-block;margin-left:.5rem;color:#baf6e8}.markdown .skill-tree .tree-map{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding-top:2.5rem;position:relative}.markdown .skill-tree .tree-map::before,.markdown .skill-tree .tree-map::after{content:"";position:absolute;left:50%;top:0;height:1.25rem;border-left:2px solid #a6c6ce}.markdown .skill-tree .tree-map::after{left:calc((100% - 2rem)/6);right:calc((100% - 2rem)/6);top:1.25rem;height:0;border-top:2px solid #a6c6ce}.markdown .skill-tree .tree-node{position:relative;display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:1rem .5rem;text-align:center;border-radius:.8rem;box-shadow:inset 0 0 0 1px #a6c6ce;color:#154764;background:#f6fafc;line-height:1.3}.markdown .skill-tree .tree-node::before{content:"";position:absolute;bottom:100%;height:1.25rem;border-left:2px solid #a6c6ce}.markdown .skill-tree .tree-node:nth-child(n+4)::before{height:1rem}.markdown .skill-tree .tree-node:hover,.markdown .skill-tree .tree-node[aria-current]{text-decoration:none;background:#e8f8f4;box-shadow:inset 0 0 0 2px #08695f}.markdown .skill-tree .tree-node svg{width:1.7rem;height:1.7rem;color:#08695f}.markdown .skill-tree .tree-node span{margin-top:auto;width:70%;font-size:.86rem;font-variant-numeric:tabular-nums}.markdown .skill-tree .tree-node span::after{display:block;content:"";height:.32rem;margin-top:.45rem;border-radius:1rem;background:linear-gradient(to right,#08695f var(--progress),#d7e6ea var(--progress))}.markdown .skill-tree [data-progress=complete] span::before{content:"✓ "}.markdown .skill-tree .tree-note{font-size:.88rem;color:#435f70}.markdown .skill-tree .tree-branch{scroll-margin-top:4rem}.markdown .skill-tree .tree-branch h2,.markdown .skill-tree .tree-branch h3{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;flex-wrap:wrap}.markdown .skill-tree .tree-branch h2{font-size:1.35rem;padding:1rem 0;border-bottom:1px solid #a6c6ce}.markdown .skill-tree .tree-branch h2 a,.markdown .skill-tree .tree-branch .group-count{font-size:.86rem;font-weight:500}.markdown .skill-tree .tree-branch h3{color:#08695f;font-size:1.15rem}.markdown .skill-tree .tree-group{border-left:2px solid #a6c6ce;padding-left:1.3rem;margin:1.5rem 0}.markdown .skill-tree .tree-group h3,.markdown .skill-tree .tree-group .tree-leaf{position:relative}.markdown .skill-tree .tree-group h3::before,.markdown .skill-tree .tree-group .tree-leaf::before{position:absolute;content:"";left:-1.3rem;width:1rem;top:.8rem;border-top:2px solid #a6c6ce}.markdown .skill-tree .tree-leaf{padding-bottom:1rem}.markdown .skill-tree .tree-leaf label{display:flex;align-items:baseline;gap:.6rem;cursor:pointer;font-weight:600}.markdown .skill-tree .tree-leaf input{flex:none;width:1.1rem;height:1.1rem;margin:0;accent-color:#08695f;transform:translateY(.15rem)}.markdown .skill-tree .tree-leaf details{padding:0;border:none;margin:.15rem 0 0 1.7rem}.markdown .skill-tree .tree-leaf summary{padding:.65rem 0;margin:0;color:#154764;font-size:.94rem;line-height:1.3}.markdown .skill-tree .tree-leaf details[open]{padding:0 .8rem .2rem;background:#f3f8fa}.markdown .skill-tree .stage{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;margin-bottom:.3rem}.markdown .skill-tree .stage::before{content:"";width:.8rem;height:.8rem;border-radius:50%;border:1px solid rgba(0,0,0,.2);background:var(--stage)}.markdown .skill-tree .stage-1{--stage:white}.markdown .skill-tree .stage-2{--stage:#ffd747}.markdown .skill-tree .stage-3{--stage:linear-gradient(90deg,#ffd747 50%,#fa8525 50%)}.markdown .skill-tree .stage-4{--stage:#fa8525}.markdown .skill-tree .stage-5{--stage:linear-gradient(90deg,#fa8525 50%,#369663 50%)}.markdown .skill-tree .stage-6{--stage:#369663}.markdown .skill-tree .stage-7{--stage:#2876cc}.markdown .skill-tree .stage-8{--stage:#8754b4}@container(max-width:35rem){.markdown .skill-tree .tree-root {
+    margin-left: 0;
+    border-radius: 0.8rem;
+  }
+  .markdown .skill-tree .tree-map {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+    padding: 0.7rem 0 0 1.6rem;
+  }
+  .markdown .skill-tree .tree-map::before {
+    left: 0.5rem;
+    height: calc(100% - 1.8rem);
+  }
+  .markdown .skill-tree .tree-map::after {
+    display: none;
+  }
+  .markdown .skill-tree .tree-node {
+    flex-direction: row;
+    text-align: left;
+    padding: 0.75rem;
+    font-size: 0.93rem;
+  }
+  .markdown .skill-tree .tree-node svg {
+    width: 1.3rem;
+    flex: none;
+  }
+  .markdown .skill-tree .tree-node span {
+    margin: auto 0 auto auto;
+    width: 3.5rem;
+    flex: none;
+    text-align: center;
+  }
+  .markdown .skill-tree .tree-node::before, .markdown .skill-tree .tree-node:nth-child(n+4)::before {
+    height: 0;
+    bottom: 50%;
+    right: 100%;
+    width: 1.1rem;
+    border-top: 2px solid #a6c6ce;
+  }
+  .markdown .skill-tree .tree-group {
+    padding-left: 0.8rem;
+  }
+  .markdown .skill-tree .tree-group h3::before, .markdown .skill-tree .tree-group .tree-leaf::before {
+    left: -0.8rem;
+    width: 0.6rem;
+  }
+}
