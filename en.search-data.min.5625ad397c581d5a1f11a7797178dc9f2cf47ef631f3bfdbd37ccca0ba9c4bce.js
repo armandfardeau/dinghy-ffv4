@@ -197,26 +197,16 @@ The tighter the strap, the lower the recall, but the easier the return to the bo
 Recall position
 A useful adjustment marker is the distance of the scroll from the knee joint.
 In gusty winds, it can be useful to tighten the abseiling strap in order to gain versatility: it will be easier to abseil out and in
-Video synthesis # `}),e.add({id:12,href:"/dinghy-ffv4/en/docs/dinghy_mecanic/flows/",title:"The flows",section:"⚖️ Dinghy Mechanics",content:`A flow is the movement of a fluid. A streamline is the materialization of the movement of the fluid in a flow.
-There are 2 types of flows:
-Laminar: the current lines are almost parallel to each other. Vortex: the current lines are totally disordered. The sails of a sports dinghy are most effective when the flow is laminar. It is highlighted by the penons and favors.
-Penons
-Favors
-The flow remains laminar up to about 40 degrees of incidence, i.e. a broad reach / wide reach gait (depending on the speed of the dinghy).
-Downwind, the flow is turbulent. The state of the flow depends on several factors: viscosity of the fluid ( \\(V\\) ), speed of the flow, density ( \\(p\\) ) of the fluid. In order to understand how the forces that drive our drifter are formed, let&rsquo;s look at the different pressures along the flows.
-The total pressure of a moving fluid is the sum of:
-Its static pressure ( \\(Ps\\) ): for the case of air, this is the meteorological pressure. Its dynamic pressure ( \\(Pd\\) ): which depends on its velocity squared \\(Pd = 1/2 ρV2\\) Bernoulli states that within an incompressible flow, the total pressure remains constant along a streamline : \\(V^2/2 &#43; Ps/P = cste \\) Laminar flow generating displacement # What we are interested in is understanding how a sail, immersed in a flow (the speed of the boat), can move the boat forward.
-Sail lift
-The sail surface (curve) deflects the flow. From a certain distance, the flow is no longer disturbed.
-On the upper surface there is a tightening while on the lower surface there is a widening. This is a Venturi effect: the air is accelerated on the top surface while it is slowed down on the bottom surface (case of a &ldquo;simple&rdquo; sail).
-There is therefore a decrease in static pressure on the top surface and vice versa on the bottom surface.
-The static pressure differential creates a force: the aerodynamic force or buoyancy. The suction (top surface) is more important than the thrust (bottom surface).
-Profile stall # In a normal situation, the airflow is &ldquo;attached&rdquo; to both sides of the wing, top and bottom. The airflow sticks to the airfoil, which favors the lift.
-At a certain angle of incidence, about 15 to 20°, depending on the characteristics of the wing - profile, aspect ratio, etc. - and the number of
-Profil normal
-display_reading_time: true display_share_buttons: true navigation:
-&ldquo;/docs/dinghy_mecanic&rdquo; &ldquo;/docs/dinghy_mecanic/strengths&rdquo; Profil décroché
-Une voile correctement bordé génère une portance permettant le déplacement. Une voile bordée en excès génère un écoulement turbulent, la portance est alors inférieure à la trainée, le bateau n&rsquo;avance plus.
+Video synthesis # `}),e.add({id:12,href:"/dinghy-ffv4/en/docs/dinghy_mecanic/flows/",title:"The flows",section:"⚖️ Dinghy Mechanics",content:` Read the telltales # Point of sail describes the boat’s course relative to the wind. Angle of attack is the angle between local apparent wind and the chord of the sail at the height observed. Trimming changes this angle at a steady heading. Acceleration also changes apparent wind.
+Sail telltales
+Apparent wind indicators
+Upwind, look at both sides. Telltales streaming aft indicate locally attached flow. The thin boundary layer can be laminar or turbulent while attached. Large-scale separation on the leeward side can cause lift to drop. The stall angle depends on shape and conditions.
+Relate speed to pressure # Dynamic pressure is q = ρV²/2, where ρ is density in kg/m³ and V local speed in m/s. Along a streamline at constant height in steady incompressible flow without losses, static pressure p plus q is constant. Pressure differences across the sail contribute to aerodynamic force.
+Pressure around a sail
+Attached flow
+Stall
+Upwind on a steady heading, the leeward telltale stalls after trimming in. What would you try?
+Answer Ease gradually while holding course. Look for flow to reattach and check speed. If only the upper telltale reacts, compare twist along the sail. NASA, boundary layer · Dynamic pressure
 `}),e.add({id:13,href:"/dinghy-ffv4/en/docs/meteorology/",title:"🌦 Weather forecast",section:"Docs",content:` The variables # In meteorology, three variables are used: pressure, humidity and temperature. Air is a very bad thermal conductor and mixes badly. We speak of an air mass; a volume of air where the temperature and humidity are uniform.
 Pressure # It is the weight of the air column above a surface. It is therefore expressed in Newton per square meter or Pascals. 100 Pa = 1 hPa = 100 N / m2 = 1 mbar.
 Pressure is measured with a barometer. The standard and average pressure is 1013.25 hPa. There are other units:
@@ -304,6 +294,7 @@ Laser 4.7
 Laser radial
 Laser standard
 On other dinghy supports, it is possible to reef the sail. This consists of reducing the surface area of a sail by folding it in part: the objective is to adapt the sail surface to the wind force when it strengthens and to lower the center of velic thrust. A sailboat that carries the canvas of time is more maneuverable, safer and often faster than a sailboat that carries too much.
+Choose before rigging # Compare two rigs compatible with hull and mast. For a light crew expecting gusts and chop on the return, choose a sail area you can balance and recover after capsize. In steady light air compare acceleration with a larger rig. In a double consider total weight, coordination and reefing options. If neither rig allows control, postpone.
 `}),e.add({id:23,href:"/dinghy-ffv4/en/docs/meteorology/wind/",title:"The wind",section:"🌦 Weather forecast",content:` Balance of the winds # Wind is a flow of air. It moves globally from high pressure to low pressure. The greater the difference (gradient) in pressure (for a given distance), the stronger the wind. Pressure difference
 Influence of the Coriolis force # Isobaric map
 The wind moves parallel to the isobars (without taking friction into account): this is the geostrophic wind: balance between the pressure forces and the Coriolis force.
@@ -340,14 +331,10 @@ Temperature: High
 From your deductions, describe a stable and unstable air mass
 Answer When the ground is heated by the Sun, the layers closest to the ground are warmed and since the warm air is less dense, the warmed air will tend to rise. If the pocket of warm air cools less quickly than the surrounding air, this parcel of air will accelerate upwards. We are then in the presence of an unstable air mass.
 In the opposite case, the rising air becomes colder than the surrounding air, the upward movement will stop and the atmosphere is then stable.
-`}),e.add({id:25,href:"/dinghy-ffv4/en/docs/chronologies/abattee/",title:"Bearing away from the buoy",section:"🔂 Chronologies",content:` Chronology # Slaughtered at the Buoy
-display_reading_time: true display_share_buttons: true navigation:
-&ldquo;/docs/chronologies/tacking_and_gybing&rdquo; &ldquo;/docs/chronologies&rdquo; &ldquo;/docs/chronologies/oloffee&rdquo; Preparation: Put on the clear sheet Shock the hale low Slaughter: Slaughter and shock high End of the run: Raise the vertical stabilizer Start counter-heeling Trim from the edge Choke the cuningham Resume low pitch Think of tightening the buoy like a Formula 1 driver: with too tight a turn entry, you lose speed.
-Strategy at the buoy # On this video we can see the strategy of the passage to the windward buoy, we can see that the placement and the angle of the turn are essential to both maintain speed and have fresh air.
-`}),e.add({id:26,href:"/dinghy-ffv4/en/docs/chronologies/oloffee/",title:"Oloffee at the buoy",section:"🔂 Chronologies",content:` Chronology # Oloffee at the Buoy
-display_reading_time: true display_share_buttons: true navigation:
-&ldquo;/docs/chronologies/abattee&rdquo; &ldquo;/docs/chronologies&rdquo; &ldquo;/docs/chronologies/resalage&rdquo; Descent: Reef in to arrive under the correct tack. Preparation: Put the daggerboard back on Take up the edge Take up the cuningham Oloffee: Border the sheet Loffer End of the oloffee Resume low hale Remember to tighten the buoy like a Formula 1 driver: with a too tight turn entry, you lose speed.
-Strategy at the buoy # On this video we can see the strategy of the passage to the leeward buoy, we can see that the placement and the angle of the turn are essential to both maintain speed and have fresh air.
+`}),e.add({id:25,href:"/dinghy-ffv4/en/docs/chronologies/abattee/",title:"Bearing away at a mark",section:"🔂 Chronologies",content:` Bearing away at a mark
+Clear the mainsheet and prepare the vang. Bear away while easing progressively. Adjust the board for the new course and depth, balance the hull and set outhaul, cunningham and vang for the downwind leg. Check that you accelerate without excessive roll.
+`}),e.add({id:26,href:"/dinghy-ffv4/en/docs/chronologies/oloffee/",title:"Heading up at a mark",section:"🔂 Chronologies",content:` Heading up at a mark
+Approach on the intended tack. Lower the daggerboard if depth allows. Set outhaul and cunningham, head up smoothly and trim as you turn. Adjust the vang and check the exit heading. If speed drops, try a wider entry with more gradual helm.
 `}),e.add({id:27,href:"/dinghy-ffv4/en/docs/winds/gust_of_wind/",title:"Passing a reef",section:"💨 The winds",content:`A reef is an increase in the actual wind. This chart can be taken the other way around for the passage of a squall (but we try to avoid them). A strengthening wind (while remaining stable in direction) makes the apparent wind increase. The boat&rsquo;s objective is to take the most direct route.
 Upwind Increasing force:
 You shock a little - You maintain the course - bends. If the true wind is too strong, the apparent wind (will) give way without being able to hold the boat and one must then loaf or shock. Variable in direction:
@@ -370,15 +357,12 @@ An associated short sound signal is mandatory.
 General Recall # General Recall &ldquo;First Substitute&rdquo; flag
 If several unidentifiable boats steal the start, the flag &ldquo;First substitute&rdquo; is sent.
 It is associated with two short sound signals.
-`}),e.add({id:29,href:"/dinghy-ffv4/en/docs/chronologies/tacking_and_gybing/",title:"Tacking and gybing",section:"🔂 Chronologies",content:`Tacking and gybing are the basic dinghy maneuvers. We differentiate between classic maneuvers and rocking maneuvers. Tilting is an exaggeration of what is done naturally in strong winds. All you have to do is reproduce this movement.
-Tacking # The tack is a strategic maneuver in dinghy sailing, it can make you lose or gain places. Often during a wind shift, the correct execution of a tack can give you an advantage over your competitors.
-There are two types of tack: the classic tack and the tilted tack, the latter being reserved for lighter winds. The tacking technique must be adjusted according to the wind, a good training on this maneuver is always worthwhile.
-Classic Tack # On this video we can see Marit Bouwmeester, several times world champion and Olympic gold medalist illustrating the tacking technique.
-Sailing upwind Choose your moment to tack Push back the helm Lift your leg over the backstrap Push the bar Go under the boom and ease the sheet Change hands Tilt tack # The rocker tack allows you to tack in light winds.
-Use either body weight (heel) or bar to loft Pass the leg (back) over the back strap Use body weight to counter heel sharply Pass under the boom and ease the sheet Reposition yourself on the other side of the boat and bring it back to a flat position with one stroke Trim the sheet Gybing # The gybe is a maneuver often feared by the beginner, it requires commitment and does not forgive mistakes. Often, too much counter-heeling or too much ryhtmic roll results in a dive. Good coordination in this maneuver allows you to take advantage of it.
-Classic gybing # On this video we can see Nick Thompson, two times world champion.
-Look behind you Overbend a little to keep the tension in the mainline Lower the sail and watch for the sail&rsquo;s passage point Give a little push to the counter heel to make the sail pass and pull the sheet to avoid it getting stuck in the transom (flushing) Quickly move to the other side and level the boat. Change hands. Tilt gybe # The tilt gybe allows you to maintain speed in a light wind.
-Look behind you Overbend the sheet a little to keep it taut Force the counter heel to bring it down at once Give the counter-heel a little push to make the sail go through Pull the sheet to prevent it from getting stuck in the transom (flushing) while passing back over the sail. Se replacer rapidement de l&rsquo;autre côté et remettre le bateau à plat d&rsquo;un coup. Changer de mains `}),e.add({id:30,href:"/dinghy-ffv4/en/docs/dinghy_mecanic/balance/",title:"The balances",section:"⚖️ Dinghy Mechanics",content:` Static balances # The center of gravity # The drifter has a center of gravity noted
+`}),e.add({id:29,href:"/dinghy-ffv4/en/docs/chronologies/tacking_and_gybing/",title:"Tacking and gybing",section:"🔂 Chronologies",content:` Tacking # Pick an exit landmark. Check space and traffic, call “Ready about?” and wait for the response. Keep speed through the approach.
+Head up smoothly. In a two-person dinghy the crew prepares both jib sheets. Duck under the boom while controlling the tiller. The crew releases the old sheet and takes up the new one as the jib crosses. Centre the tiller on the target heading. Balance together and trim as speed builds. Check — If stuck head to wind, review entry speed and helm movement before trying again. If you overshoot, centre the tiller earlier.
+Roll tack # In supervised light-air practice, watch how crew movement helps the turn and recovery to level trim. Compare exit speed with a conventional tack.
+Gybing # Look astern and to leeward. Call the gybe, clear the sheets and agree an exit heading. Bear away smoothly. Control the mainsheet and keep heads clear of the boom. In a double the crew guides the jib across and calls when clear. Steady the heading, adjust the sheet and move across while keeping the hull balanced. Check — If the boat rounds up, check heel and an overtrimmed main. Repeat in open water with an agreed exit angle. Swap roles for the next run.
+Roll gybe # In light air, watch when the boat returns to level trim. When racing check rule 42 limits before practising roll techniques.
+`}),e.add({id:30,href:"/dinghy-ffv4/en/docs/dinghy_mecanic/balance/",title:"The balances",section:"⚖️ Dinghy Mechanics",content:` Static balances # The center of gravity # The drifter has a center of gravity noted
 \\(CG\\) , like any object entering the field of attraction of a planet, point of application of Newton's force: Gravity. This force is exerted vertically from top to bottom.
 If we take the dinghy alone (without its crew), its center of gravity is invariable whatever the position of the boat.
 On the other hand, once its crew is on board, this center of gravity can be modified according to the position of the navigator(s).
