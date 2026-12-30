@@ -28,7 +28,7 @@ display_share_buttons: true
     {{< button_link title="🏁 La régate" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
 
-## Ateliers et examens blancs
+## 📝 Ateliers et examens blancs {#ateliers-et-examens-blancs}
 
 {{< workshops >}}
 
