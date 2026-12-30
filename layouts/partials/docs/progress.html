@@ -1,14 +1,50 @@
 {{ $fr := eq .Lang "fr" }}
 <section id="practice-history"
          data-unavailable="{{ cond $fr "Le stockage local est indisponible." "Local storage is unavailable." }}"
-         data-empty="{{ cond $fr "Aucun exercice terminé dans cette langue." "No activities completed in this language." }}"
+         data-empty="{{ cond $fr "Aucun exercice terminé." "No activities completed." }}"
+         data-unassessed="{{ cond $fr "Non évalué" "Not assessed" }}"
          data-review="{{ cond $fr "À revoir" "Review" }}">
   <h2>{{ cond $fr "Ma progression" "My progress" }}</h2>
-  <p>{{ cond $fr "Ce navigateur garde les 20 derniers résultats dans cette langue. Les réponses écrites ne sont pas enregistrées." "This browser saves the last 20 results in this language. Written answers are not saved." }}</p>
+  <p>{{ cond $fr "Pour préparer votre prochaine séance, ouvrez une branche et choisissez un geste à travailler." "Open a branch and choose a skill to practise next time on the water." }}</p>
+  {{ $tree := .Site.GetPage "/docs/annexes/skill-tree" }}
+  {{ $branches := newScratch }}
+  <table class="branch-progress">
+    <thead><tr>
+      <th scope="col">{{ cond $fr "Compétence" "Skill" }}</th>
+      <th scope="col">{{ cond $fr "Théorie" "Theory" }}</th>
+      <th scope="col">{{ cond $fr "Gestes cochés" "Skills ticked" }}</th>
+    </tr></thead>
+    <tbody>
+      {{ range hugo.Data.skills }}
+        {{ $branch := .id }}
+        {{ $items := slice }}
+        {{ range .groups }}
+          {{ range .items }}
+            {{ $branches.Set .key $branch }}
+            {{ $items = $items | append (replace .key "_section_" "_section") }}
+          {{ end }}
+        {{ end }}
+        <tr data-branch="{{ .id }}" data-items="{{ delimit $items " " }}">
+          <th scope="row"><a href="{{ $tree.RelPermalink }}#{{ .id }}">{{ index . $.Lang }}</a></th>
+          <td data-theory>—</td><td data-practice>—</td>
+        </tr>
+      {{ end }}
+    </tbody>
+  </table>
+  <noscript>{{ cond $fr "Activez JavaScript pour afficher vos résultats." "Enable JavaScript to see your results." }}</noscript>
+  {{ if $fr }}
+    <p><strong>Théorie</strong> · Ce navigateur garde les 20 dernières séances par langue. Sur ces séances réunies, seuls les derniers points obtenus à chaque question comptent, une fois par branche concernée. « Non évalué » indique qu’aucun résultat détaillé ne s’applique. Les anciens scores sans détail restent dans l’historique.</p>
+    <p><strong>Pratique</strong> · Cases actuellement cochées dans la grille sur le total de la branche, toutes langues confondues. Aucun niveau n’est validé ici.</p>
+  {{ else }}
+    <p><strong>Theory</strong> · This browser keeps the last 20 sessions per language. Across both languages, only the latest points earned on each question count, once per relevant branch. “Not assessed” means no detailed results apply. Older scores without details remain in the history.</p>
+    <p><strong>Practice</strong> · Currently ticked items out of all items in the branch, shared across languages. This does not certify a level.</p>
+  {{ end }}
+  <h3>{{ cond $fr "Historique des exercices" "Exercise history" }}</h3>
+  <p>{{ cond $fr "Les réponses écrites ne sont pas enregistrées." "Written answers are not saved." }}</p>
   <p role="status"></p>
   <ol></ol>
   <details hidden>
-    <summary>{{ cond $fr "Effacer cet historique" "Clear this history" }}</summary>
+    <summary>{{ cond $fr "Effacer les résultats théoriques en français et en anglais" "Clear theory results in French and English" }}</summary>
     <button type="button">{{ cond $fr "Confirmer la suppression" "Confirm deletion" }}</button>
   </details>
   <template>
@@ -19,8 +55,12 @@
       {{ end }}
       {{ range $questions }}
         {{ $q := . }}
+        {{ $ids := slice }}
+        {{ range index hugo.Data.question_skills $id $q.id }}
+          {{ $ids = $ids | append ($branches.Get .) }}
+        {{ end }}
         {{ with $.Site.GetPage $q.lesson }}
-          <a data-question="{{ $id }}/{{ $q.id }}" href="{{ .RelPermalink }}">{{ $q.question }}</a>
+          <a data-branches="{{ delimit ($ids | uniq) " " }}" data-question="{{ $id }}/{{ $q.id }}" href="{{ .RelPermalink }}">{{ $q.question }}</a>
         {{ end }}
       {{ end }}
     {{ end }}

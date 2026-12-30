@@ -260,3 +260,21 @@ figure {
     }
   }
 }
+.markdown table.branch-progress {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+
+  th, td {
+    padding: .6rem .35rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  th:first-child {
+    width: 43%;
+    text-align: left;
+  }
+
+  td { font-variant-numeric: tabular-nums; }
+}

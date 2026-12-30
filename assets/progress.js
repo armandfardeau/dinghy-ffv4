@@ -1,10 +1,11 @@
 (() => {
     const lang = document.documentElement.lang;
-    const key = "dinghy.practice.v1." + lang;
+    const historyKey = language => "dinghy.practice.v1." + language;
+    const languages = ["fr", "en"];
     const panel = document.getElementById("practice-history");
 
-    function read() {
-        const raw = localStorage.getItem(key);
+    function read(language) {
+        const raw = localStorage.getItem(historyKey(language));
         if (!raw) return [];
         try {
             const rows = JSON.parse(raw);
@@ -37,10 +38,11 @@
                 date: Date.now(),
                 score: detail.score,
                 total: detail.total,
+                results: detail.results.map(({ id, points, max }) => ({ id, points, max })),
                 review: detail.results.filter(q => q.points < q.max).map(q => q.id)
             };
             try {
-                localStorage.setItem(key, JSON.stringify([row, ...read()].slice(0, 20)));
+                localStorage.setItem(historyKey(lang), JSON.stringify([row, ...read(lang)].slice(0, 20)));
             } catch {
                 const note = document.createElement("p");
                 note.textContent = lang === "fr" ? "Résultat non enregistré sur cet appareil." : "Result not saved on this device.";
@@ -57,14 +59,59 @@
     const catalog = panel.querySelector("template").content;
     const links = Array.from(catalog.querySelectorAll("a"));
 
+    const branches = panel.querySelectorAll("[data-branch]");
+    const questions = new Map(links.filter(link => link.dataset.question)
+        .map(link => [link.dataset.question, link.dataset.branches.split(" ").filter(Boolean)]));
+
+    function renderBranches(rows, answers) {
+        const totals = new Map();
+        const seen = new Set();
+        for (const row of rows) {
+            // Legacy review lists cannot tell us which questions were attempted.
+            if (!Array.isArray(row.results)) continue;
+            for (const result of row.results) {
+                if (!result || typeof result.id !== "string") continue;
+                const { id, points, max } = result;
+                const key = row.set + "/" + id;
+                if (seen.has(key) || !Number.isInteger(points) || !Number.isInteger(max) ||
+                    max <= 0 || points < 0 || points > max) continue;
+                seen.add(key);
+                for (const branch of questions.get(key) || []) {
+                    const total = totals.get(branch) || { points: 0, max: 0 };
+                    total.points += points;
+                    total.max += max;
+                    totals.set(branch, total);
+                }
+            }
+        }
+        for (const branch of branches) {
+            const total = totals.get(branch.dataset.branch);
+            const items = branch.dataset.items.split(" ");
+            const done = items.filter(id => answers?.[id] === "1").length;
+            branch.querySelector("[data-theory]").textContent = total
+                ? total.points + " / " + total.max : panel.dataset.unassessed;
+            branch.querySelector("[data-practice]").textContent = done + " / " + items.length;
+        }
+    }
+
     function render() {
         list.replaceChildren();
         clear.hidden = true;
         clear.open = false;
         let rows;
         try {
-            rows = read();
+            rows = languages.flatMap(language => read(language).map(row => ({ ...row, language })))
+                .sort((a, b) => b.date - a.date);
+            const raw = localStorage.getItem("self-evaluator");
+            let answers;
+            try {
+                answers = JSON.parse(raw);
+            } catch {
+                answers = {};
+            }
+            renderBranches(rows, answers);
         } catch {
+            for (const cell of panel.querySelectorAll("td")) cell.textContent = "—";
             status.textContent = panel.dataset.unavailable;
             return;
         }
@@ -79,7 +126,7 @@
                 const code = row.set.slice(-1).toUpperCase();
                 link.textContent = (lang === "fr" ? "Sujet " : "Paper ") + code;
             }
-            item.append(link, " · " + row.score + "/" + row.total + " · " + new Date(row.date).toLocaleDateString(lang));
+            item.append(link, " · " + row.language.toUpperCase() + " · " + row.score + "/" + row.total + " · " + new Date(row.date).toLocaleDateString(lang));
             if (row.review.length) {
                 const details = document.createElement("details");
                 const summary = document.createElement("summary");
@@ -99,12 +146,13 @@
 
     clear.querySelector("button").addEventListener("click", () => {
         try {
-            localStorage.removeItem(key);
+            for (const language of languages) localStorage.removeItem(historyKey(language));
             render();
         } catch {
             status.textContent = panel.dataset.unavailable;
         }
     });
+    window.addEventListener("storage", render);
     window.addEventListener("pageshow", render);
     render();
 })();
