@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**Level 4 practice**]({{< relref "/docs/annexes/training" >}})
+
 - [**🌦 Weather forecast**]({{<relref"/docs/meteorology">}})
   - [General circulation]({{<relref"/docs/meteorology/general_circulation">}})
   - [Wind]({{<relref"/docs/meteorology/wind">}})
@@ -45,6 +47,8 @@ headless: true
 
 - [**🗺 Buoyage and charts**]({{<relref"/docs/buoyage_system_and_map">}})
     - [Preventing collisions]({{<relref"/docs/buoyage_system_and_map/colregs">}})
+
+- [**Dinghy sailing glossary**]({{< relref "/docs/annexes/glossary" >}})
 
 - [**🏁 The regatta**]({{<relref"/docs/regatta">}})
   - [Getting a good start]({{<relref"/docs/regatta/getting_off_to_a_good_start">}})

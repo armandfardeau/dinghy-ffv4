@@ -84,3 +84,5 @@ A one-knot cross-current sets east for 15 minutes. How far will it carry you, as
 {{< /details >}}
 
 [Preventing collisions]({{< relref "/docs/buoyage_system_and_map/colregs" >}}) · [IALA buoyage system, R1001](https://www.iala.int/content/uploads/2022/05/C75-10.3.7-Revised-Recommendation-R1001-Ed2.0-The-IALA-Maritime-Buoyage-System-June-2022.pdf)
+
+[Fixing position and plotting a route]({{< relref "/docs/buoyage_system_and_map/position" >}})

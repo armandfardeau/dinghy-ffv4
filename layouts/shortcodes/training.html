@@ -1,0 +1,15 @@
+{{ $fr := eq .Page.Lang "fr" }}
+<div class="training">
+  {{ with .Site.GetPage "/docs/annexes/quiz" }}
+  <h2><a href="{{ .RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a></h2>
+  <p>{{ .Description }}</p>
+  {{ end }}
+  {{ with .Site.GetPage "/docs/annexes/examens" }}
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p>{{ .Description }}</p>
+  {{ end }}
+  {{ with .Site.GetPage "/docs/annexes/self-evaluation" }}
+  <h2><a href="{{ .RelPermalink }}">{{ cond $fr "Évaluer mes acquis sur l’eau" "Assess my skills on the water" }}</a></h2>
+  <p>{{ cond $fr "Choisissez un geste à montrer à votre moniteur et suivez vos acquis dans la grille." "Choose a skill to demonstrate to your instructor and update your checklist." }}</p>
+  {{ end }}
+</div>

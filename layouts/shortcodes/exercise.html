@@ -1,0 +1,58 @@
+{{- $fr := eq .Page.Lang "fr" -}}
+{{- $id := .Get 0 -}}
+{{- $questions := index hugo.Data.exercises .Page.Lang $id -}}
+{{- if not $questions }}{{ errorf "Missing exercise %s in %s" $id .Page.Lang }}{{ end -}}
+{{- if not (.Page.Store.Get "exerciseAssets") }}
+  {{ .Page.Store.Set "exerciseAssets" true }}
+  {{ with resources.Get "exercise.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+  {{ with resources.Get "exercise.js" | minify | fingerprint }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
+{{ end }}
+<form class="sailing-quiz" data-exercise="{{ $id }}" autocomplete="off"
+      data-right="{{ cond $fr "Bonne réponse" "Correct" }}"
+      data-wrong="{{ cond $fr "À revoir" "Review" }}"
+      data-grade="{{ cond $fr "Indiquez vos points sous chaque correction, puis validez le score." "Mark each answer below its explanation, then confirm your score." }}"
+      data-total="{{ cond $fr "Calculer mon score" "Calculate score" }}">
+  <output tabindex="-1" aria-live="polite"></output>
+  {{ range $i, $q := $questions }}
+    <fieldset data-id="{{ $q.id }}" {{ if not $q.criteria }}data-correct="{{ $q.correct }}"{{ end }}>
+      <legend>{{ add $i 1 }}. {{ $q.question }}</legend>
+      {{ if $q.criteria }}
+        <label>{{ cond $fr "Votre raisonnement" "Your reasoning" }}
+          <textarea rows="3" required></textarea>
+        </label>
+      {{ else if $q.options }}
+        {{ range $j, $answer := $q.options }}
+          <label><input required type="radio" name="{{ $id }}-{{ $q.id }}" value="{{ $j }}"> {{ $answer }}</label>
+        {{ end }}
+      {{ else }}
+        <label>{{ $q.unit }} <input type="text" inputmode="decimal" required pattern="[-+]?[0-9]+([.,][0-9]+)?"></label>
+      {{ end }}
+      <details>
+        <summary>{{ cond $fr "Correction" "Answer" }}</summary>
+        {{ if $q.criteria }}
+          <ol>{{ range $q.criteria }}<li>{{ . | markdownify }}</li>{{ end }}</ol>
+        {{ else }}
+          <strong>{{ if $q.options }}{{ index $q.options $q.correct }}{{ else }}{{ $q.correct }} {{ $q.unit }}{{ end }}</strong> — {{ $q.explanation }}
+        {{ end }}
+        {{ with $.Site.GetPage $q.lesson }}
+          <a href="{{ .RelPermalink }}">{{ cond $fr "Revoir le cours" "Review the lesson" }} · {{ .Title }}</a>
+        {{ else }}{{ errorf "Missing lesson %s" $q.lesson }}{{ end }}
+      </details>
+      {{ with $q.criteria }}
+        <label hidden>{{ cond $fr "Critères remplis" "Criteria met" }}
+          <select disabled required>
+            <option value="">—</option>
+            {{ range seq 0 (len .) }}<option value="{{ . }}">{{ . }} / {{ len $q.criteria }}</option>{{ end }}
+          </select>
+        </label>
+      {{ end }}
+    </fieldset>
+  {{ end }}
+  <button type="submit" hidden>{{ cond $fr "Voir la correction" "Check answers" }}</button>
+  <button type="reset" hidden>{{ cond $fr "Recommencer" "Try again" }}</button>
+</form>
+<a href="{{ relref .Page "/docs/annexes/training" }}">{{ cond $fr "Tous les entraînements" "All practice activities" }}</a>

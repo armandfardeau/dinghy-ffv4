@@ -21,3 +21,5 @@ No (9). Wait safely clear of its path. Check both directions and drift before cr
 {{< /details >}}
 
 [IMO, COLREGs](https://www.imo.org/en/ourwork/safety/pages/preventing-collisions.aspx)
+
+[Working through COLREG encounters]({{< relref "/docs/buoyage_system_and_map/croisements" >}})

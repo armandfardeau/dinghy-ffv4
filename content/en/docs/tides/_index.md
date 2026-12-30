@@ -68,3 +68,5 @@ Situation A is **syzygy** while situation B is **quadrature**.
 
 **The quadrature** is the position of the stars such that their actions **cancel**, that is to say an Earth-Moon-Sun set at right angle. This corresponds to the **dead period**.
 {{< /columns >}}
+
+[Plotting ground track and compensating for current]({{< relref "/docs/tides/courants" >}})

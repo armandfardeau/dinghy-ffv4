@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**S’entraîner au niveau 4**]({{< relref "/docs/annexes/training" >}})
+
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})
     - [Circulation générale]({{<relref"/docs/meteorology/general_circulation">}})
     - [Le vent]({{<relref"/docs/meteorology/wind">}})
@@ -45,6 +47,8 @@ headless: true
 
 - [**🗺 Balisage et carte**]({{<relref"/docs/buoyage_system_and_map">}})
     - [Éviter les collisions]({{<relref"/docs/buoyage_system_and_map/colregs">}})
+
+- [**Lexique de la voile légère**]({{< relref "/docs/annexes/glossary" >}})
 
 - [**🏁 La régate**]({{<relref"/docs/regatta">}})
     - [Prendre un bon départ]({{<relref"/docs/regatta/getting_off_to_a_good_start">}})

@@ -29,3 +29,5 @@ Alerter immédiatement. Nommer le port et la jetée, donner distance et directio
 {{< /details >}}
 
 [Ministère chargé de la Mer](https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer) · [Numéros d’urgence](https://lannuaire.service-public.fr/)
+
+[Transmettre une alerte en VHF]({{< relref "/docs/chronologies/radio-vhf" >}})
