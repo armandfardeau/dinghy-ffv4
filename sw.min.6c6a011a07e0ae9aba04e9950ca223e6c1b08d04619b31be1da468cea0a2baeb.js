@@ -1,1 +1,0 @@
-navigator.serviceWorker&&navigator.serviceWorker.register("/dinghy-ffv4/sw.js",{scope:"/"})

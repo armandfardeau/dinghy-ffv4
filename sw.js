@@ -13,7 +13,7 @@ self.addEventListener("install", function (event) {
 
 self.addEventListener("fetch", (event) => {
   const request = event.request;
-  if (request.method !== "GET") {
+  if (request.method !== "GET" || !request.url.startsWith(self.registration.scope)) {
     return;
   }
 
@@ -26,6 +26,7 @@ self.addEventListener("fetch", (event) => {
       return caches
         .open(cacheName)
         .then((cache) => cache.put(request, response.clone()))
+        .catch(() => { /* A full cache must not block an online response. */ })
         .then(() => response);
     } else {
       return response;
