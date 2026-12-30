@@ -4,6 +4,8 @@
   <h2><a href="{{ .RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a></h2>
   <p>{{ .Description }}</p>
   {{ end }}
+  <h2>{{ cond $fr "Réviser par thème" "Practise by topic" }}</h2>
+  {{ partial "practice-topics.html" .Page }}
   {{ with .Site.GetPage "/docs/annexes/examens" }}
   <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
   <p>{{ .Description }}</p>

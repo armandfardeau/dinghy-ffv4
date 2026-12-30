@@ -1,4 +1,3 @@
----
 - id: isobar
   question: What does an isobar connect on a surface weather chart?
   options:
@@ -7,7 +6,8 @@
   - Points of equal wind speed
   correct: 1
   explanation: Atmospheric pressure is constant along the line. Its value is usually shown in hectopascals.
-  lesson: "/docs/meteorology/isobaric_map"
+  lesson: /docs/meteorology/isobaric_map
+  topic: weather
 - id: apparent
   question: Which wind direction does a moving dinghy’s wind indicator show?
   options:
@@ -16,7 +16,8 @@
   - Apparent wind
   correct: 2
   explanation: The wind felt on board also depends on the motion of the boat. The indicator follows this apparent wind.
-  lesson: "/docs/winds"
+  lesson: /docs/winds
+  topic: weather
 - id: tack
   question: The bow crosses through the wind as you change tack. Which manoeuvre is this?
   options:
@@ -25,7 +26,8 @@
   - Bearing away without changing tack
   correct: 0
   explanation: The bow passes through the wind in a tack. In a gybe the stern passes through the wind.
-  lesson: "/docs/chronologies/tacking_and_gybing"
+  lesson: /docs/chronologies/tacking_and_gybing
+  topic: handling
 - id: hour
   question: Low water is at 06:06 and high water at 12:12. How long is one tidal hour here?
   options:
@@ -34,7 +36,8 @@
   - 66 minutes
   correct: 1
   explanation: There are 366 minutes between the two extremes. One sixth of 366 is 61 minutes.
-  lesson: "/docs/tides/water_height_calculation"
+  lesson: /docs/tides/water_height_calculation
+  topic: tides
 - id: breeze
   question: The land heats up faster than the sea. Which way does an established sea breeze blow at the surface?
   options:
@@ -43,7 +46,8 @@
   - From sea to land
   correct: 2
   explanation: A sea breeze blows onshore. Background wind and terrain can alter the local pattern.
-  lesson: "/docs/meteorology/local_weather"
+  lesson: /docs/meteorology/local_weather
+  topic: weather
 - id: recall
   question: Which flag signals an individual recall in a race?
   options:
@@ -52,7 +56,8 @@
   - Orange flag
   correct: 0
   explanation: Flag X signals an individual recall. First Substitute signals a general recall.
-  lesson: "/docs/regatta/flags"
+  lesson: /docs/regatta/flags
+  topic: racing
 - id: gust
   question: The wind briefly increases and then returns to its previous strength. What is this called?
   options:
@@ -61,7 +66,8 @@
   - A tide
   correct: 1
   explanation: A gust is a short increase in wind speed. A lull is a decrease.
-  lesson: "/docs/winds/gust_of_wind"
+  lesson: /docs/winds/gust_of_wind
+  topic: weather
 - id: heel
   question: What do we call the sideways tilt of a dinghy?
   options:
@@ -70,7 +76,8 @@
   - Heel
   correct: 2
   explanation: Heel describes the sideways tilt of the hull. Heading is the direction the bow points.
-  lesson: "/docs/dinghy_mecanic/balance"
+  lesson: /docs/dinghy_mecanic/balance
+  topic: handling
 - id: range
   question: High water is 6.40 m and low water is 3.10 m. What is the tidal range?
   options:
@@ -79,7 +86,8 @@
   - 9.50 m
   correct: 0
   explanation: Subtract the low water height from the high water height. Their average does not give the range.
-  lesson: "/docs/tides/water_height_calculation"
+  lesson: /docs/tides/water_height_calculation
+  topic: tides
 - id: righting
   question: What does righting a dinghy mean?
   options:
@@ -88,4 +96,59 @@
   - Lowering the sail
   correct: 1
   explanation: A capsize overturns the dinghy. Righting brings it upright again.
-  lesson: "/docs/chronologies/resalage"
+  lesson: /docs/chronologies/resalage
+  topic: handling
+- id: gybe
+  topic: handling
+  question: Which end of the boat passes through the wind in a gybe?
+  correct: 1
+  explanation: The wind crosses from one side to the other over the stern.
+  lesson: /docs/chronologies/tacking_and_gybing
+  options:
+  - Bow
+  - Stern
+  - Only the centreboard
+- id: signal
+  topic: racing
+  question: Which flag signals a general recall?
+  correct: 2
+  explanation: First Substitute signals a general recall. Flag X signals an individual recall.
+  lesson: /docs/regatta/flags
+  options:
+  - X
+  - Orange
+  - First Substitute
+- id: race
+  topic: racing
+  question: How many boats compete in a match race?
+  correct: 0
+  explanation: A match is a duel between two boats, unlike a fleet race.
+  lesson: /docs/regatta
+  options:
+  - Two
+  - Three
+  - Four
+- id: minutes
+  topic: tides
+  question: From low water at 08:12 to high water at 14:06, how many minutes are in one tidal hour?
+  correct: 59
+  explanation: 354 minutes divided by six gives 59 minutes.
+  lesson: /docs/tides/water_height_calculation
+  unit: minutes
+- id: difference
+  topic: tides
+  question: High water is 4.7 m and low water is 2.2 m. What is the tidal range in metres?
+  correct: 2.5
+  explanation: The difference between these heights is 2.5 m.
+  lesson: /docs/tides/water_height_calculation
+  unit: m
+- id: lull
+  topic: weather
+  question: What is a temporary drop in wind speed called?
+  correct: 1
+  explanation: A lull is a brief decrease in wind speed.
+  lesson: /docs/winds/gust_of_wind
+  options:
+  - A gust
+  - A lull
+  - A shift
