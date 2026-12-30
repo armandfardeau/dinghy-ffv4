@@ -1,12 +1,30 @@
-{{ if .Page.Params.Navigation }}
+{{ if or .Params.navigation .Params.practice }}
 <div class="nav-wrapper">
     <h5>{{ i18n "bottom_navigation" }}</h5>
-    <nav>
+    <nav{{ if .Params.practice }} class="practice-nav"{{ end }}>
+        {{ if .Params.practice }}
+        {{/* Hugo Next points to the preceding entry in an ascending collection. */}}
+        {{ $workshops := partial "docs/workshops.html" .Site }}
+        {{ with $workshops.Next . }}
+        <a class="book-btn" rel="prev" href="{{ .RelPermalink }}">
+            <span>{{ i18n "practice_previous" }}<br>{{ .Title }}</span>
+        </a>
+        {{ end }}
+        <a class="book-btn practice-index" href="{{ .Site.Home.RelPermalink }}#workshops">
+            <span>{{ i18n "practice_index" }}</span>
+        </a>
+        {{ with $workshops.Prev . }}
+        <a class="book-btn" rel="next" href="{{ .RelPermalink }}">
+            <span>{{ i18n "practice_next" }}<br>{{ .Title }}</span>
+        </a>
+        {{ end }}
+        {{ else }}
         {{ range .Page.Params.navigation }}
         {{ with $.Site.GetPage . }}
         <a class="book-btn" href="{{ .RelPermalink }}">
             <span>{{ .Title }}</span>
         </a>
+        {{ end }}
         {{ end }}
         {{ end }}
     </nav>

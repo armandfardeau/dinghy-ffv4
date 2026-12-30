@@ -282,3 +282,12 @@
   translation: "Naviguer en groupe de pratiquants solidaires."
 - id: level_8_section_3_subsection_2_item_4_title
   translation: "Organiser les tâches collectives."
+
+- id: practice_previous
+  translation: "Précédent"
+
+- id: practice_index
+  translation: "Ateliers et examens blancs"
+
+- id: practice_next
+  translation: "Suivant"
