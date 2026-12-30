@@ -21,6 +21,7 @@ BookToC: false
     {{< button_link title="🔂 Manoeuvres" relref="/docs/chronologies" class="book-btn" >}}
     {{< button_link title="🌊 Tides" relref="/docs/tides" class="book-btn" >}}
     {{< button_link title="🗺 Buoyage and charts" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
+    {{< button_link title="📖 Dinghy sailing glossary" relref="/docs/annexes/glossary" class="book-btn" >}}
     {{< button_link title="🏁 Regatta" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
 

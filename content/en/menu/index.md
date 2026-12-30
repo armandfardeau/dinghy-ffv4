@@ -64,6 +64,7 @@ headless: true
   - [Self-evaluation by level]({{<relref"/docs/annexes/self-evaluation">}})
   - [Self-evaluation by skill]({{<relref"/docs/annexes/skill-tree">}})
   - [Plan a sail]({{<relref"/docs/annexes/passage">}})
+  - [Teaching in English]({{< relref "/docs/annexes/teaching-in-english" >}})
   - [How to rig a laser]({{<relref"/docs/annexes/laser_rigging">}})
   - [Recognize clouds]({{<relref"/docs/annexes/clouds_recognition">}})
   - [Meteorological Fronts]({{<relref"/docs/annexes/annexe-fronts">}})
