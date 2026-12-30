@@ -490,11 +490,11 @@ Cas pratique à Bananec # Une plage paraît vide. Une corde protège le haut de 
 Correction Ne déplacez pas la corde. Si le groupe ne peut débarquer et stocker les bateaux sans empiéter, utilisez le repli autorisé. Une photo ou le rapport de suivi de 2025 ne donne pas l’autorisation du jour. La coque flotte au-dessus du sable mais la chaîne traverse un herbier. Le choix est-il satisfaisant ?
 Correction Non. Reconsidérez toute la zone balayée au changement de vent et de marée. Au retour, répartissez collecte des déchets et chutes de bouts, rangement et signalement au club des dégradations observées. Revenir à ma grille
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:57,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
+`}),e.add({id:58,href:"/dinghy-ffv4/docs/",title:"Cours de voile légère",section:"Cours théorique Niveau 4 FFV",content:`Retrouvez les cours de dériveur par thème, de la météo à la régate, et préparez votre prochaine sortie.
+Météo Vents Mécanique du dériveur Réglages Manœuvres Marées Balisage et carte Régate Auto-évaluation Préparer une sortie `}),e.add({id:59,href:"/dinghy-ffv4/icons-credits/",title:"Crédits des illustrations",section:"Cours théorique Niveau 4 FFV",content:`Google
 Those-icons
 Ludomił Sawicki
-`}),e.add({id:59,href:"/dinghy-ffv4/docs/",title:"Cours de voile légère",section:"Cours théorique Niveau 4 FFV",content:`Retrouvez les cours de dériveur par thème, de la météo à la régate, et préparez votre prochaine sortie.
-Météo Vents Mécanique du dériveur Réglages Manœuvres Marées Balisage et carte Régate Auto-évaluation Préparer une sortie `}),e.add({id:60,href:"/dinghy-ffv4/docs/annexes/glossary/",title:"Lexique de la voile légère",section:"Cours de voile légère",content:`Retrouvez les termes du dériveur et ouvrez chaque définition pour accéder au cours illustré.
+`}),e.add({id:60,href:"/dinghy-ffv4/docs/annexes/glossary/",title:"Lexique de la voile légère",section:"Cours de voile légère",content:`Retrouvez les termes du dériveur et ouvrez chaque définition pour accéder au cours illustré.
 Abattre — Éloigner l’avant du bateau de la direction d’où vient le vent.
 Brise de mer — Vent local qui souffle de la mer vers la terre lorsque la terre se réchauffe plus vite que l’eau.
 Dessalage — Chavirage du dériveur. Le redresser s’appelle le ressalage.
