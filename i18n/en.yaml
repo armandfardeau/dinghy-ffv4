@@ -13,117 +13,117 @@
 - id: level_2_title
   translation: "Yellow level"
 - id: level_3_title
-  translation: "Yellow Orange Level"
+  translation: "Yellow / Orange level"
 - id: level_4_title
-  translation: "Level Orange"
+  translation: "Orange level"
 - id: level_5_title
-  translation: "Orange Green Level"
+  translation: "Orange / Green level"
 - id: level_6_title
-  translation: "Level Green"
+  translation: "Green level"
 - id: level_7_title
-  translation: "Level Blue"
+  translation: "Blue level"
 - id: level_8_title
-  translation: "Level Violet"
+  translation: "Violet level"
 - id: section_1_title
-  translation: "Technical"
+  translation: "Technique"
 - id: section_2_title
-  translation: "Security"
+  translation: "Safety"
 - id: section_3_title
-  translation: "Marine Sense Environment"
+  translation: "Seamanship and environment"
 - id: level_1_section_1_subsection_1_title
   translation: "Launching and boarding"
 - id: level_1_section_1_subsection_2_title
-  translation: "Direct trajectories"
+  translation: "Direct courses"
 - id: level_1_section_2_subsection_1_title
   translation: "Apply the safety instructions given by the instructor."
 - id: level_1_section_3_subsection_1_title
   translation: "Environment"
 - id: level_2_section_1_subsection_1_title
-  translation: "Stop"
+  translation: "Stopping"
 - id: level_2_section_1_subsection_2_title
   translation: "Change of tack"
 - id: level_2_section_2_subsection_1_title
   translation: "Apply the safety instructions given by the instructor."
 - id: level_2_section_3_subsection_1_title
-  translation: "Marine sense"
+  translation: "Seamanship"
 - id: level_3_section_1_subsection_1_title
-  translation: "Direct trajectories"
+  translation: "Direct courses"
 - id: level_3_section_2_subsection_1_title
   translation: "Know and respect the procedures and basic safety maneuvers."
 - id: level_3_section_3_subsection_1_title
   translation: "Environment"
 - id: level_3_section_3_subsection_2_title
-  translation: "Marine sense"
+  translation: "Seamanship"
 - id: level_4_section_1_subsection_1_title
-  translation: "Direct trajectories"
+  translation: "Direct courses"
 - id: level_4_section_1_subsection_2_title
-  translation: "Indirect trajectories"
+  translation: "Indirect courses"
 - id: level_4_section_2_subsection_1_title
   translation: "Know and respect the procedures and basic safety maneuvers."
 - id: level_4_section_3_subsection_1_title
-  translation: "Marine sense"
+  translation: "Seamanship"
 - id: level_5_section_1_subsection_1_title
-  translation: "Overpowered driving"
+  translation: "Sailing when overpowered"
 - id: level_5_section_1_subsection_2_title
-  translation: "Anticipation of trajectories and paces"
+  translation: "Planning courses and points of sail"
 - id: level_5_section_2_subsection_1_title
   translation: "Ensure safety under normal navigation conditions."
 - id: level_5_section_3_subsection_1_title
-  translation: "Marine sense"
+  translation: "Seamanship"
 - id: level_5_section_3_subsection_2_title
   translation: "Environment"
 - id: level_6_section_1_subsection_1_title
-  translation: "Overpowered driving"
+  translation: "Sailing when overpowered"
 - id: level_6_section_1_subsection_2_title
-  translation: "Anticipation of trajectories and paces"
+  translation: "Planning courses and points of sail"
 - id: level_6_section_1_subsection_3_title
   translation: "Coordination"
 - id: level_6_section_1_subsection_4_title
-  translation: "Material preparation"
+  translation: "Preparing equipment"
 - id: level_6_section_2_subsection_1_title
   translation: "Ensuring safety under normal navigation conditions."
 - id: level_6_section_3_subsection_1_title
   translation: "Launching the boat."
 - id: level_7_section_1_subsection_1_title
-  translation: Direct trajectories (underpower and overpower)
+  translation: "Direct courses when underpowered or overpowered"
 - id: level_7_section_1_subsection_2_title
-  translation: Indirect trajectories (underpower and overpower)
+  translation: "Indirect courses when underpowered or overpowered"
 - id: level_7_section_1_subsection_3_title
   translation: Coordination
 - id: level_7_section_1_subsection_4_title
-  translation: Overpowering
+  translation: "Sailing when overpowered"
 - id: level_7_section_2_subsection_1_title
   translation: Master the procedures to limit the risks in case of unusual situations (damage, strong wind, calm ...).
 - id: level_7_section_3_subsection_1_title
   translation: Environment
 - id: level_7_section_3_subsection_2_title
-  translation: Marine sense
+  translation: "Seamanship"
 - id: level_8_section_1_subsection_1_title
-  translation: Direct trajectories (underpower and overpower)
+  translation: "Direct courses when underpowered or overpowered"
 - id: level_8_section_1_subsection_2_title
-  translation: Indirect trajectories (underpower and overpower)
+  translation: "Indirect courses when underpowered or overpowered"
 - id: level_8_section_1_subsection_3_title
-  translation: Reaction Adaptation
+  translation: "Reacting and adapting"
 - id: level_8_section_2_subsection_1_title
-  translation: Evolve safely over a longer period of time and in wider areas.
+  translation: "Sail safely for longer periods over a wider area."
 - id: level_8_section_3_subsection_1_title
   translation: Environment
 - id: level_8_section_3_subsection_2_title
-  translation: Marine sense
+  translation: "Seamanship"
 - id: level_1_section_1_subsection_1_item_1_title
-  translation: "Orient the support before embarking."
+  translation: "Position the boat or board relative to the wind before boarding."
 - id: level_1_section_1_subsection_1_item_2_title
-  translation: "Embark without compromising the balance."
+  translation: "Get aboard without upsetting the balance of the boat or board."
 - id: level_1_section_1_subsection_2_item_1_title
-  translation: "Inflate the sail to move forward."
+  translation: "Fill the sail to get moving."
 - id: level_1_section_1_subsection_2_item_2_title
   translation: "Use the helm to steer."
 - id: level_1_section_2_subsection_1_item_1_title
-  translation: "Equip yourself with the proposed equipment."
+  translation: "Put on the equipment provided."
 - id: level_1_section_2_subsection_1_item_2_title
   translation: "Pay attention to safety tips."
 - id: level_1_section_3_subsection_1_item_1_title
-  translation: "Bring your garbage to the ground."
+  translation: "Take your rubbish back ashore."
 - id: level_2_section_1_subsection_1_item_1_title
   translation: "Use the sail to slow down."
 - id: level_2_section_1_subsection_1_item_2_title
@@ -133,23 +133,23 @@
 - id: level_2_section_1_subsection_2_item_2_title
   translation: "Move to change sides without compromising the maneuver."
 - id: level_2_section_2_subsection_1_item_1_title
-  translation: "Prepare for towing"
+  translation: "Prepare to be towed."
 - id: level_2_section_3_subsection_1_item_1_title
-  translation: "Make two knots."
+  translation: "Tie two nautical knots."
 - id: level_2_section_3_subsection_1_item_2_title
   translation: "Report polluting or dangerous objects."
 - id: level_2_section_3_subsection_1_item_3_title
-  translation: "On the beach or when standing on the water, know where the wind is coming from."
+  translation: "Identify the wind direction on the beach or while stationary on the water."
 - id: level_2_section_3_subsection_1_item_4_title
   translation: "Respect the instructions for preserving the environments encountered."
 - id: level_3_section_1_subsection_1_item_1_title
-  translation: "Adapt the opening of the sail to the pace."
+  translation: "Trim the sail for the point of sail."
 - id: level_3_section_1_subsection_1_item_2_title
-  translation: "Keep a fixed trajectory."
+  translation: "Hold a steady course."
 - id: level_3_section_1_subsection_1_item_3_title
-  translation: "Move to balance the support laterally."
+  translation: "Shift your weight to keep the boat or board level."
 - id: level_3_section_1_subsection_1_item_4_title
-  translation: "Shock or tuck the sail to compensate for an unbalanced support."
+  translation: "Ease or sheet in to restore balance."
 - id: level_3_section_2_subsection_1_item_1_title
   translation: "Report difficulties."
 - id: level_3_section_2_subsection_1_item_2_title
@@ -159,27 +159,27 @@
 - id: level_3_section_3_subsection_2_item_2_title
   translation: "Locate your starting area."
 - id: level_4_section_1_subsection_1_item_1_title
-  translation: "Use the trapeziususpension recall to balance the support laterally"
+  translation: "Hike out, use the trapeze or lean out on the harness to keep the boat or board level."
 - id: level_4_section_1_subsection_2_item_1_title
-  translation: "Adjust the trajectory to a given sail opening."
+  translation: "Adjust your heading to suit a given sail trim."
 - id: level_4_section_1_subsection_2_item_2_title
-  translation: "Turn and gybe without stopping."
+  translation: "Tack and gybe without stopping."
 - id: level_4_section_1_subsection_2_item_3_title
-  translation: "Choose trajectories that allow you to win to windward or leeward."
+  translation: "Choose courses that make progress upwind or downwind."
 - id: level_4_section_2_subsection_1_item_1_title
-  translation: "To regroup."
+  translation: "Regroup on the water."
 - id: level_4_section_2_subsection_1_item_2_title
-  translation: "Experiment with common safety maneuvers in adapted conditions (participate in the reeling of a boat, putting on the cape ... )."
+  translation: "Practice safety maneuvers in controlled conditions, including helping to right a capsized boat and heaving to."
 - id: level_4_section_3_subsection_1_item_1_title
   translation: "Know the dynamics of the tides, or the possible movements of water in inland water bodies."
 - id: level_4_section_3_subsection_1_item_2_title
   translation: "Evaluate wind strength and sea state."
 - id: level_5_section_1_subsection_1_item_1_title
-  translation: "Maintain the balance of the support using the sail (upwind)."
+  translation: "Use sail trim to keep the boat or board balanced when close-hauled."
 - id: level_5_section_1_subsection_1_item_2_title
   translation: "Tack and gybe while controlling balance."
 - id: level_5_section_1_subsection_2_item_1_title
-  translation: "Represent the trajectories to follow and the points of sail to take to reach a given point on the water."
+  translation: "Plan the courses and points of sail needed to reach a destination."
 - id: level_5_section_2_subsection_1_item_1_title
   translation: "Participate in the selection of a sailing program or area."
 - id: level_5_section_2_subsection_1_item_2_title
@@ -189,15 +189,15 @@
 - id: level_5_section_3_subsection_1_item_2_title
   translation: "Respect other users of the navigation area."
 - id: level_5_section_3_subsection_2_item_1_title
-  translation: "Know the protected natural species of the practice site."
+  translation: "Identify protected species in the sailing area."
 - id: level_6_section_1_subsection_1_item_1_title
-  translation: "Maintain the balance of the support using the bar (downwind)."
+  translation: "Use the helm to keep the boat balanced downwind."
 - id: level_6_section_1_subsection_2_item_1_title
-  translation: "Identify your sailing pace."
+  translation: "Identify your point of sail."
 - id: level_6_section_1_subsection_3_item_1_title
   translation: "Know and perform the tasks of each position during maneuvers."
 - id: level_6_section_1_subsection_4_item_1_title
-  translation: "Adapt the surface (sail change, reefing) and adjust the volume of the sails in statics (downhaul, cuningham, trim, battens)."
+  translation: "Adjust sail area by changing sails or reefing, and set sail shape before sailing using the downhaul, Cunningham, outhaul and battens."
 - id: level_6_section_2_subsection_1_item_1_title
   translation: "Evaluate the requirements of a navigation situation."
 - id: level_6_section_2_subsection_1_item_2_title
@@ -205,53 +205,53 @@
 - id: level_6_section_3_subsection_1_item_1_title
   translation: "Know the fundamentals of seamanship in order to ensure emergency repairs."
 - id: level_6_section_3_subsection_1_item_2_title
-  translation: "Know the main regulations related to the sites"
+  translation: "Know the main rules that apply to the sailing area."
 - id: level_6_section_3_subsection_1_item_3_title
-  translation: "Locate the presence and direction of the current."
+  translation: "Detect the current and identify its direction."
 - id: level_7_section_1_subsection_1_item_1_title
-  translation: "Move to maintain the attitude of the support in longitudinal and lateral."
+  translation: "Shift your weight to control fore-and-aft trim and heel."
 - id: level_7_section_1_subsection_1_item_2_title
-  translation: "Adapt settings to suit the wind and sea conditions to facilitate steering."
+  translation: "Adjust sail trim for the point of sail, wind and sea conditions to make steering easier."
 - id: level_7_section_1_subsection_2_item_1_title
-  translation: "Tack and gybe while controlling the angle of exit (upwind, downwind, downwind)."
+  translation: "Control the exit angle after a tack or gybe (close-hauled, reaching or running)."
 - id: level_7_section_1_subsection_2_item_2_title
-  translation: "To reach a point on the water without unnecessarily increasing the course (notion of frame)."
+  translation: "Use laylines to reach a destination without sailing unnecessary distance."
 - id: level_7_section_1_subsection_3_item_1_title
   translation: "Occupy each position during maneuvers, in coordination with the rest of the crew."
 - id: level_7_section_1_subsection_4_item_1_title
-  translation: "Coordinate helm and sheeting actions to balance the boat without changing speed."
+  translation: "Coordinate steering and sheet trim to balance the boat without changing the point of sail."
 - id: level_7_section_2_subsection_1_item_1_title
   translation: "Know the alert and reporting procedures."
 - id: level_7_section_2_subsection_1_item_2_title
   translation: "Choose, from the available equipment, the one suitable for your level and conditions."
 - id: level_7_section_2_subsection_1_item_3_title
-  translation: "Mastering reeling in strong winds."
+  translation: "Right a capsized boat in strong winds."
 - id: level_7_section_2_subsection_1_item_4_title
-  translation: "Breaking free on the water, returning under reduced sail or with the oar."
+  translation: "Unrig on the water and return under reduced sail, by rowing or by paddling with your hands."
 - id: level_7_section_3_subsection_1_item_1_title
   translation: "Know the rules of access and preservation of natural sites."
 - id: level_7_section_3_subsection_2_item_1_title
-  translation: "Choose a navigation area according to the dangers and the available weather information allowing an easy return even in case of deteriorating conditions."
+  translation: "Choose a sailing area that allows an easy return even if conditions deteriorate, taking hazards and forecasts into account."
 - id: level_7_section_3_subsection_2_item_2_title
-  translation: "Knowing where you are on the water."
+  translation: "Identify your position on the water."
 - id: level_7_section_3_subsection_2_item_3_title
   translation: "Participate in collective tasks."
 - id: level_8_section_1_subsection_1_item_1_title
-  translation: "Coordinate the actions of bar-listening movement to optimize the speed"
+  translation: "Coordinate steering, sheet trim and body movement to maximize speed."
 - id: level_8_section_1_subsection_1_item_2_title
   translation: "Continuously adjust sail trim and steering to the point of sail and changing wind and sea conditions to maximize speed."
 - id: level_8_section_1_subsection_2_item_1_title
-  translation: "Coordinate helm-listening-moving actions, to optimize windward or leeward gain."
+  translation: "Coordinate steering, sheet trim and body movement to maximize velocity made good upwind or downwind."
 - id: level_8_section_1_subsection_3_item_1_title
-  translation: "Choose the trajectory that brings you closer to the goal (adonnantesrefusantes)."
+  translation: "Use lifts and headers to choose the course that brings you closer to the target."
 - id: level_8_section_1_subsection_3_item_2_title
   translation: "Locate areas of potentially stronger or weaker wind and current."
 - id: level_8_section_2_subsection_1_item_1_title
-  translation: "Towing a boat (sail or motor)."
+  translation: "Tow another boat under sail or power."
 - id: level_8_section_2_subsection_1_item_2_title
-  translation: "Relate the landscape encountered to the nautical chart."
+  translation: "Match visible landmarks to the nautical chart."
 - id: level_8_section_2_subsection_1_item_3_title
-  translation: "Define and criticize your route, maintain an esteem."
+  translation: "Plan and review your route and keep a dead reckoning plot."
 - id: level_8_section_2_subsection_1_item_4_title
   translation: "Maintain the condition of the boat or board."
 - id: level_8_section_3_subsection_1_item_1_title
@@ -261,10 +261,10 @@
 - id: level_8_section_3_subsection_1_item_3_title
   translation: "Know the main elements of the maritime, lake or river heritage of the site."
 - id: level_8_section_3_subsection_2_item_1_title
-  translation: "Present the weather information useful for defining the navigation program."
+  translation: "Present the weather information needed to plan a sailing session."
 - id: level_8_section_3_subsection_2_item_2_title
-  translation: "Recognize the main phenomena likely to change the wind conditions within three hours"
+  translation: "Identify factors that could change wind conditions within three hours."
 - id: level_8_section_3_subsection_2_item_3_title
-  translation: "Sailing in a group of solidary practitioners."
+  translation: "Sail as a group and support one another."
 - id: level_8_section_3_subsection_2_item_4_title
   translation: "Organize collective tasks."
