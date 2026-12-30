@@ -1,0 +1,30 @@
+- id: b1
+  question: You are on port tack. A starboard tack sailing vessel approaches on a steady bearing at decreasing range. What risk and action?
+  criteria:
+  - Collision risk.
+  - Keep clear early and decisively and check that separation increases.
+  lesson: /docs/buoyage_system_and_map/croisements
+- id: b2
+  question: The boat stalls after a tack with the jib pulled in hard. Give each sailor a task.
+  criteria:
+  - The helm steers a course that allows acceleration with small corrections.
+  - The crew eases the jib slightly and trims progressively as speed builds.
+  lesson: /docs/chronologies/tacking_and_gybing
+- id: b3
+  question: The board breaks. The bow points at the slipway but the boat slides towards rocks. What do you check and when do you call?
+  criteria:
+  - Check ground track using landmarks.
+  - If you cannot clear the obstacle, call immediately without waiting for a repair.
+  lesson: /docs/chronologies/avaries
+- id: b4
+  question: After a capsize your crew is missing. Which signal and channel at sea?
+  criteria:
+  - Immediate distress, MAYDAY.
+  - VHF channel 16. Have club safety cover alerted too.
+  lesson: /docs/chronologies/radio-vhf
+- id: b5
+  question: You are 300 m south of Example Harbour red light, yellow hull, two aboard initially. What information takes priority?
+  criteria:
+  - Identify the dinghy and give position including direction, distance and named landmark.
+  - Report capsize, two people including one missing and need for immediate assistance. Keep listening.
+  lesson: /docs/chronologies/radio-vhf
