@@ -7,9 +7,11 @@ display_reading_time: false
 display_share_buttons: true
 ---
 
-{{< figure caption="Laséristes en compétition au portugal" src="images/laser-solo.jpg" >}}
+{{< figure caption="Laséristes en compétition au Portugal" src="images/laser-solo.jpg" >}}
 
-Table des matières :
+[Où en suis-je ?]({{< relref "/docs/annexes/self-evaluation" >}}) · [Préparer une sortie]({{< relref "/docs/annexes/passage" >}})
+
+## Cours
 {{< wrapper "home_menu" >}}
     {{< button_link title="🌦 Météo" relref="/docs/meteorology" class="book-btn" >}}
     {{< button_link title="💨 Les vents" relref="/docs/winds" class="book-btn" >}}

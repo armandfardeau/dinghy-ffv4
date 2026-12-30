@@ -223,25 +223,25 @@
 - id: level_6_section_3_subsection_1_item_3_title
   translation: "Locate the presence and direction of the current."
 - id: level_7_section_1_subsection_1_item_1_title
-  translation: "Move to maintain the attitude of the support in longitudinal and lateral."
+  translation: "Move to balance the hull fore and aft and side to side."
 - id: level_7_section_1_subsection_1_item_2_title
   translation: "Adapt settings to suit the wind and sea conditions to facilitate steering."
 - id: level_7_section_1_subsection_2_item_1_title
-  translation: "Tack and gybe while controlling the angle of exit (upwind, downwind, downwind)."
+  translation: "Tack and gybe while controlling the angle of exit (close-hauled, reaching, running)."
 - id: level_7_section_1_subsection_2_item_2_title
-  translation: "To reach a point on the water without unnecessarily increasing the course (notion of frame)."
+  translation: "Use laylines to reach a target without unnecessary distance."
 - id: level_7_section_1_subsection_3_item_1_title
   translation: "Occupy each position during maneuvers, in coordination with the rest of the crew."
 - id: level_7_section_1_subsection_4_item_1_title
-  translation: "Coordinate helm and sheeting actions to balance the boat without changing speed."
+  translation: "Coordinate helm and sheeting actions to balance the boat without changing point of sail."
 - id: level_7_section_2_subsection_1_item_1_title
   translation: "Know the alert and reporting procedures."
 - id: level_7_section_2_subsection_1_item_2_title
   translation: "Choose, from the available equipment, the one suitable for your level and conditions."
 - id: level_7_section_2_subsection_1_item_3_title
-  translation: "Mastering reeling in strong winds."
+  translation: "Right a capsized dinghy in strong winds."
 - id: level_7_section_2_subsection_1_item_4_title
-  translation: "Breaking free on the water, returning under reduced sail or with the oar."
+  translation: "De-rig afloat and return under reduced sail or by paddling."
 - id: level_7_section_3_subsection_1_item_1_title
   translation: "Know the rules of access and preservation of natural sites."
 - id: level_7_section_3_subsection_2_item_1_title
@@ -251,11 +251,11 @@
 - id: level_7_section_3_subsection_2_item_3_title
   translation: "Participate in collective tasks."
 - id: level_8_section_1_subsection_1_item_1_title
-  translation: "Coordinate the actions of bar-listening movement to optimize the speed"
+  translation: "Coordinate the actions of helm, sheet and body movement to optimize the speed"
 - id: level_8_section_1_subsection_1_item_2_title
   translation: "Continuously adjust sail trim and steering to the point of sail and changing wind and sea conditions to maximize speed."
 - id: level_8_section_1_subsection_2_item_1_title
-  translation: "Coordinate helm-listening-moving actions, to optimize windward or leeward gain."
+  translation: "Coordinate helm, sheet and body actions, to optimize windward or leeward gain."
 - id: level_8_section_1_subsection_3_item_1_title
   translation: "Choose the trajectory that brings you closer to the goal (adonnantesrefusantes)."
 - id: level_8_section_1_subsection_3_item_2_title

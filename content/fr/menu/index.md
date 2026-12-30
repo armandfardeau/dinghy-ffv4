@@ -54,6 +54,7 @@ headless: true
 
 - **➡️ Annexes**
     - [S'auto-évaluer]({{<relref"/docs/annexes/self-evaluation">}})
+    - [Préparer une sortie]({{<relref"/docs/annexes/passage">}})
     - [Comment gréer un laser]({{<relref"/docs/annexes/laser_rigging">}})
     - [Reconnaître les nuages]({{<relref"/docs/annexes/clouds_recognition">}})
     - [Les fronts]({{<relref"/docs/annexes/annexe-fronts">}})
