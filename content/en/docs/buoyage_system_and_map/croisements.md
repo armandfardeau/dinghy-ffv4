@@ -30,7 +30,9 @@ A must not impede B’s passage. Wait clear of B’s track, allowing for current
 
 ## Read day shapes
 
-**● ●** two balls vertically indicate a vessel not under command. **● ◆ ●** ball, diamond, ball indicate restricted ability to manoeuvre. Two cones apexes together identify a vessel engaged in fishing as defined by the rules. A sailing vessel underway generally keeps clear of all three (18). Look for additional shapes and check the activity.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 145" width="100%" aria-label="No command • Restricted • Fishing • Sail and power" role="img"><rect width="520" height="145" fill="#edf7fa"/><g fill="#101923"><circle cx="65" cy="38" r="13"/><circle cx="65" cy="84" r="13"/><circle cx="195" cy="26" r="13"/><circle cx="195" cy="96" r="13"/><path d="M195 42l13 19 -13 19 -13 -19Z M305 28h40l-20 33 20 33h-40l20 -33Z M435 44h40l-20 34Z"/><text x="65" y="132" font-size="14" text-anchor="middle">No command</text><text x="195" y="132" font-size="14" text-anchor="middle">Restricted</text><text x="325" y="132" font-size="14" text-anchor="middle">Fishing</text><text x="455" y="132" font-size="14" text-anchor="middle">Sail and power</text></g></svg>
+
+Two balls vertically indicate a vessel not under command. Ball, diamond, ball indicate restricted ability to manoeuvre. Two cones apexes together identify a vessel engaged in fishing as defined by the rules. A sailing vessel underway generally keeps clear of all three (18). Look for additional shapes and check the activity.
 
 **A sailing boat displays a cone apex down forward. What does it mean?**
 

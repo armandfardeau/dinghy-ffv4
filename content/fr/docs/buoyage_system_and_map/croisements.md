@@ -30,7 +30,9 @@ A ne doit pas gêner son passage. Attendez hors de la route de B, avec une marge
 
 ## Reconnaître les marques de jour
 
-**● ●** deux boules verticales indiquent un navire non maître de sa manœuvre. **● ◆ ●** boule, bicône puis boule indiquent une capacité de manœuvre restreinte. Deux cônes pointes réunies signalent un navire en pêche au sens du règlement. En règle générale un voilier en route s’écarte de ces trois catégories (18). Vérifiez l’activité réelle et les marques complémentaires.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 145" width="100%" aria-label="Non maître • Restreint • Pêche • Voile et moteur" role="img"><rect width="520" height="145" fill="#edf7fa"/><g fill="#101923"><circle cx="65" cy="38" r="13"/><circle cx="65" cy="84" r="13"/><circle cx="195" cy="26" r="13"/><circle cx="195" cy="96" r="13"/><path d="M195 42l13 19 -13 19 -13 -19Z M305 28h40l-20 33 20 33h-40l20 -33Z M435 44h40l-20 34Z"/><text x="65" y="132" font-size="14" text-anchor="middle">Non maître</text><text x="195" y="132" font-size="14" text-anchor="middle">Restreint</text><text x="325" y="132" font-size="14" text-anchor="middle">Pêche</text><text x="455" y="132" font-size="14" text-anchor="middle">Voile et moteur</text></g></svg>
+
+Deux boules verticales indiquent un navire non maître de sa manœuvre. Boule, bicône puis boule indiquent une capacité de manœuvre restreinte. Deux cônes pointes réunies signalent un navire en pêche au sens du règlement. En règle générale un voilier en route s’écarte de ces trois catégories (18). Vérifiez l’activité réelle et les marques complémentaires.
 
 **Un voilier montre un cône pointe en bas à l’avant. Que conclure ?**
 
