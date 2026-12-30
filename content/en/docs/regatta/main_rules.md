@@ -8,51 +8,40 @@ navigation:
   - "/docs/regatta/getting_off_to_a_good_start"
   - "/docs/regatta/flags"
 ---
-## Helm privileges
+## Who keeps clear?
 
-### Rule 10 - Starboard tack priority
-{{< columns >}}
-{{< figure caption="The sailboat in black shall not force the white to maneuver" src="../images/tribord.png" >}}
-<--->
-When two sailboats pass each other while sailing in opposite directions, the one on starboard tack (receiving the wind from starboard) has priority. The sailboat on the port tack must then maneuver so as not to interfere with the other.
-{{< /columns >}}
+Fleet racing examples use the **2025–2028** Racing Rules of Sailing. Check the edition and sailing instructions for your event. For encounters with non-racing vessels see [collision prevention]({{< relref "/docs/buoyage_system_and_map/colregs" >}}).
 
-### Rule 11 - Leeward Priority
-{{< columns >}}
-{{< figure caption="The windward sailboat shall not interfere with the leeward sailboat" src="../images/sous-vent.png" >}}
-<--->
-When two sailboats are under the same tack and their trajectories converge, the priority belongs to the leeward sailboat. The windward sailboat must not generate the trajectory of the leeward sailboat or force it to maneuver.
+{{< figure caption="10 · Opposite tacks" src="../images/tribord.png" >}}
 
-On the other hand, the leeward sailboat may not interfere with the windward sailboat **beyond the upwind**.
-{{< /columns >}}
+Port tack keeps clear of starboard tack even when courses are not opposite.
 
-### Rule 12 - Catch-up priority
-{{< columns >}}
-{{< figure caption="The catching sailboat shall not interfere with the sailboat ahead" src="../images/devant.png" >}}
-<--->
-When a sailboat catches up with another, the right of way belongs to the overtaken sailboat.
+{{< figure caption="11 · Same tack, overlapped" src="../images/sous-vent.png" >}}
 
-The overtaking sailboat must not interfere with the sailboat in front of it.
-{{< /columns >}}
+When overlapped on the same tack, windward keeps clear of leeward.
 
-### Rule 18 - Priority when passing the buoy
-{{< columns >}}
-{{< figure caption="The innermost sailboat has priority" src="../images/passage-bouee.png" >}}
-<--->
-When passing a mark, the sailboat with priority is the one furthest inside the turn. Other sailboats will have to move aside if they interfere with the priority sailboat.
-{{< /columns >}}
+{{< figure caption="12 · Same tack, no overlap" src="../images/devant.png" >}}
 
-## Other rules
-### Rule 14 - Avoiding Contact
+A boat whose hull and equipment in normal position are entirely behind a line abeam from the aftermost point of the other boat’s hull and equipment in normal position is clear astern and keeps clear. Reassess when an overlap begins.
 
-Participants shall avoid contact if reasonably possible, however a yacht in priority :
+## Limits on right of way
 
-- need not act to avoid contact until it is clear that the other will not.
-- must be exonerated if it violates this rule and the contact causes no damage or injury.
+While tacking, keep clear from head to wind until on a close-hauled course (13). Avoid contact whenever reasonably possible (14). On gaining right of way initially give the other boat room to keep clear unless you gained it through her action (15). When changing course give her room to keep clear (16.1).
 
-### Rule 15 - Acquiring the right of way
-A yacht when acquiring the right of way must allow time and space for the other to keep clear. Unless it acquires the right of way due to an action on its part.
+## Mark-room (18)
 
-### Rule 42 - Propulsion rule
+{{< figure caption="Check overlap at zone entry" src="../images/passage-bouee.png" >}}
 
-Any means of propulsion other than wind and water are prohibited.
+Two dinghies on the same tack must leave the same leeward mark on the same side. In this simple case look when the first reaches the zone of three of her hull lengths. If overlapped, the outside boat gives the inside boat mark-room. Otherwise the boat still outside the zone gives the other mark-room. Check exceptions, including opposite tacks on a beat to windward where rule 18 does not apply.
+
+Does the inside windward boat automatically gain right of way?
+
+{{< details title="Answer" >}}
+No. She may be entitled to mark-room while still required to keep clear under rule 11. Room for the rounding does not guarantee a preferred tactical line.
+{{< /details >}}
+
+## Propulsion (42)
+
+Use wind and water to propel the boat. Crew movements to trim and steer are regulated. Check rule 42.3 exceptions, class rules and signals before pumping or rocking.
+
+[World Sailing](https://www.sailing.org/inside-world-sailing/rules-regulations/racingrules/) · [FFVoile](https://arbitrage.ffvoile.fr/regles-et-documents/regles-de-course-a-la-voile/)

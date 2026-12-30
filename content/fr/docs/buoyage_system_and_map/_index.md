@@ -6,31 +6,32 @@ display_share_buttons: true
 navigation:
   - "/"
 ---
-## Marques latérales
-Les marques latérales servent à baliser les chenaux réservées aux voiliers et aux bateaux. **Leur sens est toujours données pour un véhicule venant du large vers le port.**
+## Lire le chenal dans les deux sens
 
-### Chenal classique
+Sur la carte, repérez la région de balisage et le sens conventionnel indiqué par l’autorité locale. Il va généralement du large vers le port. En France métropolitaine (région A), dans ce sens, laissez les marques latérales rouges à bâbord et vertes à tribord. En région B, ces couleurs sont inversées.
 
-* Toute marque verte, de formes coniques, doit être laissée à tribord en entrant au port.
-* Toute marque rouge, de forme cylindrique, doit être laissée à bâbord en entrant au port.
+{{< figure caption="Marques latérales en région A" src="images/marques-laterales.jpg" >}}
 
-{{< figure caption="Marques latérales de chenal classique" src="images/marques-laterales.jpg" >}}
+Vous ressortez par le même chenal en sens inverse. Où laissez-vous les marques rouges en région A ?
 
-Moyen mnémotechnique: « En entrant au port, je porte un tricot vert et deux bas si rouges ».
+{{< details title="Réponse" >}}
+À tribord. Les marques restent en place, c’est votre sens de parcours qui change.
+{{< /details >}}
 
-### Chenal préféré
-{{< figure caption="Marques latérales avec chenal préféré" src="images/marques-laterales-prefere.jpg" >}}
-Si un chenal se divise, les marques de chenal secondaire ont en plus une bande rayée horizontale.
+À une bifurcation, une large bande horizontale de couleur opposée signale une marque de chenal préféré. Vérifiez le tracé et la profondeur de chaque branche.
+
+{{< figure caption="Chenal préféré" src="images/marques-laterales-prefere.jpg" >}}
+
 
 ## Cardinales
 
-Les cardinales servent à baliser un danger. IL faut observer la carte pour déterminer la nature exacte de celui-ci et le parer efficacement.
+Les cardinales servent à baliser un danger. Il faut observer la carte pour déterminer la nature exacte de celui-ci et le parer efficacement.
 
 Une balise cardinale indique la zone saine par rapport aux dangers
 **Exemple**: Une balise cardinale sud est placée au sud du danger, on doit donc passer au sud de celle-ci pour le parer.
 
 {{< figure caption="Balises cardinales" src="images/cardinal_marks.png" >}}
-Le marquage de couleur correspond aux pointes de la cardinales:
+Le marquage de couleur correspond aux pointes des cardinales:
 
 * Nord: bande noire en haut
 * Sud: Bande noire en bas
@@ -49,52 +50,40 @@ Cette marque signale un danger d’étendue restreinte. Elle est posée sur le
 
 {{< figure caption="Balise de danger isolé" src="images/isolated_danger.jpeg" >}}
 
-### Eaux saine
+### Eaux saines
 Cette marque signale qu’il n’y a pas de danger autour d’elle. On en voit à l’entrée de chenaux ou en mer comme repère d’un dispositif de séparation de trafic.
 
-{{< figure caption="Balise de d'eaux saine" src="images/safe_water.jpeg" >}}
+{{< figure caption="Marque d’eaux saines" src="images/safe_water.jpeg" >}}
 
 ### Marque à proximité des plages
 Cette marque signale une zone soumise à réglementation spéciale. On peut citer les bouées à proximité des côtes: zone des 300m, chenaux de sortie et entrée des engins de plages, ...
 
 {{< figure caption="Marque à proximité des plages" src="images/beach_marks.png" >}}
 
-### Danger nouveau grave
-Cette marque permet d’identifier les dangers qui ne sont pas encore signalés sur les cartes.
-Le danger nouveau est signalé par une combinaison de **2 latérales**, ou **2 cardinales** très rapprochées (20 mètres...).
-Les marques gardent dans ce cas leur signification. Leur doublement permet de les distinguer des autres.
+### Danger nouveau
 
-## La carte marine
+Un danger récent peut être signalé avant mise à jour de la carte. Certaines marques peuvent être doublées. Consultez les avis aux navigateurs et gardez vos distances.
 
-### Avant de commencer
+## Lire la carte depuis un dériveur
 
-Avant de commencer à travailler avec une carte, il faut vérifier quelques items : secteur couvert, échelle, année de l’édition et correction éventuelle, date des relevés ayant servis à tracer la carte.
+Vérifiez édition, corrections, échelle, unités et zéro des sondes. Utilisez la carte à jour du secteur. Les extraits ci-dessous servent à l’exercice.
 
-Il existe un code couleur selon l’altitude/profondeur du sol/fond.
+{{< figure caption="Abords de Concarneau" src="images/concarneau.png" >}}
 
-* Ocre / jaune : terres jamais recouvertes par la mer. Niveau de référence : niveau 0 des altitudes terrestres
-* Vert de gris : zone d’estran. Niveau de référence : zéro hydrographique. Les valeurs entières sont soulignées.
-* Bleu puis blanc : les profondeurs sont indiquées en mètre et dixièmes jusqu'à 20,9m.
+Repérez l’estran, les sondes et les lignes d’égale profondeur. Une hauteur découvrante soulignée indique une élévation au-dessus du zéro à retrancher de la hauteur de marée. Contrôlez la profondeur à l’aller et au retour.
 
-{{< figure caption="Carte marine aux abords de Concarneau" src="images/concarneau.png" >}}
+{{< figure caption="Amers près de Penfret" src="images/penfret.png" >}}
 
-### Phare et balise
+Choisissez deux amers identifiables au ras de l’eau. Leur superposition vous place sur une droite. Pour vous situer le long de cette droite, cherchez un second repère indépendant. Si un amer disparaît, gardez de la marge avant le danger.
 
-La position des balises est indiquée sur les cartes. Leurs formes sont proches des formes réelles. Les phares sont également reportés sur les cartes avec plus d’informations (hauteur, visibilité maximale, ...).
+{{< figure caption="Alignement à Concarneau" src="images/alignement-concarneau.png" >}}
 
-{{< figure caption="Amers aux abords de Penfret" src="images/penfret.png" >}}
+## Courant et dérive
 
-En voile légère on ne navigue généralement que de jour.
+Un courant traversier de 1 nœud vers l’est agit pendant 15 minutes. Quel décalage prévoir en supposant le courant constant et en négligeant la dérive due au vent ?
 
-### Utilisation de la carte en voile légère
-Sur un dériveur, il n’est pas aisé d’utiliser une carte comme dans un habitable. De plus, nous n’avons habituellement pas de compas pour maintenir un cap précis.
+{{< details title="Réponse" >}}
+1 × 15 / 60 = **0,25 mille marin vers l’est**, soit 463 m. Reportez ce déplacement à l’extrémité de la route sur l’eau pour tracer la route fond. Ajoutez séparément la dérive sous le vent. Vérifiez la route réelle avec les amers, surtout si le courant change au retour.
+{{< /details >}}
 
-Il est cependant aisé d'utiliser les alignements: ils vont nous permettre d’être sûr de passer au bon endroit d’un passage étroit entre deux dangers.
-
-Certains alignements sont directement donnés sur les cartes.
-
-Du fait de notre activité (voile légère avec très peu de tirant d’eau), certains alignements ne sont pas écrits.
-
-{{< figure caption="Alignement à l'entrée du port de Concarneau" src="images/alignement-concarneau.png" >}}
-
-Soyez critiques avec vos alignements: ils peuvent être difficile à tenir (alignement en arrière, vent refusant), ou bien invisible depuis le ras de l'eau.
+[Éviter les collisions]({{< relref "/docs/buoyage_system_and_map/colregs" >}}) · [Balisage AISM, R1001](https://www.iala.int/content/uploads/2022/05/C75-10.3.7-Revised-Recommendation-R1001-Ed2.0-The-IALA-Maritime-Buoyage-System-June-2022.pdf)
