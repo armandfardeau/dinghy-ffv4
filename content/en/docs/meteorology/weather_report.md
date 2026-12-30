@@ -30,3 +30,5 @@ It is also available on the Internet. The structure is always the same:
 - Date and time of the next bulletin
 
 When taking a written bulletin, since the flow is important, consider a pre-filled sheet and use abbreviations.
+
+[Turning a forecast into a sailing plan]({{< relref "/docs/meteorology/decision-meteo" >}})
