@@ -64,6 +64,7 @@ headless: true
     - [S’auto-évaluer par niveau]({{<relref"/docs/annexes/self-evaluation">}})
     - [S’auto-évaluer par compétence]({{<relref"/docs/annexes/skill-tree">}})
     - [Préparer une sortie]({{<relref"/docs/annexes/passage">}})
+    - [Enseigner en anglais]({{< relref "/docs/annexes/teaching-in-english" >}})
     - [Comment gréer un laser]({{<relref"/docs/annexes/laser_rigging">}})
     - [Reconnaître les nuages]({{<relref"/docs/annexes/clouds_recognition">}})
     - [Les fronts]({{<relref"/docs/annexes/annexe-fronts">}})

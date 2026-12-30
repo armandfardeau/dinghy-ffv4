@@ -24,6 +24,7 @@ display_share_buttons: true
     {{< button_link title="🔂 Les chronologies" relref="/docs/chronologies" class="book-btn" >}}
     {{< button_link title="🌊 Les marées" relref="/docs/tides" class="book-btn" >}}
     {{< button_link title="🗺 Balisage et carte" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
+    {{< button_link title="📖 Lexique de la voile" relref="/docs/annexes/glossary" class="book-btn" >}}
     {{< button_link title="🏁 La régate" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
 
