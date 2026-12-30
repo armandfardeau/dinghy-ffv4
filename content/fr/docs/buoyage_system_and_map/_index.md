@@ -87,3 +87,5 @@ Un courant traversier de 1 nœud vers l’est agit pendant 15 minutes. Quel déc
 {{< /details >}}
 
 [Éviter les collisions]({{< relref "/docs/buoyage_system_and_map/colregs" >}}) · [Balisage AISM, R1001](https://www.iala.int/content/uploads/2022/05/C75-10.3.7-Revised-Recommendation-R1001-Ed2.0-The-IALA-Maritime-Buoyage-System-June-2022.pdf)
+
+[Se positionner et construire une route sur carte]({{< relref "/docs/buoyage_system_and_map/position" >}})

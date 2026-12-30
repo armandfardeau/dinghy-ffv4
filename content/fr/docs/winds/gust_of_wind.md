@@ -1,11 +1,15 @@
 ---
+seoTitle: "Qu’est-ce qu’une risée ? Vent apparent et réglages en dériveur"
+description: "Comparez les effets d’une risée au près et au portant. Les tableaux détaillent le rôle de la barre, des écoutes et de l’équipage."
 title: "Passage d’une risée"
 weight: 3
 navigation:
   - "/docs/winds/changing_speed_with_fixed_real_wind_speed"
   - "/docs/winds"
 ---
-Une risée est une augmentation du vent réel. Ce tableau peut être pris à l’opposé pour le passage d’une molle (mais on essaye de les éviter). Un vent qui forcit (en restant stable en direction) fait adonner le vent apparent. L’objectif du bateau est de faire la route la plus directe.
+Une **risée** est un renforcement passager du vent. Une **molle** est au contraire une baisse passagère. Si le vent réel forcit sans tourner et que la vitesse du bateau reste la même, le [vent apparent]({{< relref "/docs/winds" >}}) vient davantage de l’arrière.
+
+Choisissez votre allure dans les onglets. Comparez la réaction du bateau aux [réglages en navigation]({{< relref "/docs/settings/dynamics" >}}).
 
 {{< tabs "Passage d’une risée" >}}
 {{< tab "Au près" >}}

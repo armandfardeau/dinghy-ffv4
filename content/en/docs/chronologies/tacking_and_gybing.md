@@ -40,3 +40,5 @@ In supervised light-air practice, watch how crew movement helps the turn and rec
 {{< youtubestart BR6ec_nPWbw 46 >}}
 
 In light air, watch when the boat returns to level trim. When racing check rule 42 limits before practising roll techniques.
+
+[Coordinating helm and crew in a double]({{< relref "/docs/chronologies/equipage" >}})

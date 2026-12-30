@@ -36,3 +36,5 @@ A nearby area clear of the channel and shoals with a rig manageable in gusts may
 Confirm arrival with your shore contact. Share stowage, inspection and fault reporting. Each sailor explains one decision they would change.
 
 [Safety and preparation](https://www.mer.gouv.fr/plaisance-et-loisirs-nautiques-decouvrez-les-bons-gestes-adopter) · [French biodiversity agency guide](https://www.ofb.gouv.fr/sites/default/files/Fichiers/Plaquettes%20et%20rapports%20instit/LivretEquipage_HD2_w.pdf)
+
+[Protecting habitats in the Glénan islands]({{< relref "/docs/annexes/glenan" >}})

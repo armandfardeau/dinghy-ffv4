@@ -1,4 +1,6 @@
 ---
+seoTitle: "Comment lire une carte isobarique en navigation ?"
+description: "Identifiez les isobares, le gradient de pression et les fronts sur une carte de surface grâce à un exemple annoté."
 title: "La carte isobarique"
 weight: 7
 display_reading_time: true
@@ -8,7 +10,9 @@ navigation:
   - "/docs/meteorology"
   - "/docs/meteorology/local_weather"
 ---
-## Présentation
+Sur une carte de surface, une **isobare** relie les points de même pression. Commencez par lire les valeurs, puis comparez l’écartement des lignes et repérez les [fronts]({{< relref "/docs/meteorology/frontology" >}}).
+
+## Lire la carte de surface
 
 La carte isobarique représente la situation barométrique actuelle ou prévue avec la position des fronts. Il existe plusieurs types de cartes : la carte de surface (qui représente la pression au niveau de la mer) et les cartes d’altitudes (représentant l’altitude géopotentielle à une pression donnée), cependant les cartes d’altitude sont plus complexes à interpréter. Une carte isobarique de surface peut être pointée, c'est-à-dire avec des relevés de vent et pression.
 

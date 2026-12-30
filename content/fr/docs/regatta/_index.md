@@ -1,4 +1,6 @@
 ---
+seoTitle: "Qu’est-ce qu’une régate à la voile ? Départ, parcours et règles"
+description: "Découvrez comment se déroule une régate en dériveur, du premier signal au passage des bouées. Comparez les parcours illustrés et les grades des épreuves."
 title: "🏁 La régate"
 weight: 1
 display_reading_time: true
@@ -7,12 +9,17 @@ navigation:
   - "/"
   - "/docs/regatta/getting_off_to_a_good_start"
 ---
-Une régate est une course de vitesse entre plusieurs bateaux, sur un parcours fermé.
+Une **régate** est une compétition entre bateaux. En voile légère, les équipages disputent une ou plusieurs courses sur un parcours défini à l’avance.
+
+Pour suivre votre première course, commencez par [repérer la ligne de départ]({{< relref "/docs/regatta/getting_off_to_a_good_start" >}}). Identifiez ensuite les [pavillons du comité]({{< relref "/docs/regatta/flags" >}}) et révisez les [règles de course]({{< relref "/docs/regatta/main_rules" >}}) avant d’aborder les bouées.
+
+## Course en flotte ou match racing ?
+
 Il existe deux grandes catégories de régates à la voile : la « régate en flotte », la plus répandue, et le « match racing », où seulement deux navires s'affrontent. Nous ne traiterons pas de ce dernier.
 
 Le terme régate est sémantiquement imprécis parce qu'il peut désigner (comme le fait le dictionnaire) une seule course isolée (c'est-à-dire la période où un bateau est en course selon la définition des RCV) ou bien un ensemble de courses courues dans une période continue (un jour, un week-end, etc.) Si la période est discontinue, selon les RCV [voir RCV A9], il s'agit d'une série.
 
-La régate peut avoir lieu sur un parcours fermé (ou construit). La zone d'arrivée est proche de la zone de départ, et le nombre de bord de près est (idéalement) égal au nombre de bord de portant.
+La régate peut avoir lieu sur un parcours fermé (ou construit). La zone d'arrivée est proche de la zone de départ, et le nombre de bords de près est (idéalement) égal au nombre de bord de portant.
 Elle peut aussi avoir lieu sur un parcours ouvert (raid sur plusieurs courses). Le nombre de courses au près et au portant étant équilibré. [cf : Guide de la régate Intersérie]
 
 Les compétitions de longue distance en haute mer ne sont pas désignées comme des régates mais comme des courses au large.
@@ -32,9 +39,9 @@ Il existe de nombreux autres parcours tels que le parcours « côtier » (grand 
 {{< columns >}}
 {{< figure caption="Parcours banane avec 2 bouées sous le vent et arrivée au travers" src="images/parcours-banane-1.jpeg" >}}
 <--->
-{{< figure caption="Parcours banane avec 1 bouées sous le vent et arrivée au travers" src="images/parcours-banane-2.jpeg" >}}
+{{< figure caption="Parcours banane avec 1 bouée sous le vent et arrivée au travers" src="images/parcours-banane-2.jpeg" >}}
 <--->
-{{< figure caption="Parcours banane avec 1 bouées sous le vent et arrivée au près" src="images/parcours-banane-3.jpeg" >}}
+{{< figure caption="Parcours banane avec 1 bouée sous le vent et arrivée au près" src="images/parcours-banane-3.jpeg" >}}
 {{< /columns >}}
 {{< /tab >}}
 {{< tab "Triangle olympique" >}}

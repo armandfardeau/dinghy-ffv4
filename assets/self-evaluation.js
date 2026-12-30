@@ -27,7 +27,14 @@ const setElement = (store, storageKey, key, value) => {
     }
 };
 
+let assessmentStarted = false;
+
 const registerItemState = (e) => {
+    if (!assessmentStarted && typeof gtag === "function") {
+        assessmentStarted = true;
+        gtag("event", "self_evaluation_start");
+    }
+
     if (e.checked) {
         setElement(storedItems, itemLocalStorageKey, e.id, "1");
     } else {

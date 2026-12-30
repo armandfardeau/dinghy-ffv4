@@ -1,4 +1,6 @@
 ---
+seoTitle: "Gîte et équilibre du dériveur"
+description: "Visualisez les centres de gravité et de carène pour comprendre comment le déplacement de l’équipage modifie l’équilibre du dériveur."
 title: "Les équilibres"
 weight: 3
 display_reading_time: true
@@ -8,6 +10,8 @@ navigation:
   - "/docs/dinghy_mecanic"
   - "/docs/dinghy_mecanic/direct-indirect-links"
 ---
+Quand le bateau prend de la gîte, il s’incline sur le côté. Comparez les schémas ci-dessous en observant ce qui change lorsque [l’équipage se déplace]({{< relref "/docs/settings/positions" >}}).
+
 ## Les équilibres statiques
 
 ### Le centre de gravité
