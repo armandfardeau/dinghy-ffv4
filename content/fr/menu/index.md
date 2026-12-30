@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**QCM niveau 4**]({{< relref "/docs/annexes/quiz" >}})
+
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})
     - [Circulation générale]({{<relref"/docs/meteorology/general_circulation">}})
     - [Le vent]({{<relref"/docs/meteorology/wind">}})

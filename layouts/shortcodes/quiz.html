@@ -1,0 +1,27 @@
+{{ $fr := eq .Page.Lang "fr" }}
+{{ with resources.Get "quiz.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end }}
+<form class="sailing-quiz" autocomplete="off"
+      data-right="{{ cond $fr "Bonne réponse" "Correct" }}"
+      data-wrong="{{ cond $fr "À revoir" "Review" }}">
+  <output tabindex="-1" aria-live="polite"></output>
+  {{ range $i, $q := .Page.Params.questions }}
+    <fieldset data-correct="{{ $q.correct }}">
+      <legend>{{ add $i 1 }}. {{ $q.question }}</legend>
+      {{ range $j, $answer := $q.options }}
+        <label><input required type="radio" name="question-{{ $i }}" value="{{ $j }}"> {{ $answer }}</label>
+      {{ end }}
+      <details>
+        <summary>{{ cond $fr "Correction" "Answer" }}</summary>
+        <strong>{{ index $q.options $q.correct }}</strong> — {{ $q.explanation }}
+        <a href="{{ relref $.Page $q.lesson }}">{{ cond $fr "Revoir le cours" "Review the lesson" }}</a>
+      </details>
+    </fieldset>
+  {{ end }}
+  <button type="submit" hidden>{{ cond $fr "Voir mon résultat" "Check answers" }}</button>
+  <button type="reset" hidden>{{ cond $fr "Recommencer" "Try again" }}</button>
+</form>
+{{ with resources.Get "quiz.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{ end }}
