@@ -24,10 +24,10 @@ Account for everyone and check where wind and current are taking you. If anyone 
 
 For a short sheltered distance, check whether paddling actually makes progress. For a tow agree the designated attachment, stop signal and release procedure with the operator. Keep hands and feet out of loops, watch for snatch loads and report problems immediately. Rehearse unloaded ashore first.
 
-**The tiller extension breaks. The tiller and rudder are intact. How do you keep steering?**
+**You are sailing close-hauled on starboard tack. The port shroud breaks, but the mast stays up. Your crew suggests tacking to sail home. What could happen if you tack?**
 
 {{< details title="Answer" >}}
-Move within reach of the tiller and steer with it directly. Adjust your position to keep the boat flat. The extension simply lets you reach the tiller from farther away.
+On this tack, the starboard shroud is to windward and supports the mast. After tacking, the broken port shroud would have to take that load. The mast could come down. Do not tack to sail home. Contact the safety boat and ask for assistance.
 {{< /details >}}
 
 **After a breakdown, your boat drifts straight towards a shore 0.2 nautical miles downwind. At a constant speed of 1 knot, how many minutes will it take to reach the shore?**

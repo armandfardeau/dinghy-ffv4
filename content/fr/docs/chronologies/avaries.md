@@ -24,10 +24,10 @@ Comptez les personnes et regardez où le vent et le courant vous poussent. Si un
 
 Pour une courte distance abritée, vérifiez si la pagaie permet vraiment de progresser. Pour un remorquage, convenez avec le pilote du point de traction prévu sur le support, du signal d’arrêt et de la procédure de largage. Maintenez mains et pieds hors des boucles, surveillez les à-coups et signalez immédiatement tout problème. Répétez d’abord à terre sans charge.
 
-**Le stick casse. La barre et le safran sont intacts. Comment continuez-vous à diriger le bateau ?**
+**Vous naviguez au près, tribord amures. Le hauban bâbord casse, mais le mât reste en place. Votre équipier propose de virer de bord pour rentrer. Quel risque prenez-vous en virant ?**
 
 {{< details title="Correction" >}}
-Rapprochez-vous de la barre pour la tenir directement en main. Adaptez votre position pour garder le bateau à plat. Le stick ne sert qu’à prolonger la barre pour pouvoir la manœuvrer à distance.
+Sur ce bord, le hauban tribord est au vent et retient le mât. Après le virement, ce serait au hauban bâbord de reprendre cet effort. Comme il est cassé, vous risquez de démâter. Ne virez pas pour rentrer. Prévenez le bateau de sécurité et demandez assistance.
 {{< /details >}}
 
 **Après une avarie, votre bateau dérive droit vers la côte, située à 0,2 mille nautique sous le vent. À une vitesse constante de 1 nœud, dans combien de minutes atteindrez-vous la côte ?**
