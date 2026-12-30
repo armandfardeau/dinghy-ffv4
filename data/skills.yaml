@@ -1,0 +1,657 @@
+---
+- id: helm
+  fr: Piloter le bateau
+  en: Steer the boat
+  icon: M3 5h18L12 21z M12 3v12m-4-4 4 4 4-4
+  groups:
+  - fr: Tenir un cap
+    en: Hold a course
+    lesson: chronologies/vent-et-mer
+    items:
+    - key: level_1_section_1_subsection_2_item_2
+      fr:
+        plain: Je sais tourner avec la barre.
+        example: Je passe entre deux bouées en choisissant de quel côté tourner.
+      en:
+        plain: I can steer with the tiller.
+        example: I steer between two buoys and choose which way to turn.
+    - key: level_2_section_1_subsection_1_item_2
+      fr:
+        plain: Je sais changer de direction pour perdre de la vitesse.
+        example: Je montre comment ralentir à la barre avant de rejoindre le groupe.
+      en:
+        plain: I can slow down by changing course.
+        example: I show how to slow the boat with the helm before rejoining the group.
+    - key: level_3_section_1_subsection_1_item_2
+      fr:
+        plain: Je sais aller tout droit sans zigzaguer.
+        example: Je vise un repère à terre et je corrige les petits écarts.
+      en:
+        plain: I can keep a steady course.
+        example: I aim at a landmark and correct small deviations.
+    - key: level_4_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais trouver le bon cap sans toucher au réglage de la voile.
+        example: Je garde la même longueur d’écoute, le cordage qui règle la voile, et je tourne jusqu’à ce que la voile porte bien.
+      en:
+        plain: I can find a course that suits a fixed sail setting.
+        example: I keep the sheet, the rope that controls the sail, still and steer until the sail draws cleanly.
+    - key: level_6_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais nommer ma direction par rapport au vent.
+        example: Quand le vent arrive de côté, je reconnais le vent de travers.
+      en:
+        plain: I can name my point of sail from the wind direction.
+        example: When the wind comes from the side, I recognise a beam reach.
+  - fr: Garder l’équilibre
+    en: Keep the boat balanced
+    lesson: dinghy_mecanic/balance
+    items:
+    - key: level_3_section_1_subsection_1_item_3
+      fr:
+        plain: Je sais où m’asseoir pour limiter la façon dont le bateau penche sur le côté.
+        example: Quand le vent faiblit, je me rapproche du centre du bateau.
+      en:
+        plain: I can move across the boat to keep it level.
+        example: When the breeze drops, I move closer to the centre.
+    - key: level_4_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais utiliser mon poids pour compenser l’inclinaison du bateau.
+        example: Sur un dériveur équipé de sangles, je montre à mon moniteur comment je me penche au rappel.
+      en:
+        plain: I can use my weight to counter the boat’s heel.
+        example: On a dinghy with toe straps, I show my instructor how I hike out.
+    - key: level_6_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais garder le bateau équilibré avec la barre quand le vent vient de l’arrière ou de trois quarts arrière.
+        example: Au largue, je montre comment une petite correction de cap agit sur l’inclinaison du bateau.
+      en:
+        plain: I can steer to keep the boat balanced when sailing off the wind.
+        example: On a broad reach, I show how a small course change affects heel.
+    - key: level_7_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais où me placer pour équilibrer le bateau d’avant en arrière et d’un côté à l’autre.
+        example: Mon équipier se déplace vers l’avant. Je change de place pour éviter que le nez du bateau s’enfonce ou que le bateau
+          penche.
+      en:
+        plain: I can balance the boat both fore and aft and from side to side.
+        example: When my crew moves forward, I shift my weight to keep the bow from digging in and the boat from heeling.
+  - fr: Choisir sa trajectoire
+    en: Choose a course
+    lesson: regatta/laylines
+    items:
+    - key: level_4_section_1_subsection_2_item_3
+      fr:
+        plain: Je sais quels chemins prendre pour avancer vers le vent ou m’en éloigner.
+        example: Je dessine les différents bords possibles pour rejoindre une bouée située face au vent.
+      en:
+        plain: I can choose courses to make progress upwind or downwind.
+        example: I sketch the legs I could sail to reach a buoy directly upwind.
+    - key: level_5_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais prévoir mon trajet et le côté d’où viendra le vent à chaque étape.
+        example: Avant de partir, je montre sur un dessin où je vais tourner et à quelle allure je naviguerai ensuite.
+      en:
+        plain: I can plan my route and picture the wind angle on each leg.
+        example: I draw where I will turn and name my next point of sail.
+    - key: level_7_section_1_subsection_2_item_2
+      fr:
+        plain: Je sais rejoindre mon objectif sans faire de détour inutile.
+        example: Pour atteindre une bouée au vent, je repère le moment où je peux virer et la rejoindre directement.
+      en:
+        plain: I can reach a target without sailing extra distance.
+        example: I spot when I can tack and sail straight to the windward mark.
+    - key: level_8_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais combiner la barre, le réglage de la voile et mes déplacements pour progresser plus vite vers mon objectif.
+        example: Sur deux bords de près, je compare la distance gagnée vers le vent en une minute avec deux réglages différents.
+      en:
+        plain: I can coordinate steering, sail trim and body position to make better progress upwind or downwind.
+        example: I compare how far upwind I get in one minute with two different combinations of course and trim.
+    - key: level_8_section_1_subsection_3_item_1
+      fr:
+        plain: Je sais profiter d’un changement de direction du vent pour me rapprocher de mon but.
+        example: Au près, je repère si le vent me permet de viser plus près de la bouée ou s’il m’en écarte. J’explique mon choix de
+          bord.
+      en:
+        plain: I can use a wind shift to get closer to my target.
+        example: Sailing upwind, I notice whether a shift lets me point closer to the mark or forces me away. I explain which tack I
+          choose.
+- id: trim
+  fr: Régler ses voiles
+  en: Trim the sails
+  icon: M12 2v15H3L12 2zm3 5 6 10h-6zM2 20q5 3 10 0 5 3 10 0
+  groups:
+  - fr: Faire varier la vitesse
+    en: Control speed
+    lesson: settings/dynamics
+    items:
+    - key: level_1_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais faire prendre le vent à la voile pour démarrer.
+        example: À l’arrêt, je règle la voile jusqu’à ce qu’elle se remplisse et que le bateau avance.
+      en:
+        plain: I can fill the sail to get moving.
+        example: From a standstill, I adjust the sail until it fills and the boat moves forward.
+    - key: level_2_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais rendre la voile moins puissante pour ralentir.
+        example: En arrivant près du groupe, je relâche progressivement le cordage de la voile et j’observe ma vitesse.
+      en:
+        plain: I can reduce the power in the sail to slow down.
+        example: As I approach the group, I ease the sheet gradually and watch my speed.
+    - key: level_3_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais ouvrir ou rapprocher la voile selon la direction du vent par rapport au bateau.
+        example: En passant du près au travers, je laisse la voile s’ouvrir davantage.
+      en:
+        plain: I can set the sail angle to suit my point of sail.
+        example: When I turn from close-hauled to a beam reach, I let the sail out further.
+    - key: level_8_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais agir ensemble sur la barre, la voile et ma position pour gagner en vitesse.
+        example: Après une vague, je retrouve ma vitesse en ajustant mon cap, ma voile et ma place dans le bateau.
+      en:
+        plain: I can combine steering, sail trim and body movement to gain speed.
+        example: After a wave, I adjust my course, sheet and position to regain speed.
+  - fr: Doser la puissance
+    en: Manage power
+    lesson: settings
+    items:
+    - key: level_3_section_1_subsection_1_item_4
+      fr:
+        plain: Je sais relâcher ou tirer le cordage de la voile pour rétablir l’équilibre.
+        example: Dans une rafale, je relâche un peu l’écoute et j’observe si le bateau se redresse.
+      en:
+        plain: I can ease or pull in the sheet to restore balance.
+        example: In a gust, I ease the sheet a little and check whether the boat comes upright.
+    - key: level_5_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais limiter l’inclinaison du bateau avec la voile quand je remonte au vent.
+        example: Au près, je règle la voile au passage d’une rafale tout en gardant mon cap.
+      en:
+        plain: I can control heel with the sail when sailing upwind.
+        example: Close-hauled, I adjust the sheet through a gust while holding my course.
+    - key: level_6_section_1_subsection_4_item_1
+      fr:
+        plain: Je sais choisir la taille de voile et régler sa forme avant de partir.
+        example: À terre, je montre comment réduire la surface de voile et comment tendre sa bordure pour l’aplatir.
+      en:
+        plain: I can choose the sail area and set the sail shape before leaving.
+        example: Ashore, I show how to reduce sail area and tighten the outhaul to flatten the sail.
+    - key: level_7_section_1_subsection_1_item_2
+      fr:
+        plain: Je sais régler le bateau pour le rendre plus facile à conduire selon le vent, les vagues et mon cap.
+        example: Je compare l’effort à la barre avant et après avoir adapté mes réglages dans le clapot.
+      en:
+        plain: I can make steering easier by trimming for the wind, waves and point of sail.
+        example: I compare the pressure on the tiller before and after changing the trim in choppy water.
+    - key: level_7_section_1_subsection_4_item_1
+      fr:
+        plain: Je sais utiliser la barre et le cordage de la voile ensemble pour garder l’équilibre à la même allure.
+        example: Au travers, je corrige l’inclinaison pendant une rafale et je reste au travers.
+      en:
+        plain: I can coordinate the tiller and sheet to stay balanced on the same point of sail.
+        example: I keep the boat level through a gust and stay on a beam reach.
+    - key: level_8_section_1_subsection_1_item_2
+      fr:
+        plain: Je sais ajuster ma conduite et mes voiles tout au long du trajet pour rester rapide.
+        example: En passant d’une zone abritée à une zone ventée, je modifie mon cap et mes réglages puis je vérifie ma vitesse.
+      en:
+        plain: I can keep adjusting my steering and trim for speed as conditions change.
+        example: Leaving sheltered water, I adapt my course and trim to the stronger breeze and check my speed.
+- id: crew
+  fr: Manœuvrer ensemble
+  en: Work as a crew
+  icon: M9 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0zm12 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0zM1 20v-3a5 5 0 0 1 10 0v3m2 0v-3a5 5 0 0 1 10 0v3
+  groups:
+  - fr: Changer de côté
+    en: Change tacks
+    lesson: chronologies/tacking_and_gybing
+    items:
+    - key: level_2_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais tourner à la barre pour que le vent arrive de l’autre côté du bateau.
+        example: Après la manœuvre, je montre d’où vient le vent et de quel côté se trouve la voile.
+      en:
+        plain: I can steer so the wind comes over the opposite side of the boat.
+        example: After turning, I point out where the wind comes from and which side the sail is on.
+    - key: level_2_section_1_subsection_2_item_2
+      fr:
+        plain: Je sais passer de l’autre côté du bateau sans gêner la manœuvre.
+        example: Pendant un virement, je change de place sans bloquer les cordages ni gêner la personne à la barre.
+      en:
+        plain: I can cross the boat without getting in the way.
+        example: During a tack, I move across without trapping a sheet or blocking the helm.
+    - key: level_4_section_1_subsection_2_item_2
+      fr:
+        plain: Je sais changer de côté en passant face au vent ou dos au vent sans perdre tout mon élan.
+        example: Mon équipier vérifie que le bateau continue d’avancer pendant un virement puis un empannage.
+      en:
+        plain: I can turn through the wind or turn the stern through it without stopping.
+        example: My crew checks that the boat keeps moving through both a tack and a gybe.
+    - key: level_5_section_1_subsection_1_item_2
+      fr:
+        plain: Je sais garder le bateau équilibré pendant un virement et un empannage.
+        example: Nous choisissons quand changer de côté pour limiter les mouvements de bascule dans les deux manœuvres.
+      en:
+        plain: I can keep the boat balanced through tacks and gybes.
+        example: We time our movements to minimise rolling during both turns.
+    - key: level_7_section_1_subsection_2_item_1
+      fr:
+        plain: Je sais terminer un virement ou un empannage dans la direction prévue.
+        example: J’annonce le cap de sortie avant de tourner. Mon équipier vérifie si je le tiens dès la fin de la manœuvre.
+      en:
+        plain: I can finish a tack or gybe on the intended heading.
+        example: I call out my exit heading before turning. My crew checks whether I hold it as the turn ends.
+  - fr: Se répartir les rôles
+    en: Share roles
+    lesson: chronologies/equipage
+    items:
+    - key: level_6_section_1_subsection_3_item_1
+      fr:
+        plain: Je sais ce que chaque personne doit faire et je peux prendre sa place.
+        example: Sur deux virements, je prends d’abord la barre puis je m’occupe de la voile avant.
+      en:
+        plain: I know each person’s tasks and can do them myself.
+        example: I helm for one tack and handle the jib for the next.
+    - key: level_7_section_1_subsection_3_item_1
+      fr:
+        plain: Je sais tenir chaque poste au bon moment, en accord avec les autres.
+        example: Après avoir échangé nos rôles, nous annonçons quand nous sommes prêts et nous coordonnons nos gestes.
+      en:
+        plain: I can work in each role in time with the rest of the crew.
+        example: After swapping roles, we call when ready and time our movements together.
+    - key: level_7_section_3_subsection_2_item_3
+      fr:
+        plain: Je prends ma part du travail commun.
+        example: Au retour, j’aide à sortir les bateaux et à ranger les voiles du groupe.
+      en:
+        plain: I do my share of the group’s work.
+        example: After sailing, I help bring the boats ashore and put the group’s sails away.
+    - key: level_8_section_3_subsection_2_item_3
+      fr:
+        plain: Je sais rester en contact avec le groupe et faire attention aux autres bateaux.
+        example: Si un bateau prend du retard, je le signale et je vérifie que le groupe reste en contact.
+      en:
+        plain: I can stay with the group and look out for other boats.
+        example: If a boat falls behind, I alert the group and check that we stay in contact.
+    - key: level_8_section_3_subsection_2_item_4
+      fr:
+        plain: Je sais répartir les tâches et vérifier qu’elles sont faites.
+        example: Avant le départ, je répartis les rôles pour préparer les bateaux et je fais le point avec chaque équipe.
+      en:
+        plain: I can share out tasks and check that they are done.
+        example: Before launching, I assign preparation jobs and check in with each team.
+- id: safety
+  fr: Naviguer en sécurité
+  en: Stay safe afloat
+  icon: M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6
+  groups:
+  - fr: Prévenir et signaler
+    en: Prevent and report trouble
+    lesson: chronologies/alert
+    items:
+    - key: level_1_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais mettre et ajuster l’équipement qu’on me confie.
+        example: Avant d’embarquer, je montre au moniteur comment j’ai ajusté mon gilet.
+      en:
+        plain: I can put on and adjust the equipment I am given.
+        example: Before boarding, I show the instructor how I fitted my buoyancy aid.
+    - key: level_1_section_2_subsection_1_item_2
+      fr:
+        plain: J’écoute les consignes et je sais les redire.
+        example: Avant de partir, je peux répéter le signal de retour et les limites de la zone.
+      en:
+        plain: I listen to safety instructions and can repeat them.
+        example: Before leaving, I repeat the recall signal and point out the sailing area boundaries.
+    - key: level_3_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais faire comprendre que j’ai besoin d’aide.
+        example: Lors d’un exercice, j’utilise le signal de demande d’aide convenu avec le moniteur.
+      en:
+        plain: I know how to let others know I need help.
+        example: In a drill, I use the help signal agreed with my instructor.
+    - key: level_3_section_2_subsection_1_item_2
+      fr:
+        plain: Je sais repérer ce qui peut poser problème sur mon trajet.
+        example: Sur le dessin du parcours, je montre les rochers, les zones peu profondes et les passages fréquentés.
+      en:
+        plain: I can spot hazards along my route.
+        example: On a sketch, I point out rocks, shallow areas and busy crossings.
+    - key: level_4_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais rejoindre les autres au signal prévu.
+        example: Au signal du moniteur, je retrouve le groupe au point convenu en gardant assez d’espace entre les bateaux.
+      en:
+        plain: I can rejoin the group on signal.
+        example: When the instructor signals, I meet the group at the agreed spot with room between boats.
+    - key: level_7_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais qui prévenir, comment donner l’alerte et comment me faire repérer.
+        example: À terre, je simule un appel sans émettre et j’explique où je suis, ce qui se passe et qui est concerné.
+      en:
+        plain: I know whom to contact, how to raise the alarm and how to help others locate me.
+        example: Ashore, I rehearse a call without transmitting and describe my position, the problem and who is involved.
+  - fr: Réagir à un incident
+    en: Respond to an incident
+    lesson: chronologies/avaries
+    items:
+    - key: level_2_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais préparer mon bateau pour qu’un autre bateau puisse le tirer.
+        example: À terre, je montre le matériel prévu pour le remorquage et je répète mon rôle avec le moniteur.
+      en:
+        plain: I can prepare my boat to be towed.
+        example: Ashore, I identify the towing gear and rehearse my role with the instructor.
+    - key: level_4_section_2_subsection_1_item_2
+      fr:
+        plain: J’ai essayé les manœuvres de sécurité dans un exercice encadré.
+        example: Avec le moniteur, je participe au redressement d’un bateau couché sur le côté et j’essaie de le stabiliser à la cape.
+      en:
+        plain: I have tried basic safety manoeuvres in a supervised drill.
+        example: With an instructor, I help right a capsized boat and practise heaving to, a way to steady the boat.
+    - key: level_6_section_2_subsection_1_item_2
+      fr:
+        plain: Je sais exécuter les manœuvres de sécurité courantes, y compris quand les conditions se compliquent.
+        example: >-
+          Lors d’exercices encadrés, je montre un arrêt rapide, une marche arrière, un retour vers un flotteur et un départ et une arrivée
+          difficiles.
+      en:
+        plain: I can carry out routine safety manoeuvres even in difficult conditions.
+        example: >-
+          In supervised drills, I demonstrate a quick stop, sailing backwards, returning to a floating marker and a challenging launch
+          and landing.
+    - key: level_7_section_2_subsection_1_item_3
+      fr:
+        plain: Je sais remettre mon bateau à l’endroit après un chavirage par vent fort.
+        example: Pendant un exercice organisé et encadré par le club, je redresse le bateau avec mon équipier malgré le vent fort.
+      en:
+        plain: I can right my capsized boat in strong wind.
+        example: During a supervised club exercise, my crew and I right the boat together in strong wind.
+    - key: level_7_section_2_subsection_1_item_4
+      fr:
+        plain: Je sais enlever le gréement sur l’eau et rentrer avec moins de voile ou sans voile.
+        example: Avec mon moniteur, je montre comment retirer le gréement à flot et je compare un retour à la rame à un retour sous
+          voile réduite.
+      en:
+        plain: I can unrig afloat and return under reduced sail or without sails.
+        example: With my instructor, I demonstrate unrigging afloat and compare rowing back with returning under reduced sail.
+    - key: level_8_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais tirer un autre bateau avec une embarcation à voile ou à moteur.
+        example: Dans un exercice encadré, je prends un autre bateau en remorque et je coordonne le trajet avec son équipage.
+      en:
+        plain: I can tow another boat under sail or power.
+        example: In a supervised drill, I take another boat in tow and coordinate the trip with its crew.
+  - fr: Partager le plan d’eau
+    en: Share the water
+    lesson: buoyage_system_and_map/croisements
+    items:
+    - key: level_5_section_3_subsection_1_item_1
+      fr:
+        plain: Je connais les règles qui permettent à deux bateaux de se croiser sans collision.
+        example: Sur un schéma de croisement, je montre quel bateau doit s’écarter et j’explique pourquoi.
+      en:
+        plain: I know the rules that help boats avoid collisions.
+        example: On a crossing diagram, I identify which boat must keep clear and explain why.
+    - key: level_5_section_3_subsection_1_item_2
+      fr:
+        plain: Je tiens compte des autres personnes qui utilisent le plan d’eau.
+        example: Je repère les nageurs, les kayaks et les pêcheurs et je prévois un trajet qui leur laisse de l’espace.
+      en:
+        plain: I take account of other people on the water.
+        example: I spot swimmers, kayaks and anglers and plan a course that leaves them room.
+- id: nature
+  fr: Comprendre le milieu
+  en: Read the environment
+  icon: M2 9h13a3 3 0 1 0-3-3M2 13h17a3 3 0 1 1-3 3M2 17h6a2 2 0 1 1-2 2
+  groups:
+  - fr: Lire le vent et l’eau
+    en: Read wind and water
+    lesson: meteorology/local_weather
+    items:
+    - key: level_2_section_3_subsection_1_item_3
+      fr:
+        plain: Je sais montrer d’où vient le vent depuis la rive ou un bateau arrêté.
+        example: Je regarde un drapeau sur la plage et j’indique la direction d’où souffle le vent.
+      en:
+        plain: I can tell where the wind comes from on shore or when stopped afloat.
+        example: I look at a flag on the beach and point to where the wind comes from.
+    - key: level_4_section_3_subsection_1_item_1
+      fr:
+        plain: Je comprends comment le niveau et les mouvements de l’eau changent au fil du temps.
+        example: Avec les horaires de marée, j’explique pourquoi la plage ne sera plus aussi large au retour.
+      en:
+        plain: I understand how water levels and water movement change over time.
+        example: Using the tide table, I explain why the beach will look different when we return.
+    - key: level_4_section_3_subsection_1_item_2
+      fr:
+        plain: Je sais estimer la force du vent et décrire les vagues.
+        example: Depuis la rive, je décris les rides, les vagues et l’écume puis je compare mon estimation au bulletin météo.
+      en:
+        plain: I can estimate wind strength and describe the sea state.
+        example: From shore, I describe ripples, waves and whitecaps and compare my estimate with the forecast.
+    - key: level_6_section_3_subsection_1_item_3
+      fr:
+        plain: Je sais repérer si l’eau se déplace et dans quel sens.
+        example: J’observe le déplacement de l’écume par rapport à une bouée fixe et je vérifie mon hypothèse sur le courant.
+      en:
+        plain: I can tell whether there is a current and which way it flows.
+        example: I watch foam moving past a moored buoy and check my estimate of the current.
+    - key: level_8_section_1_subsection_3_item_2
+      fr:
+        plain: Je sais repérer où le vent ou le courant pourraient être plus forts ou plus faibles.
+        example: Sur une carte, je montre les endroits abrités et les passages étroits puis je compare avec les observations sur place.
+      en:
+        plain: I can spot areas where wind or current may be stronger or weaker.
+        example: I mark sheltered areas and narrow channels on a chart and compare them with what I see.
+    - key: level_8_section_3_subsection_2_item_2
+      fr:
+        plain: Je sais reconnaître ce qui pourrait modifier le vent dans les trois prochaines heures.
+        example: Je compare l’arrivée de nuages, la brise locale et le bulletin pour expliquer comment le vent pourrait évoluer.
+      en:
+        plain: I can recognise what might change the wind over the next three hours.
+        example: I compare approaching clouds, the local breeze and the forecast to explain how the wind might change.
+  - fr: Préserver le site
+    en: Care for the area
+    lesson: annexes/glenan
+    items:
+    - key: level_1_section_3_subsection_1_item_1
+      fr:
+        plain: Je rapporte tous mes déchets à terre.
+        example: Je range les emballages du goûter pour les jeter au retour.
+      en:
+        plain: I bring all my rubbish ashore.
+        example: I pack away snack wrappers to dispose of after landing.
+    - key: level_2_section_3_subsection_1_item_2
+      fr:
+        plain: Je sais prévenir quelqu’un quand je vois une pollution ou un objet dangereux.
+        example: Je signale au responsable du club l’emplacement d’un filet abandonné.
+      en:
+        plain: I can report pollution or a dangerous object.
+        example: I tell the club leader where I saw a discarded net.
+    - key: level_2_section_3_subsection_1_item_4
+      fr:
+        plain: Je respecte les consignes qui protègent les lieux où je navigue.
+        example: Je repère les zones à éviter sur le panneau du site et j’adapte mon trajet.
+      en:
+        plain: I follow local guidance to protect the places where I sail.
+        example: I check the information board for areas to avoid and adapt my route.
+    - key: level_3_section_3_subsection_1_item_1
+      fr:
+        plain: Je reconnais les animaux et les plantes que l’on croise souvent sur le site.
+        example: À partir de photos prises sur place, je nomme quelques oiseaux et plantes du rivage.
+      en:
+        plain: I recognise common local animals and plants.
+        example: I use local photos to name some birds and shoreline plants.
+    - key: level_5_section_3_subsection_2_item_1
+      fr:
+        plain: Je sais quelles espèces présentes ici sont protégées.
+        example: Avec la fiche du site, je reconnais un oiseau protégé et je montre son lieu de nidification sur une carte.
+      en:
+        plain: I know which local species are protected.
+        example: Using a local guide, I identify a protected bird and point out its nesting area on a map.
+    - key: level_7_section_3_subsection_1_item_1
+      fr:
+        plain: Je sais où je peux passer ou débarquer et quelles règles protègent le site.
+        example: Avant une escale, je vérifie les restrictions d’accès selon la saison et j’explique mon choix de plage.
+      en:
+        plain: I know where I can sail or land and which rules protect the site.
+        example: Before a stop, I check seasonal access restrictions and explain my choice of beach.
+    - key: level_8_section_3_subsection_1_item_1
+      fr:
+        plain: Je veille à ce que le groupe respecte les règles de protection des espèces.
+        example: Je rappelle au groupe la zone à contourner pendant la nidification et je vérifie que notre trajet l’évite.
+      en:
+        plain: I help the group follow wildlife protection rules.
+        example: I remind the group about a nesting area and check that our route avoids it.
+  - fr: Découvrir la vie locale
+    en: Discover local life
+    lesson: annexes/glenan
+    items:
+    - key: level_8_section_3_subsection_1_item_2
+      fr:
+        plain: Je sais quels métiers dépendent du plan d’eau et de ses rives.
+        example: Je décris le travail d’une personne qui élève des coquillages et les installations qu’elle utilise.
+      en:
+        plain: I know about jobs connected with the water and its shores.
+        example: I describe a shellfish farmer’s work and the equipment visible from the boat.
+    - key: level_8_section_3_subsection_1_item_3
+      fr:
+        plain: Je connais des lieux ou des traditions qui racontent l’histoire de la navigation ici.
+        example: Je montre un ancien quai et j’explique à quoi il servait.
+      en:
+        plain: I know local landmarks or traditions that tell the story of boating here.
+        example: I point out an old quay and explain what it was used for.
+- id: prepare
+  fr: Préparer sa sortie
+  en: Plan a trip
+  icon: M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0zM17 7l-3 7-7 3 3-7z
+  groups:
+  - fr: Préparer le matériel
+    en: Prepare equipment
+    lesson: annexes/matelotage
+    items:
+    - key: level_1_section_1_subsection_1_item_1
+      fr:
+        plain: Je sais dans quel sens placer le bateau avant de monter à bord.
+        example: Sur la plage, je montre d’où vient le vent et comment je vais orienter le bateau pour embarquer.
+      en:
+        plain: I can position the boat before boarding.
+        example: On the beach, I point out the wind direction and show how I will turn the boat for boarding.
+    - key: level_1_section_1_subsection_1_item_2
+      fr:
+        plain: Je sais monter à bord sans faire trop pencher le bateau.
+        example: Mon équipier observe si le bateau reste stable lorsque je passe de la rive à bord.
+      en:
+        plain: I can get aboard without tipping the boat too far.
+        example: My crew watches whether the boat stays steady as I step aboard from shore.
+    - key: level_2_section_3_subsection_1_item_1
+      fr:
+        plain: Je sais réaliser deux nœuds utilisés à bord.
+        example: Avec un cordage, je fais un nœud de huit et un nœud de chaise.
+      en:
+        plain: I can tie two sailing knots.
+        example: With a piece of rope, I tie a figure of eight and a bowline.
+    - key: level_5_section_2_subsection_1_item_2
+      fr:
+        plain: Je sais repérer les signes d’usure ou de panne pendant la sortie.
+        example: Je vérifie les cordages et les fixations et je signale ce qui s’est desserré.
+      en:
+        plain: I can spot signs of wear or damage while sailing.
+        example: I check lines and fittings and report anything that has worked loose.
+    - key: level_6_section_3_subsection_1_item_1
+      fr:
+        plain: Je sais utiliser des cordages et des nœuds pour faire une réparation provisoire.
+        example: À terre, je montre comment remplacer une attache cassée par un petit cordage et vérifier qu’elle tient.
+      en:
+        plain: I can use ropes and knots for temporary repairs.
+        example: Ashore, I demonstrate how to replace a broken tie with a short line and check that it holds.
+    - key: level_7_section_2_subsection_1_item_2
+      fr:
+        plain: Je sais choisir un équipement adapté à mon expérience et aux conditions du jour.
+        example: Je compare deux tailles de voile et j’explique mon choix en fonction du vent et de ce que je maîtrise.
+      en:
+        plain: I can choose equipment that suits my experience and the conditions.
+        example: I compare two sail sizes and justify my choice based on the wind and what I can handle.
+    - key: level_8_section_2_subsection_1_item_4
+      fr:
+        plain: Je sais entretenir le matériel et le garder en état de naviguer.
+        example: Au retour, je contrôle les pièces usées et j’organise le remplacement d’un cordage abîmé.
+      en:
+        plain: I can maintain the equipment and keep it ready to sail.
+        example: After sailing, I inspect worn parts and arrange to replace a damaged line.
+  - fr: Choisir son programme
+    en: Decide where to sail
+    lesson: annexes/passage
+    items:
+    - key: level_5_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais proposer une activité ou une zone de navigation au groupe.
+        example: Je propose un parcours abrité et j’explique en quoi il convient à notre équipage.
+      en:
+        plain: I can help the group choose an activity or sailing area.
+        example: I suggest a sheltered course and explain why it suits our crew.
+    - key: level_6_section_2_subsection_1_item_1
+      fr:
+        plain: Je sais évaluer ce qu’une sortie demande à l’équipage.
+        example: Je compare la durée, l’effort et les manœuvres prévus avec l’expérience et la forme du groupe.
+      en:
+        plain: I can judge what a trip will demand of the crew.
+        example: I compare the time, effort and manoeuvres needed with the group’s experience and fitness.
+    - key: level_6_section_3_subsection_1_item_2
+      fr:
+        plain: Je connais les principales règles qui s’appliquent sur ce plan d’eau.
+        example: Sur le plan du site, je montre les zones réservées et les chenaux à respecter.
+      en:
+        plain: I know the main local boating rules.
+        example: On a site map, I point out designated areas and marked channels.
+    - key: level_7_section_3_subsection_2_item_1
+      fr:
+        plain: Je sais choisir une zone où le retour restera possible si les conditions se dégradent.
+        example: Je compare deux parcours en tenant compte des dangers, du vent prévu et des possibilités de retour.
+      en:
+        plain: I can choose an area that allows an easy return if conditions worsen.
+        example: I compare two routes for hazards, forecast wind and options for getting back.
+    - key: level_8_section_3_subsection_2_item_1
+      fr:
+        plain: Je sais résumer les prévisions qui comptent pour décider de la sortie.
+        example: Je présente au groupe le vent attendu, les rafales et l’état de la mer pour expliquer le parcours proposé.
+      en:
+        plain: I can summarise the forecast information that matters for our trip.
+        example: I describe the expected wind, gusts and sea state to explain the proposed route to the group.
+  - fr: Se situer et tracer sa route
+    en: Find and plot a route
+    lesson: buoyage_system_and_map/position
+    items:
+    - key: level_3_section_3_subsection_2_item_2
+      fr:
+        plain: Je sais retrouver notre point de départ depuis l’eau.
+        example: Après quelques minutes de navigation, je montre la plage de départ et les repères qui m’aident à la reconnaître.
+      en:
+        plain: I can identify our starting area from the water.
+        example: After a few minutes afloat, I point to our launch beach and the landmarks that help me recognise it.
+    - key: level_7_section_3_subsection_2_item_2
+      fr:
+        plain: Je sais indiquer où se trouve mon bateau.
+        example: À partir de deux repères visibles à terre, je montre ma position approximative sur le plan du site.
+      en:
+        plain: I can describe where my boat is.
+        example: Using two visible landmarks, I show my approximate position on a map.
+    - key: level_8_section_2_subsection_1_item_2
+      fr:
+        plain: Je sais reconnaître sur la carte ce que je vois autour de moi.
+        example: Je retrouve sur la carte la pointe, la balise et l’entrée du port que je vois depuis le bateau.
+      en:
+        plain: I can match the landscape to the chart.
+        example: I find the headland, beacon and harbour entrance I can see from the boat on my chart.
+    - key: level_8_section_2_subsection_1_item_3
+      fr:
+        plain: Je sais prévoir ma route, estimer ma position au fil du temps et vérifier si mon choix reste bon.
+        example: Avec mon cap, ma vitesse et le temps écoulé, j’estime ma position. Je la compare à mes observations et j’ajuste la
+          route.
+      en:
+        plain: I can plan and review my route and keep a running estimate of my position.
+        example: I estimate my position from course, speed and elapsed time, compare it with observations and revise my route.

@@ -55,7 +55,8 @@ headless: true
   - [Laylines]({{<relref"/docs/regatta/laylines">}})
 
 - **➡️ Appendix**
-  - [Self-evaluation]({{<relref"/docs/annexes/self-evaluation">}})
+  - [Self-evaluation by level]({{<relref"/docs/annexes/self-evaluation">}})
+  - [Self-evaluation by skill]({{<relref"/docs/annexes/skill-tree">}})
   - [Plan a sail]({{<relref"/docs/annexes/passage">}})
   - [How to rig a laser]({{<relref"/docs/annexes/laser_rigging">}})
   - [Recognize clouds]({{<relref"/docs/annexes/clouds_recognition">}})

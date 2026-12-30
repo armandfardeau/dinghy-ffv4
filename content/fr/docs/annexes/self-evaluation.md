@@ -7,6 +7,8 @@ display_share_buttons: true
 navigation:
   - "/"
 ---
+{{< evaluation-switch >}}
+
 ## Où en suis-je ?
 
 Pour préparer le niveau 4, commencez par le **palier bleu** de cette grille de travail. Les huit couleurs et transitions permettent de revenir aux acquis précédents. Leur ordre dans la page ne donne pas le numéro du niveau fédéral. L’objectif est de savoir naviguer en autonomie et choisir sa zone de pratique.

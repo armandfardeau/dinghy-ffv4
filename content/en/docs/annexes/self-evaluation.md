@@ -7,6 +7,8 @@ display_share_buttons: true
 navigation:
   - "/"
 ---
+{{< evaluation-switch >}}
+
 ## Where do I stand?
 
 Start with the **blue stage** in this study guide for level 4. The eight colour stages and transitions let you revisit earlier skills. Their position on the page does not indicate an official level number. Aim to sail independently and choose a suitable sailing area.

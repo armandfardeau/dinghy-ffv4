@@ -1,114 +1,89 @@
-const itemLocalStorageKey = "self-evaluator";
-const levelLocalStorageKey = "completed-level";
-const itemClass = "evaluator-item";
-const levelClass = "evaluator-level";
-const readState = (key) => {
-    try {
-        const value = JSON.parse(localStorage.getItem(key));
-        if (value && typeof value === "object" && !Array.isArray(value)) {
-            return value;
+(() => {
+    const key = "self-evaluator";
+    const items = Array.from(document.getElementsByClassName("evaluator-item"));
+    const levels = Array.from(document.getElementsByClassName("evaluator-level"));
+    const branches = Array.from(document.getElementsByClassName("tree-branch"));
+    let assessmentStarted = false;
+
+    function readAnswers() {
+        try {
+            const value = JSON.parse(localStorage.getItem(key));
+            if (value && typeof value === "object" && !Array.isArray(value)) return value;
+        } catch {
+            // Storage may be unavailable or contain malformed JSON.
         }
-    } catch (error) {
-        // Storage may be disabled or contain malformed JSON.
-    }
-    return {};
-};
-
-const storedItems = readState(itemLocalStorageKey);
-const storedLevels = readState(levelLocalStorageKey);
-const completedClass = "completed";
-
-const setElement = (store, storageKey, key, value) => {
-    store[key] = value;
-    try {
-        localStorage.setItem(storageKey, JSON.stringify(store));
-    } catch (error) {
-        // Keep the form usable when storage is blocked or full.
-    }
-};
-
-let assessmentStarted = false;
-
-const registerItemState = (e) => {
-    if (!assessmentStarted && typeof gtag === "function") {
-        assessmentStarted = true;
-        gtag("event", "self_evaluation_start");
+        return {};
     }
 
-    if (e.checked) {
-        setElement(storedItems, itemLocalStorageKey, e.id, "1");
-    } else {
-        setElement(storedItems, itemLocalStorageKey, e.id, "0");
+    function showCount(container, output) {
+        const total = container.querySelectorAll(".evaluator-item").length;
+        const done = container.querySelectorAll(".evaluator-item:checked").length;
+        output.textContent = done + " / " + total;
+        output.parentElement.dataset.progress = done === total ? "complete" : done ? "started" : "empty";
+        output.style.setProperty("--progress", (100 * done / total) + "%");
     }
-};
 
-const registerLevelState = (e, completedState = false) => {
-    if (completedState) {
-        setElement(storedLevels, levelLocalStorageKey, e.id, "1");
-    } else {
-        setElement(storedLevels, levelLocalStorageKey, e.id, "0");
-    }
-};
-
-const getChildren = (nodes) => {
-    return Array.from(nodes).map((i) => {
-        if (i.childNodes.length === 0 && i.classList !== undefined) {
-            return i;
-        } else {
-            return getChildren(i.childNodes);
+    function refresh() {
+        // Answers are authoritative, including when an answer changed in the other view.
+        for (const level of levels) {
+            level.classList.toggle("completed", !level.querySelector(".evaluator-item:not(:checked)"));
         }
-    }).flat();
-};
+        if (!branches.length) return;
+        showCount(document, document.querySelector('[data-count="all"]'));
+        for (const branch of branches) {
+            showCount(branch, document.querySelector('[data-count="' + branch.id + '"]'));
+            for (const group of branch.querySelectorAll(".tree-group")) {
+                showCount(group, group.querySelector(".group-count"));
+            }
+        }
+    }
 
-const childNodes = (e) => {
-    let nodes = e.childNodes;
-    return getChildren(nodes).filter((e) => {
-        return e.classList.contains("evaluator-item");
+    function restore() {
+        const answers = readAnswers();
+        for (const item of items) item.checked = answers[item.id] === "1";
+        refresh();
+    }
+
+    for (const item of items) {
+        item.addEventListener("change", () => {
+            const answers = readAnswers();
+            answers[item.id] = item.checked ? "1" : "0";
+            try {
+                localStorage.setItem(key, JSON.stringify(answers));
+            } catch {
+                // The current page remains usable without persistent storage.
+            }
+            refresh();
+            if (!assessmentStarted && typeof gtag === "function") {
+                assessmentStarted = true;
+                gtag("event", "self_evaluation_start");
+            }
+        });
+    }
+
+    restore();
+    window.addEventListener("storage", event => {
+        if (event.key === key || event.key === null) restore();
     });
-};
-
-const checkForLevelCompletion = (e) => {
-    let inputs = childNodes(e);
-    let checked = Array.from(inputs).filter((input) => {
-        if (input.checked) {
-            return input;
-        }
+    window.addEventListener("pageshow", event => {
+        if (event.persisted) restore();
     });
-    if (inputs.length === checked.length) {
-        registerLevelState(e, true);
-        e.classList.add(completedClass);
-    } else {
-        registerLevelState(e);
-        e.classList.remove(completedClass);
+
+    if (!branches.length) return;
+    function selectBranch() {
+        const target = branches.find(branch => branch.id === location.hash.slice(1));
+        const selected = target || branches.find(branch => !branch.hidden) || branches[0];
+        for (const branch of branches) {
+            branch.hidden = branch !== selected;
+            const link = document.querySelector('.tree-node[href="#' + branch.id + '"]');
+            if (branch === selected) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+        }
+        if (target) {
+            selected.focus({ preventScroll: true });
+            selected.scrollIntoView();
+        }
     }
-};
-
-const items = document.getElementsByClassName(itemClass);
-const levels = document.getElementsByClassName(levelClass);
-
-Array.from(items).forEach((item) => {
-    item.addEventListener('click', registerItemState.bind(null, item));
-});
-
-Array.from(levels).forEach((item) => {
-    item.addEventListener('click', checkForLevelCompletion.bind(null, item));
-});
-
-if (storedItems) {
-    Array.from(Object.keys(storedItems)).forEach((element) => {
-        let item = document.getElementById(element);
-        if (item && item.classList.contains(itemClass)) {
-            item.checked = storedItems[element] === "1";
-        }
-    });
-}
-
-if (storedLevels) {
-    Array.from(Object.keys(storedLevels)).forEach((element) => {
-        let item = document.getElementById(element);
-        if (item) {
-            storedLevels[element] === "1" ? item.classList.add(completedClass) : item.classList.remove(completedClass);
-        }
-    });
-}
-
+    selectBranch();
+    window.addEventListener("hashchange", selectBranch);
+})();
