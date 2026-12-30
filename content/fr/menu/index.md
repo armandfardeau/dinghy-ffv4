@@ -34,10 +34,11 @@ headless: true
     - [Virement et Empannage]({{<relref"/docs/chronologies/tacking_and_gybing">}})
     - [Abbattée à la bouée]({{<relref"/docs/chronologies/abattee">}})
     - [Oloffée à la bouée]({{<relref"/docs/chronologies/oloffee">}})
-    - [Resalage]({{<relref"/docs/chronologies/resalage">}})
+    - [Ressalage]({{<relref"/docs/chronologies/resalage">}})
     - [Prise de mât]({{<relref"/docs/chronologies/mast_grabbing">}})
     - [Remorquage à la voile après un démâtage]({{<relref"/docs/chronologies/dematage">}})
     - [Homme à la mer]({{<relref"/docs/chronologies/man_overboard">}})
+    - [Alerter et organiser le retour]({{< relref "/docs/chronologies/alert" >}})
 
 - [**🌊 Les marées**]({{<relref"/docs/tides">}})
     - [Calcul de la hauteur d’eau]({{<relref"/docs/tides/water_height_calculation">}})
