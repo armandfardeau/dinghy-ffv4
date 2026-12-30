@@ -509,17 +509,9 @@ Modèle GFS 23km Modèle Arôme 1,3KM It can be assumed that the presence of an 
 `}),e.add({id:48,href:"/dinghy-ffv4/en/docs/meteorology/waves_and_swell/",title:"The waves and the swell",section:"🌦 Weather forecast",content:` Definitions # Swell: sea of wind that has left its generating area Wave: sea of local wind The fetch is the distance over which the wind acts to create the waves. Wave length: distance between two crests of a wave train Formation # Birth of swell and waves Creation of waves over the entirety of the world&rsquo;s seas After the wind weakens or the waves spread outside the windy area, they spread freely, which is then called the swell Modification of waves in the vicinity of the coast by the presence of the bottom; As soon as the sea depth is less than about twice the height of the waves, they break on the beach or shoals.
 The height (from trough to crest) of a wave is a statistical height. Example: we take a series of 100 waves. On these 100 waves we keep only the 33 highest (the third). We average the height of these 33 waves and it is the &ldquo;reference&rdquo; height. It is sometimes noted H1/3.
 Energy of the wave # Wave displacement When waves do not break, there is almost no horizontal displacement of water over a short space of time. They are waves (energy displacement). Be careful when the wind and waves are opposite the current. This raises a chop that will quickly become dangerous. When calculating a tide, take waves/swells into account.
-`}),e.add({id:49,href:"/dinghy-ffv4/en/docs/meteorology/weather_report/",title:"The weather report",section:"🌦 Weather forecast",content:`In order to help the sailor know what the weather will be like, each country is required to have a weather service. MétéoFrance issues weather reports on a regular basis (see MétéoFranceMarine Guide).
-There are 4 types of bulletins according to the type of activity: shore, coast, open sea and open sea. The coastal bulletin is the one we are interested in. This bulletin is issued by a CROSS three times a day by VHF.
-It is also available on the Internet. The structure is always the same:
-WSB notice: in case of difficult weather conditions (Force 7 or more for a coastal bulletin).
-General situation: barometric situation on a region of about 1500km wide.
-Forecast (for the day or night depending on the time of issue) :
-Wind: direction/force/possible trend Sea Swell Weather Visibility Forecast for the next day
-Future trend
-Observed weather at different locations in the area of validity of the bulletin
-Date and time of the next bulletin
-When taking a written bulletin, since the flow is important, consider a pre-filled sheet and use abbreviations.
+`}),e.add({id:49,href:"/dinghy-ffv4/en/docs/meteorology/weather_report/",title:"The weather report",section:"🌦 Weather forecast",content:`Read the Météo-France coastal bulletin for your sailing area. Check local CROSS broadcast channels and times. Record zone, date, time zone and validity before copying forecasts.
+Note-taking sheet # Current warnings, special weather bulletins (BMS) and general developments. Mean wind, gusts and direction changes by time period. Sea state, swell, weather and visibility. Local reports, outlook, next bulletin and reassessment time. Compare launch and return conditions. Ask a crewmate to cross-check values and units.
+Turning a forecast into a sailing plan
 `}),e.add({id:50,href:"/dinghy-ffv4/en/docs/chronologies/avaries/",title:"Keeping control after gear failure",section:"🔂 Chronologies",content:` How much time remains? # Account for everyone and check where wind and current are taking you. If anyone is in danger or sea room is running out, call for help immediately. Do not delay a call to try a repair.
 01Crew02Drift03Return or help
 What still works? # Broken extension. If the tiller is accessible, check whether you can hold it directly without upsetting balance. Test slowing down and changing course in clear water. A broken tiller or lost rudder removes this option.
@@ -630,7 +622,17 @@ Bananec exercise # A beach looks empty. A rope protects the upper shore and wind
 Answer Leave the rope in place. If the group cannot land and store boats without encroaching, use the authorised alternative. A photo or the 2025 monitoring report cannot establish today’s permission. The boat floats over sand but the chain crosses seagrass. Is this suitable?
 Answer No. Consider the entire swept area as wind and tide change. On return share litter and rope offcut collection, equipment stowage and reporting damage to the club. Back to my checklist
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:61,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
+`}),e.add({id:60,href:"/dinghy-ffv4/en/docs/meteorology/decision-meteo/",title:"Turning a forecast into a sailing plan",section:"🌦 Weather forecast",content:` Give a two-minute briefing # Select the local coastal bulletin. Separate issue time from validity. Mark launch, turnaround and return on a timeline. For each key time note where the wind blows from, mean speed, gusts, sea state, swell, squalls and visibility. Check warnings and update before launching.
+01Forecast02Observation03Decision
+On the beach, compare flags, ripples offshore and other boats’ movement. A dark patch may mark a gust, cloud shadow or current. Look for a second clue. A wind shadow behind a headland can hide stronger wind outside.
+Upwind, note headings on each tack at comparable trim and speed. A lift lets you point closer to the windward target. A header makes you bear away to maintain flow. Distinguish oscillations from a persistent shift. Before tacking check room, current and acceleration cost.
+Speed made good # For a fixed target project ground speed onto the direction to the target. VMG towards it equals speed over ground times the cosine of the angle between ground track and target bearing. With steady wind and the target directly upwind, this measures windward progress. Compare several minutes.
+Leg A makes 4 knots at 40° to the target. Leg B makes 5 knots at 55°. Which closes faster?
+Answer A gives 4 × cos(40°) ≈ 3.06 knots, B gives 5 × cos(55°) ≈ 2.87. A gains about 0.19 knots towards the target. Detour for hazards regardless. Fictional forecast # At 12:00 a southwesterly blows at 10 knots. A shift to west with gusts to 20 knots is expected around 15:00. Return takes 40 minutes. The group allows 30 minutes extra and needs shelter before the change.
+When is the planned turnaround? At 13:10 the shift starts early and visibility drops. What now?
+Answer 15:00 less 70 minutes gives 13:50 if the forecast holds. At 13:10 shorten the sail, confirm reachable shelter and inform the group. If return is unsafe call for help promptly. Absence of a special warning does not establish crew capability. Back to my checklist
+Météo-France Marine · Met Office · ILCA
+`}),e.add({id:62,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
 Apparent wind — The wind felt on board, which also depends on the boat’s speed and heading.
 Bear away — Turn the bow away from the wind.
 Capsize — The dinghy overturns. Bringing it upright again is called righting.
@@ -647,8 +649,8 @@ Sheet — A line used to trim a sail. Pull it in to sheet in and let it out to e
 Tack — A change of tack in which the bow passes through the wind.
 Tidal hour — One sixth of the interval between successive high and low waters. It may differ from 60 minutes.
 Tidal range — The difference in water height between consecutive high and low tides.
-`}),e.add({id:62,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
-Weather Wind Dinghy mechanics Sail trim Manoeuvres Tides Buoyage and charts Racing Self-evaluation Plan a sail `}),e.add({id:63,href:"/dinghy-ffv4/en/icons-credits/",title:"Image credits",section:"Theoretical course Level 4 FFV",content:`Google
+`}),e.add({id:63,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
+Weather Wind Dinghy mechanics Sail trim Manoeuvres Tides Buoyage and charts Racing Self-evaluation Plan a sail `}),e.add({id:64,href:"/dinghy-ffv4/en/icons-credits/",title:"Image credits",section:"Theoretical course Level 4 FFV",content:`Google
 those-icons
 Ludomił Sawicki
 `})})()
