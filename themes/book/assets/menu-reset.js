@@ -1,7 +1,11 @@
 (function() {
   var menu = document.querySelector("aside.book-menu nav");
-  addEventListener("beforeunload", function(event) {
+  try {
+    menu.scrollTop = localStorage.getItem("menu.scrollTop");
+  } catch { return; }
+  addEventListener("beforeunload", function() {
+    try {
       localStorage.setItem("menu.scrollTop", menu.scrollTop);
+    } catch { /* Storage is optional. */ }
   });
-  menu.scrollTop = localStorage.getItem("menu.scrollTop");
 })();

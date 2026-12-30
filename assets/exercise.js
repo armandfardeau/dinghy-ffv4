@@ -14,7 +14,7 @@ document.querySelectorAll("form[data-exercise]").forEach(form => {
         const link = Array.from(document.querySelectorAll(".practice-topics a"))
             .find(a => a.dataset.topic === key && fields.some(f => f.dataset.topic === key));
         const topic = link ? key : "quick";
-        form.dataset.topic = topic;
+        form.dataset.topic = form.dataset.skill || topic;
         const pool = link ? fields.filter(f => f.dataset.topic === key) : fields.slice();
         for (let i = pool.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));

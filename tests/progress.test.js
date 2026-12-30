@@ -3,11 +3,11 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 
-function load(storage) {
+function load(storage, skill) {
     const events = [];
     const listeners = {};
     const form = {
-        dataset: { exercise: 'papera' },
+        dataset: { exercise: skill ? 'quiz' : 'papera', skill },
         addEventListener: (name, callback) => { listeners[name] = callback; },
         querySelector: () => ({ after() {} })
     };
@@ -69,7 +69,7 @@ function dashboard(storage, lang) {
         dataset: {unassessed: 'N/A', unavailable: 'blocked'},
         querySelector: selector => ({
             '[role=status]': status, ol: list, details: controls,
-            template: {content: {querySelectorAll: () => links}}
+            '#question-catalog': {content: {querySelectorAll: () => links}}
         })[selector],
         querySelectorAll: selector => selector === 'td' ? Object.values(cells) : branches
     };
@@ -118,4 +118,46 @@ test('blocked dashboard storage reports unavailable instead of zero', () => {
     const view = dashboard({getItem() { throw Error('blocked'); }}, 'en');
     assert.equal(view.status.textContent, 'blocked');
     assert.equal(view.list.children.length, 0);
+});
+
+test('skill quiz start fires only once per attempt without results', () => {
+    const {listeners, events} = load({}, 'trim');
+    listeners.input();
+    listeners.input();
+    assert.deepEqual(JSON.parse(JSON.stringify(events[1])),
+        ['event', 'skill_quiz_start', {branch: 'trim', language: 'fr'}]);
+    assert.equal(events.length, 2);
+});
+
+test('tree analytics only report navigation with fixed metadata', () => {
+    const events = [];
+    const handlers = {};
+    const branch = {id: 'trim'};
+    const target = {closest: () => branch};
+    const tree = {addEventListener: (_, fn) => { handlers.lesson = fn; }};
+    const tabs = {addEventListener: (_, fn) => { handlers.switch = fn; }};
+    const context = {
+        location: {hash: '#trim'},
+        document: {
+            documentElement: {lang: 'fr'},
+            querySelector: key => key === '.skill-tree' ? tree : tabs,
+            getElementById: () => target
+        },
+        window: {addEventListener: (key, fn) => { handlers[key] = fn; }},
+        gtag: (_, name, params) => events.push([name, params])
+    };
+    const script = fs.readFileSync('assets/skill-events.js', 'utf8');
+    vm.runInNewContext(script, context);
+    handlers.lesson({target: {closest: () => target}});
+    handlers.switch({target});
+    assert.deepEqual(JSON.parse(JSON.stringify(events)), [
+        ['skill_tree_view', {view: 'tree', language: 'fr'}],
+        ['skill_branch_open', {view: 'tree', language: 'fr', branch: 'trim'}],
+        ['skill_lesson_open', {view: 'tree', language: 'fr', branch: 'trim'}],
+        ['evaluation_view_switch', {view: 'tree', language: 'fr'}]
+    ]);
+    delete context.gtag;
+    vm.runInNewContext(script, context);
+    handlers.hashchange();
+    assert.equal(events.length, 4);
 });

@@ -25,6 +25,16 @@
   {{ range hugo.Data.skills }}
     <section id="{{ .id }}" class="tree-branch" tabindex="-1">
       <h2>{{ index . $lang }} <a href="#branches">{{ cond $fr "↑ Toutes les branches" "↑ All branches" }}</a></h2>
+      {{ $topic := $.Page.GetPage (print "/docs/annexes/training-" .id) }}
+      {{ $count := len (partial "branch-questions.html" .) }}
+      <p><a href="{{ $topic.RelPermalink }}">{{ cond $fr "Préparer la séance" "Plan your session" }}</a> ·
+        {{ if $count }}
+          <a data-skill-quiz href="{{ $topic.RelPermalink }}#series">{{ cond $fr "Démarrer le quiz" "Start quiz" }}</a>
+        {{ else }}
+          <a href="{{ $topic.RelPermalink }}#lessons">{{ cond $fr "Réviser le cours" "Review the lesson" }}</a>
+        {{ end }}
+        ({{ $count }} question{{ if ne $count 1 }}s{{ end }})
+      </p>
       {{ range .groups }}
         <div class="tree-group">
           <h3>{{ index . $lang }} <span class="group-count"></span></h3>

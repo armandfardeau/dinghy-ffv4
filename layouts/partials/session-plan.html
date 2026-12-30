@@ -1,0 +1,35 @@
+{{ $fr := eq .Lang "fr" }}
+{{ $tree := .Site.GetPage "/docs/annexes/skill-tree" }}
+<section id="session-plan" hidden>
+  <h3>{{ cond $fr "Mes objectifs pour la prochaine sortie" "My goals for the next outing" }}</h3>
+  <p>{{ cond $fr "Choisissez jusqu’à trois gestes à travailler avec un encadrant. Ces choix restent indépendants des acquis." "Choose up to three skills to practise with an instructor. Your choices are separate from your checklist." }}</p>
+  <div id="suggestions"></div>
+  <p class="plan-status" aria-live="polite"></p>
+  <button type="button">{{ cond $fr "Imprimer mon carnet / PDF" "Print my log / PDF" }}</button>
+  <template>
+    {{ range hugo.Data.skills }}
+      {{ $branch := .id }}
+      {{ $topic := $.Site.GetPage (print "/docs/annexes/training-" $branch) }}
+      <article data-skill="{{ .id }}">
+        <strong>{{ index . $.Lang }}</strong>
+        <p></p>
+        <label><input type="checkbox"> <span></span></label>
+        <footer>
+          <a class="lesson">{{ cond $fr "Cours" "Lesson" }}</a>
+          {{ if partial "branch-questions.html" . }} · <a href="{{ $topic.RelPermalink }}#series">Quiz</a>{{ end }}
+          · <a class="gesture">{{ cond $fr "Voir le geste" "See skill" }}</a>
+        </footer>
+        {{ range .groups }}
+          {{ $lesson := $.Site.GetPage (print "/docs/" .lesson) }}
+          {{ range .items }}
+            {{ $id := replace .key "_section_" "_section" }}
+            <a hidden data-item="{{ $id }}" data-lesson="{{ $lesson.RelPermalink }}" href="{{ $tree.RelPermalink }}#{{ $id }}">{{ i18n (print .key "_title") }}</a>
+          {{ end }}
+        {{ end }}
+      </article>
+    {{ end }}
+  </template>
+</section>
+{{ with resources.Get "session-plan.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}"></script>
+{{ end }}
