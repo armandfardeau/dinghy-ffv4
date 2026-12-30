@@ -39,3 +39,16 @@
 .sailing-quiz [data-result=right] details { border-left: 4px solid #238363; }
 .sailing-quiz [data-result=wrong] details { border-left: 4px solid #b15d12; }
 .sailing-quiz details a { display: block; margin-top: .5rem; }
+.sailing-quiz label:has(textarea) { display: grid; }
+.sailing-quiz textarea, .sailing-quiz select, .sailing-quiz input[type=text] {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    font: inherit;
+    padding: .5rem;
+    border: 1px solid #8096a3;
+    border-radius: .3rem;
+}
+.sailing-quiz textarea { width: 100%; resize: vertical; }
+.sailing-quiz { margin-bottom: 1.5rem; }
+.sailing-quiz input, .sailing-quiz textarea, .sailing-quiz select { scroll-margin-top: 5rem; }

@@ -2,7 +2,7 @@
 headless: true
 ---
 
-- [**QCM niveau 4**]({{< relref "/docs/annexes/quiz" >}})
+- [**S’entraîner au niveau 4**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})
     - [Circulation générale]({{<relref"/docs/meteorology/general_circulation">}})
