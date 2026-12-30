@@ -25,3 +25,5 @@ Downwind, watch for rolling and sudden changes of heel. Practise small steering 
 {{< figure caption="Fully inverted dinghy" src="../images/chapeau.jpg" >}}
 
 Inversion increases entrapment risk. Call for help immediately if anyone is unaccounted for.
+
+[Cold water, fatigue and entrapment]({{< relref "/docs/chronologies/immersion" >}})
