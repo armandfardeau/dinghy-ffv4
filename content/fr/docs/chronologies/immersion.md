@@ -36,4 +36,4 @@ Non. Arrêtez l’effort, alertez immédiatement, protégez du soleil et commenc
 
 [Revenir à ma grille]({{< relref "/docs/annexes/self-evaluation" >}})
 
-[RNLI](https://rnli.org/water-safety/float-to-live) · [NHS](https://www.nhs.uk/conditions/hypothermia/) · [Assurance Maladie](https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur) · [RYA](https://www.rya.org.uk/media/tqsblq2v/c79_superyacht_code_of_practice.pdf#page=13)
+[RNLI](https://rnli.org/water-safety/float) · [NHS](https://www.nhs.uk/conditions/hypothermia/) · [Assurance Maladie](https://www.ameli.fr/assure/sante/themes/canicule-chaleur/canicule-et-soins-urgents-epuisement-deshydratation-et-coup-de-chaleur) · [RYA](https://www.rya.org.uk/media/tqsblq2v/c79_superyacht_code_of_practice.pdf#page=13)
