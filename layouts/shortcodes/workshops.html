@@ -1,14 +1,23 @@
 {{- $workshops := sort (where .Site.RegularPages "Params.practice" "gt" 0) "Params.practice" -}}
-{{- if eq (.Get 0) "sidebar" -}}
-<ul>
+{{- $icons := dict
+  "avaries" "🔧"
+  "radio-vhf" "📻"
+  "immersion" "🥶"
+  "courants" "🧭"
+  "position" "🗺️"
+  "croisements" "🚦"
+  "matelotage" "🪢"
+  "equipage" "👥"
+  "vent-et-mer" "🌊"
+  "glenan" "🌿"
+  "decision-meteo" "🌦️"
+  "examens" "📝"
+-}}
+{{- $sidebar := eq (.Get 0) "sidebar" -}}
+{{ if $sidebar }}<ul>{{ else }}<div class="home_menu">{{ end }}
   {{ range $workshops }}
-    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ if $sidebar }}<li>{{ end }}
+    <a{{ if not $sidebar }} class="book-btn"{{ end }} href="{{ .RelPermalink }}"><span aria-hidden="true">{{ index $icons .File.ContentBaseName | default "⛵" }}</span> {{ .Title }}</a>
+    {{ if $sidebar }}</li>{{ end }}
   {{ end }}
-</ul>
-{{- else -}}
-<div class="home_menu">
-  {{ range $workshops }}
-    <a class="book-btn" href="{{ .RelPermalink }}">{{ .Title }}</a>
-  {{ end }}
-</div>
-{{- end -}}
+{{ if $sidebar }}</ul>{{ else }}</div>{{ end }}
