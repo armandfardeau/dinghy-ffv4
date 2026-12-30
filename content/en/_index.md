@@ -1,4 +1,5 @@
 ---
+description: "Study dinghy sailing theory for FFVoile Level 4. Review weather, boat handling and racing, assess your skills and plan your next sail."
 title: Theoretical course Level 4 FFV
 type: docs
 BookToC: false

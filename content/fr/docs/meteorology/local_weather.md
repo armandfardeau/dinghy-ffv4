@@ -1,4 +1,6 @@
 ---
+seoTitle: "Brise thermique en bord de mer, effets de site et grains"
+description: "Comment se forme une brise thermique côtière ? Comparez le jour et la nuit et repérez les effets du relief sur le vent."
 title: "Météorologie locale"
 weight: 8
 display_reading_time: true
@@ -8,7 +10,9 @@ navigation:
   - "/docs/meteorology"
   - "/docs/meteorology/waves_and_swell"
 ---
-# Météorologie locale
+Le jour, quand la terre se réchauffe plus vite que la mer, une **brise de mer** peut souffler vers la côte. La nuit, quand la terre refroidit plus vite, une **brise de terre** peut souffler vers le large.
+
+Comparez cette évolution au [bulletin météo]({{< relref "/docs/meteorology/weather_report" >}}). Le vent général et le relief peuvent modifier la brise locale.
 
 ## La brise thermique côtière
 

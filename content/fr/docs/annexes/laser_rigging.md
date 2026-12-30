@@ -1,20 +1,24 @@
 ---
+seoTitle: "Comment gréer un Laser (ILCA) étape par étape ?"
+description: "Suivez le montage du gréement d’un Laser avec une vidéo et des photos, de la préparation de la voile à l’installation des réglages."
 title: "Annexe: Gréer un laser"
 weight: 2
 display_reading_time: true
 display_share_buttons: true
 ---
+Repérez d’abord les pièces du gréement sur la vidéo. Une fois la voile montée, retrouvez les [réglages à terre]({{< relref "/docs/settings/statics" >}}) et les [réglages sur l’eau]({{< relref "/docs/settings/dynamics" >}}).
+
 {{< youtubestart W70wB8JJH4E 98 >}}
 
 ## Préparer la voile
 
 1. Déposer le matériel sur une surface plane et vérifier qu'il ne vous manque aucune pièce
 2. Dérouler la voile
-3. Enfiler la bas de mât et le haut de mât dans l'axe, les deux flèches doivents être alignés
-4. Faire glisser la voile sur le mât, le point d'amure doit être sur l'axe des flèches et le vis de mulet
+3. Assembler le bas et le haut du mât en alignant les deux flèches
+4. Faire glisser la voile sur le mât, le point d'amure doit être sur l'axe des flèches et le vit-de-mulet
 5. Enfiler les lattes dans leurs emplacements respectifs, la plus petite en haut
 6. Vérifier l'alignement de la voile sur le mât, une torsion abime à la fois la voile et le mât, cela peut mener à une usure prématurée
-7. Insérer la bôme dans le vis de mulet
+7. Insérer la bôme dans le vit-de-mulet
 8. Mettre en place l'estrope entre la bome et le point d'écoute
 9. Mettre en place le hale-bas entre la bôme et le bas de mât, généralement il est fixé à la bôme par une pièce en métal qui s'emboite et à la bôme par une manille ou un anneau brisé
 10. Attacher le crocheet de bordure au point découte et maintener le en tension à l'aide d'une petite clé larguable
