@@ -28,6 +28,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 figure {
+  img { height: auto; }
+  a { max-width: 100%; }
   display: flex;
   flex-direction: column;
   align-items: center;
