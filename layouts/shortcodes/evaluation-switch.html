@@ -1,0 +1,11 @@
+{{- $fr := eq .Page.Language.Lang "fr" -}}
+{{- $style := resources.Get "evaluation-switch.scss" | css.Sass | resources.Minify | resources.Fingerprint -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<nav class="evaluation-switch" aria-label="{{ cond $fr "Auto-évaluation" "Self-evaluation" }}">
+  {{- range slice "self-evaluation" "skill-tree" -}}
+    {{- $page := $.Page.GetPage (printf "/docs/annexes/%s" .) -}}
+    <a href="{{ $page.RelPermalink }}" {{ if eq $page.RelPermalink $.Page.RelPermalink }}aria-current="page"{{ end }}>
+      {{- if eq . "self-evaluation" }}{{ cond $fr "Par niveau" "By level" }}{{ else }}{{ cond $fr "Par compétence" "By skill" }}{{ end -}}
+    </a>
+  {{- end -}}
+</nav>

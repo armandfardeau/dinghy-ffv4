@@ -1,0 +1,16 @@
+.markdown .evaluation-switch {
+  display: inline-flex;
+  border: 1px solid #b6ccd6;
+  border-radius: 2rem;
+  padding: .2rem;
+  background: #f3f8fa;
+  a {
+    padding: .6rem .95rem;
+    border-radius: inherit;
+    color: #174966;
+    font-size: .9rem;
+    font-weight: 600;
+    text-align: center;
+    &[aria-current] { background: #154764; color: white; }
+  }
+}

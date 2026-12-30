@@ -1,0 +1,52 @@
+{{- $lang := .Page.Language.Lang -}}
+{{- $fr := eq $lang "fr" -}}
+{{- $style := resources.Get "skill-tree.scss" | css.Sass | resources.Minify | resources.Fingerprint -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{- $js := resources.Get "self-evaluation.js" | resources.ExecuteAsTemplate "self-evaluation.js" . | resources.Minify | resources.Fingerprint -}}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+
+<div class="skill-tree">
+  <p>{{ cond $fr "Choisissez une branche dans l’ordre qui vous convient. Cochez ce que vous savez refaire. Les deux vues partagent vos réponses dans ce navigateur." "Explore the branches in any order. Tick what you can do consistently. Both views share your answers in this browser." }}</p>
+  <nav id="branches" aria-label="{{ cond $fr "Branches de l’arbre" "Skill branches" }}">
+    <div class="tree-root">{{ cond $fr "Devenir autonome en dériveur" "Sail a dinghy independently" }}
+      <span data-count="all" aria-live="polite"></span>
+    </div>
+    <div class="tree-map">
+      {{ range hugo.Data.skills }}
+        <a href="#{{ .id }}" class="tree-node">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="{{ .icon }}"/></svg>
+          <strong>{{ index . $lang }}</strong>
+          <span data-count="{{ .id }}"></span>
+        </a>
+      {{ end }}
+    </div>
+  </nav>
+  <p class="tree-note">{{ cond $fr "Les cases reprennent les critères de la grille FFVoile. Les explications et exemples sont des aides du site. Pour les exercices de sécurité, faites-vous accompagner par un encadrant. Seul un évaluateur habilité peut valider un niveau." "The checkboxes use the English translations of the FFVoile criteria. Explanations and examples are study aids. Practise safety drills with an instructor. Only an authorised assessor can certify a level." }}</p>
+  {{ range hugo.Data.skills }}
+    <section id="{{ .id }}" class="tree-branch" tabindex="-1">
+      <h2>{{ index . $lang }} <a href="#branches">{{ cond $fr "↑ Toutes les branches" "↑ All branches" }}</a></h2>
+      {{ range .groups }}
+        <div class="tree-group">
+          <h3>{{ index . $lang }} <span class="group-count"></span></h3>
+          {{ range .items }}
+            {{- $id := replace .key "_section_" "_section" -}}
+            {{- $level := index (split .key "_") 1 -}}
+            {{- $copy := index . $lang -}}
+            <div class="tree-leaf">
+              <span class="stage stage-{{ $level }}">{{ i18n (printf "level_%s_title" $level) }}</span>
+              <label id="{{ $id }}-label" for="{{ $id }}"><input class="evaluator-item" type="checkbox" id="{{ $id }}" name="{{ $id }}">{{ i18n (print .key "_title") }}</label>
+              <details>
+                <summary id="{{ $id }}-help" aria-labelledby="{{ $id }}-help {{ $id }}-label">{{ cond $fr "En clair et en pratique" "In plain English and in practice" }}</summary>
+                <p><strong>{{ cond $fr "En clair" "In plain English" }}</strong> · {{ $copy.plain }}</p>
+                <p><strong>{{ cond $fr "En pratique" "In practice" }}</strong> · {{ $copy.example }}</p>
+              </details>
+            </div>
+          {{ end }}
+          {{ $lesson := $.Page.GetPage (print "/docs/" .lesson) }}
+          <a class="tree-lesson" href="{{ $lesson.RelPermalink }}">{{ cond $fr "Réviser" "Review" }} · {{ $lesson.Title }} →</a>
+        </div>
+      {{ end }}
+      <a href="#branches">{{ cond $fr "↑ Toutes les branches" "↑ All branches" }}</a>
+    </section>
+  {{ end }}
+</div>

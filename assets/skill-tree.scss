@@ -1,0 +1,166 @@
+@use "sass:list";
+$ink: #154764;
+$sea: #08695f;
+$line: #a6c6ce;
+
+.markdown .skill-tree {
+  container-type: inline-size;
+  p { margin: .5rem 0 1rem; }
+  :focus-visible { outline: 3px solid #1674b3; outline-offset: 3px; }
+  nav { padding: 1rem 0; scroll-margin-top: 3rem; }
+  .tree-root {
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    padding: .8rem 1.3rem;
+    border-radius: 2rem;
+    background: $ink;
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    span:not(:empty) { display: inline-block; margin-left: .5rem; color: #baf6e8; }
+  }
+  .tree-map {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding-top: 2.5rem;
+    position: relative;
+    &::before, &::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      height: 1.25rem;
+      border-left: 2px solid $line;
+    }
+    &::after {
+      left: calc((100% - 2rem) / 6);
+      right: calc((100% - 2rem) / 6);
+      top: 1.25rem;
+      height: 0;
+      border-top: 2px solid $line;
+    }
+  }
+  .tree-node {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .45rem;
+    padding: 1rem .5rem;
+    text-align: center;
+    border-radius: .8rem;
+    box-shadow: inset 0 0 0 1px $line;
+    color: $ink;
+    background: #f6fafc;
+    line-height: 1.3;
+    &::before {
+      content: "";
+      position: absolute;
+      bottom: 100%;
+      height: 1.25rem;
+      border-left: 2px solid $line;
+    }
+    &:nth-child(n+4)::before { height: 1rem; }
+    &:hover, &[aria-current] {
+      text-decoration: none;
+      background: #e8f8f4;
+      box-shadow: inset 0 0 0 2px $sea;
+    }
+    svg { width: 1.7rem; height: 1.7rem; color: $sea; }
+    span {
+      margin-top: auto;
+      width: 70%;
+      font-size: .86rem;
+      font-variant-numeric: tabular-nums;
+      &::after {
+        display: block;
+        content: "";
+        height: .32rem;
+        margin-top: .45rem;
+        border-radius: 1rem;
+        background: linear-gradient(to right, $sea var(--progress), #d7e6ea var(--progress));
+      }
+    }
+  }
+  [data-progress="complete"] span::before { content: "✓ "; }
+  .tree-note { font-size: .88rem; color: #435f70; }
+  .tree-branch {
+    scroll-margin-top: 4rem;
+    h2, h3 { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+    h2 { font-size: 1.35rem; padding: 1rem 0; border-bottom: 1px solid $line; }
+    h2 a, .group-count { font-size: .86rem; font-weight: 500; }
+    h3 { color: $sea; font-size: 1.15rem; }
+  }
+  .tree-group {
+    border-left: 2px solid $line;
+    padding-left: 1.3rem;
+    margin: 1.5rem 0;
+    h3, .tree-leaf {
+      position: relative;
+      &::before {
+        position: absolute;
+        content: "";
+        left: -1.3rem;
+        width: 1rem;
+        top: .8rem;
+        border-top: 2px solid $line;
+      }
+    }
+  }
+  .tree-leaf {
+    padding-bottom: 1rem;
+    label { display: flex; align-items: baseline; gap: .6rem; cursor: pointer; font-weight: 600; }
+    input { flex: none; width: 1.1rem; height: 1.1rem; margin: 0; accent-color: $sea; transform: translateY(.15rem); }
+    details { padding: 0; border: none; margin: .15rem 0 0 1.7rem; }
+    summary { padding: .65rem 0; margin: 0; color: $ink; font-size: .94rem; line-height: 1.3; }
+    details[open] { padding: 0 .8rem .2rem; background: #f3f8fa; }
+  }
+  .stage {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font-size: .82rem;
+    margin-bottom: .3rem;
+    &::before {
+      content: "";
+      width: .8rem;
+      height: .8rem;
+      border-radius: 50%;
+      border: 1px solid #0003;
+      background: var(--stage);
+    }
+  }
+  $stages: white, #ffd747, linear-gradient(90deg,#ffd747 50%,#fa8525 50%), #fa8525,
+    linear-gradient(90deg,#fa8525 50%,#369663 50%), #369663, #2876cc, #8754b4;
+  @each $stage in $stages {
+    .stage-#{list.index($stages, $stage)} { --stage: #{$stage}; }
+  }
+  @container (max-width: 35rem) {
+    .tree-root { margin-left: 0; border-radius: .8rem; }
+    .tree-map {
+      grid-template-columns: 1fr;
+      gap: .6rem;
+      padding: .7rem 0 0 1.6rem;
+      &::before { left: .5rem; height: calc(100% - 1.8rem); }
+      &::after { display: none; }
+    }
+    .tree-node {
+      flex-direction: row;
+      text-align: left;
+      padding: .75rem;
+      font-size: .93rem;
+      svg { width: 1.3rem; flex: none; }
+      span { margin: auto 0 auto auto; width: 3.5rem; flex: none; text-align: center; }
+      &::before, &:nth-child(n+4)::before {
+        height: 0;
+        bottom: 50%;
+        right: 100%;
+        width: 1.1rem;
+        border-top: 2px solid $line;
+      }
+    }
+    .tree-group { padding-left: .8rem; h3::before, .tree-leaf::before { left: -.8rem; width: .6rem; } }
+  }
+}
