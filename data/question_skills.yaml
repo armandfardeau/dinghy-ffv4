@@ -1,0 +1,63 @@
+# Shared by both languages. Racing flags and match format have no checklist criterion.
+papera:
+  a1:
+    - level_8_section_2_subsection_1_item_3
+  a2:
+    - level_6_section_3_subsection_1_item_3
+    - level_8_section_2_subsection_1_item_3
+  a3:
+    - level_4_section_3_subsection_1_item_1
+    - level_3_section_2_subsection_1_item_2
+  a4:
+    - level_8_section_1_subsection_3_item_2
+    - level_6_section_2_subsection_1_item_1
+    - level_7_section_3_subsection_2_item_1
+  a5:
+    - level_7_section_3_subsection_2_item_1
+    - level_6_section_3_subsection_1_item_2
+paperb:
+  b1:
+    - level_5_section_3_subsection_1_item_1
+  b2:
+    - level_4_section_1_subsection_2_item_2
+    - level_7_section_1_subsection_3_item_1
+    - level_3_section_1_subsection_1_item_1
+    - level_4_section_1_subsection_2_item_1
+  b3:
+    - level_8_section_2_subsection_1_item_3
+    - level_7_section_2_subsection_1_item_1
+  b4:
+    - level_7_section_2_subsection_1_item_1
+  b5:
+    - level_7_section_2_subsection_1_item_1
+    - level_7_section_3_subsection_2_item_2
+quiz:
+  isobar:
+    - level_8_section_3_subsection_2_item_1
+  apparent:
+    - level_3_section_1_subsection_1_item_1
+  tack:
+    - level_4_section_1_subsection_2_item_2
+  hour:
+    - level_4_section_3_subsection_1_item_1
+  breeze:
+    - level_8_section_3_subsection_2_item_2
+  recall: []
+  gust:
+    - level_4_section_3_subsection_1_item_2
+  heel:
+    - level_4_section_1_subsection_1_item_1
+  range:
+    - level_4_section_3_subsection_1_item_1
+  righting:
+    - level_7_section_2_subsection_1_item_3
+  gybe:
+    - level_4_section_1_subsection_2_item_2
+  signal: []
+  race: []
+  minutes:
+    - level_4_section_3_subsection_1_item_1
+  difference:
+    - level_4_section_3_subsection_1_item_1
+  lull:
+    - level_4_section_3_subsection_1_item_2

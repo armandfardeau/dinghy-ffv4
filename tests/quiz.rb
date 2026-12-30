@@ -29,3 +29,39 @@ keys = %w[fr en].map do |lang|
   end
 end
 abort "Answer keys differ" unless keys.uniq.one?
+
+mapping = YAML.load_file("data/question_skills.yaml")
+branches = YAML.load_file("data/skills.yaml")
+criteria = branches.to_h do |branch|
+  [branch.fetch("id"), branch.fetch("groups").flat_map { |group| group.fetch("items").map { |item| item.fetch("key") } }]
+end
+abort "Exercise sets differ" unless mapping.keys.sort == keys.first.keys.sort
+keys.first.each do |set, questions|
+  links = mapping.fetch(set)
+  abort "Question mapping differs for #{set}" unless links.keys.sort == questions.map(&:first).sort
+  links.each do |id, items|
+    abort "Duplicate criterion for #{id}" unless items.uniq == items
+    abort "Unknown criterion for #{id}" unless (items - criteria.values.flatten).empty?
+  end
+end
+criteria.each do |branch, items|
+  count = mapping.values.sum { |links| links.values.count { |linked| !(linked & items).empty? } }
+  puts "#{branch} - #{count} questions"
+end
+%w[fr en].each do |lang|
+  prefix = lang == "fr" ? "" : "en/"
+  dashboard = File.read("#{root}/#{prefix}docs/annexes/training/index.html")
+  criteria.each do |branch, items|
+    ids = items.map { |item| item.sub("_section_", "_section") }.join(" ")
+    abort "Wrong checklist #{lang}/#{branch}" unless dashboard.include?(%Q(data-items="#{ids}"))
+    abort "Missing branch #{branch}" unless dashboard.include?("/#{prefix}docs/annexes/skill-tree/##{branch}")
+  end
+  rendered = dashboard.scan(/data-branches(?:=(?:"([^"]*)"|([^ >]*)))? data-question=["']?([^"' >]+)/)
+  actual = rendered.to_h { |quoted, plain, question| [question, (quoted || plain).to_s.split.sort] }
+  mapping.each do |set, questions|
+    questions.each do |id, linked|
+      expected = criteria.select { |_, items| !(linked & items).empty? }.keys.sort
+      abort "Wrong branches for #{lang}/#{set}/#{id}" unless actual["#{set}/#{id}"] == expected
+    end
+  end
+end
