@@ -11,10 +11,19 @@ jobs:
           bundler-cache: true
       - name: Run linter
         run: bundle exec mdl -r ~MD033,~MD007,~MD013,~MD022,~MD036,~MD029,~MD022,~MD002,~MD032,~MD047 content/**/*.md
+  test_js:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Run JavaScript tests
+        run: node --test
   bump_version:
     permissions:
       contents: write
-    needs: [ lint ]
+    needs: [ lint, test_js ]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
