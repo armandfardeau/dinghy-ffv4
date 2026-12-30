@@ -10,7 +10,7 @@
 
       &::after{
         content: "";
-        background: url("{{ "svg/completed-sail.svg " | relURL }}");
+        background: url("{{ "svg/completed-sail.svg" | relURL }}");
         position: absolute;
         right: 1em;
         top: 1em;
