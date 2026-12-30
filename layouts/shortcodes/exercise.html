@@ -11,6 +11,14 @@
     <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
   {{ end }}
 {{ end }}
+{{ if eq $id "quiz" }}
+  <details>
+    <summary>{{ cond $fr "Changer de série" "Choose a set" }}</summary>
+    <a href="{{ .Page.RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a>
+    {{ partial "practice-topics.html" .Page }}
+  </details>
+  <h2 id="series" data-quick="{{ cond $fr "Quiz rapide" "Quick quiz" }}"></h2>
+{{ end }}
 <form class="sailing-quiz" data-exercise="{{ $id }}" autocomplete="off"
       data-right="{{ cond $fr "Bonne réponse" "Correct" }}"
       data-wrong="{{ cond $fr "À revoir" "Review" }}"
@@ -18,8 +26,8 @@
       data-total="{{ cond $fr "Calculer mon score" "Calculate score" }}">
   <output tabindex="-1" aria-live="polite"></output>
   {{ range $i, $q := $questions }}
-    <fieldset data-id="{{ $q.id }}" {{ if not $q.criteria }}data-correct="{{ $q.correct }}"{{ end }}>
-      <legend>{{ add $i 1 }}. {{ $q.question }}</legend>
+    <fieldset {{ with $q.topic }}data-topic="{{ . }}"{{ end }} data-id="{{ $q.id }}" {{ if not $q.criteria }}data-correct="{{ $q.correct }}"{{ end }}>
+      <legend><span>{{ add $i 1 }}.</span> {{ $q.question }}</legend>
       {{ if $q.criteria }}
         <label>{{ cond $fr "Votre raisonnement" "Your reasoning" }}
           <textarea rows="3" required></textarea>

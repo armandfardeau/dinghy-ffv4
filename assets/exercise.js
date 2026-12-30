@@ -7,6 +7,30 @@ document.querySelectorAll("form[data-exercise]").forEach(form => {
     const selfMarked = Boolean(form.querySelector("select"));
     let phase;
 
+    function chooseSet() {
+        if (form.dataset.exercise !== "quiz") return;
+        const heading = document.getElementById("series");
+        const key = new URLSearchParams(location.search).get("topic");
+        const link = Array.from(document.querySelectorAll(".practice-topics a"))
+            .find(a => a.dataset.topic === key && fields.some(f => f.dataset.topic === key));
+        const topic = link ? key : "quick";
+        form.dataset.topic = topic;
+        const pool = link ? fields.filter(f => f.dataset.topic === key) : fields.slice();
+        for (let i = pool.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+        const selected = link ? pool : pool.slice(0, 10);
+        for (const field of fields) {
+            field.hidden = field.disabled = !selected.includes(field);
+        }
+        selected.forEach((field, index) => {
+            field.querySelector("legend span").textContent = (index + 1) + ".";
+            form.insertBefore(field, submit);
+        });
+        heading.textContent = (link ? link.textContent : heading.dataset.quick) + " · " + selected.length;
+    }
+
     function prepare() {
         phase = "answer";
         for (const field of fields) {
@@ -25,6 +49,7 @@ document.querySelectorAll("form[data-exercise]").forEach(form => {
                 mark.parentElement.hidden = true;
             }
         }
+        chooseSet();
         output.value = "";
         submit.textContent = initialLabel;
         submit.hidden = false;
@@ -98,7 +123,7 @@ document.querySelectorAll("form[data-exercise]").forEach(form => {
 
     form.addEventListener("reset", () => {
         prepare();
-        form.querySelector("input, textarea").focus();
+        form.querySelector("fieldset:not([hidden]) input, fieldset:not([hidden]) textarea").focus();
     });
     prepare();
 });
