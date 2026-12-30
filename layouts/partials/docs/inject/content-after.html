@@ -5,3 +5,9 @@
     {{ partial "docs/share-buttons.html" . }}
     {{ end }}
 </div>
+{{ if or (.HasShortcode "training") (.HasShortcode "exercise") }}
+  {{ if .HasShortcode "training" }}{{ partial "docs/progress.html" . }}{{ end }}
+  {{ with resources.Get "progress.js" | minify | fingerprint }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
+{{ end }}
