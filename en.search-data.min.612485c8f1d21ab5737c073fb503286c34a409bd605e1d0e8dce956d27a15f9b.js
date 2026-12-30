@@ -24,6 +24,7 @@ Singular phenomena # Influence of syzygy and quadrature Depending on the relativ
 Situation A is syzygy while situation B is quadrature.
 Syzygy is the position of the stars such that their actions add up, i.e. an Earth-Moon-Sun alignment. This corresponds to the period of high water.
 The quadrature is the position of the stars such that their actions cancel, that is to say an Earth-Moon-Sun set at right angle. This corresponds to the dead period.
+Plotting ground track and compensating for current
 `}),e.add({id:2,href:"/dinghy-ffv4/en/docs/regatta/",title:"🏁 The regatta",section:"Dinghy sailing lessons",content:`A regatta is a speed race between several boats on a closed course. There are two main categories of sailing regattas: the &ldquo;fleet regatta&rdquo;, the most common, and the &ldquo;match racing&rdquo;, where only two boats compete. We will not deal with the latter.
 The term regatta is semantically imprecise because it can refer (as the dictionary does) to a single isolated race (i.e., the period when a boat is racing as defined in the RRS) or to a set of races sailed in a continuous period (a day, a weekend, etc.). If the period is discontinuous, according to the RRS [see RRS A9], it is a series.
 The regatta may take place on a closed (or constructed) course. The finish area is close to the start area, and the number of upwind legs is (ideally) equal to the number of downwind legs. It can also take place on an open course (raid over several races). The number of upwind and downwind races is balanced. [cf : Guide de la régate Intersérie]
@@ -378,7 +379,18 @@ Answer “MAYDAY, MAYDAY, MAYDAY. This is Alizé, Alizé, Alizé. MAYDAY Alizé.
 Answer No. Rehearse club gestures ashore. Slowly and repeatedly raising and lowering arms outstretched to each side is an international distress signal. Ask for a relay if necessary. RIPAM / COLREGs, annexe IV
 Back to my checklist
 ANFR, CRR · VHF et CROSS
-`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/annexes/matelotage/",title:"Choosing a knot and inspecting a repair",section:"Dinghy sailing lessons",content:` Shore workshop # Take two different coloured lines, a ring and a round post. The working end is the part you move. The standing part takes the load. Tie each knot unloaded, then swap roles. Trace the line, dress the knot and leave a tail suitable for the rope.
+`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/tides/courants/",title:"Plotting ground track and compensating for current",section:"🌊 The tides",content:` From tide table to the right arrow # Tidal changes in water level drive flows shaped by depth and coastline. Flood is the incoming stream, ebb the outgoing stream. The stream reverses at the turn. Slack water, when flow becomes weak, need not coincide with local high or low water.
+Read the atlas reference port and key. Use one time zone. With reference high water at 14:20, use HW − 2 at 12:20.
+Read the direction the current flows towards and the applicable spring or neap rate as directed by the key. Check units. Wind direction names where wind comes from.
+Compare arrows at the headland, offshore and behind the island. Narrow passages can accelerate flow. Wind shelter does not guarantee weak current.
+Add displacements # Heading is where the bow points. Track through water includes leeway. Ground track adds current. Use the same time interval for both vectors.
+ABC3 kn → EWater • 4 kn NGround • 5 kn037°N ↑
+Fictional 15-minute run. From A to B, 4 knots north gives 1 nautical mile. From B to C, 3 knots east adds 0.75 miles. AC measures 1.25 miles, or 5 knots over ground at about 037°. Both components act simultaneously.
+At 4 knots through water, what water track produces a northerly ground track?
+Answer You need 3 knots west. The angle is arcsin(3/4) ≈ 48.6° west of north, giving 311°. Northward progress falls to √(16 − 9) ≈ 2.65 knots. Check that the wind permits that track, then allow for leeway when steering. Water speed drops to 2 knots. Can you hold the same ground track?
+Answer No. Even heading due west without leeway cannot cancel 3 knots east. Revise the plan before the headland. Check transits and time to shelter. Back to my checklist
+Shom, atlas des courants · Shom
+`}),e.add({id:52,href:"/dinghy-ffv4/en/docs/annexes/matelotage/",title:"Choosing a knot and inspecting a repair",section:"Dinghy sailing lessons",content:` Shore workshop # Take two different coloured lines, a ring and a round post. The working end is the part you move. The standing part takes the load. Tie each knot unloaded, then swap roles. Trace the line, dress the knot and leave a tail suitable for the rope.
 01Choose02Tie03Inspect
 Six knots and their limits # Figure eight. Cross the working end over the standing part, go around it and return through the first loop. Check the eight shape and that it stops at the fairlead. Leave sheets free to run out where required.
 Bowline. Form a small loop in the standing part. Bring the end up through it, round behind the standing part and back through the same loop. The large loop stays fixed. Watch for loosening under cyclic load.
@@ -391,7 +403,7 @@ A new sheet wears in exactly the same spot. What should you check?
 Answer Unload ashore, trace the lead and look for a sharp edge, bad angle or seized sheave. Fix the cause before fitting an equivalent line. Have the lead and a low-load test checked. Can a lashing make a cracked chainplate fit to sail?
 Answer No. Take the boat out of service and report the part. A temporary repair to a non-structural item such as a stowage tie cannot certify a load-bearing rig repair. Back to my checklist
 RYA, Essential Knots · Animated Knots
-`}),e.add({id:52,href:"/dinghy-ffv4/en/docs/chronologies/equipage/",title:"Coordinating helm and crew in a double",section:"🔂 Chronologies",content:` Call, acknowledge, act # Assign main, jib, lookout and gust spotting before sailing. Here the helm holds the main. Adapt roles to the boat. Both keep watch. “Wait” stops the start of a manoeuvre when there is room.
+`}),e.add({id:53,href:"/dinghy-ffv4/en/docs/chronologies/equipage/",title:"Coordinating helm and crew in a double",section:"🔂 Chronologies",content:` Call, acknowledge, act # Assign main, jib, lookout and gust spotting before sailing. Here the helm holds the main. Adapt roles to the boat. Both keep watch. “Wait” stops the start of a manoeuvre when there is room.
 01Ready?02Ready or wait03Course steady
 Tack together # The helm points out the exit course and checks traffic. The crew looks under the jib, prepares the new sheet and confirms the crossing space is clear.
 The helm turns smoothly. As the jib loses pressure, the crew releases the old sheet and guides the sail across without pulling against it.
@@ -404,7 +416,7 @@ The boat stops after a tack with the jib hard in. What would you compare?
 Answer Hold the same exit angle, ease the jib slightly and trim as speed returns. Swap roles and compare distance to regain speed. The helm calls for a gybe but the lazy sheet is caught. What is the response?
 Answer “Wait, sheet caught.” If clear, steady the boat, free the unloaded line and confirm readiness again. If room is tight, avoid the hazard first. Back to my checklist
 RS500, Rigging Guide · RYA, entrapment
-`}),e.add({id:53,href:"/dinghy-ffv4/en/docs/chronologies/vent-et-mer/",title:"Adapting to wind, waves and beach landings",section:"🔂 Chronologies",content:` One baseline leg, one change # In clear water with an instructor, choose two landmarks and a point of sail. Compare two runs of equal duration. Record progress towards the goal, stalls and fatigue. Allow for the return before starting.
+`}),e.add({id:54,href:"/dinghy-ffv4/en/docs/chronologies/vent-et-mer/",title:"Adapting to wind, waves and beach landings",section:"🔂 Chronologies",content:` One baseline leg, one change # In clear water with an instructor, choose two landmarks and a point of sail. Compare two runs of equal duration. Record progress towards the goal, stalls and fatigue. Allow for the return before starting.
 01Observe02Change one control03Compare
 Light wind. Move smoothly, minimise helm movement and let the sail fill before pointing higher. On flat water move slightly forward if the transom drags. In chop watch the bow and move back towards the centre if it buries.
 Breeze. Spot gusts upwind. Prepare to hike and keep the sheet free to run. Upwind try a flatter sail using class controls and ease progressively to limit heel. If you can no longer bear away or slow down on demand, shorten the outing before exhaustion.
@@ -416,7 +428,7 @@ The boat points high but slams to a stop at each wave. What would you test?
 Answer Sail a few degrees lower to build speed, trim accordingly and compare windward progress over two minutes. Pointing higher can lose distance. The beach is no longer usable. Should you wait just outside the breakers?
 Answer Maintain sea room while still able to manoeuvre. Choose the agreed alternative early if reachable and request assistance before losing control. Back to my checklist
 ILCA, light wind · ILCA, strong wind · RYA, weather and tides
-`}),e.add({id:54,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Dinghy sailing lessons",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
+`}),e.add({id:55,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Dinghy sailing lessons",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
 01Habitat02Local rules03Alternative route
 A Natura 2000 site protects habitats and species. Check maritime authority, municipal and site manager notices for orders applicable on your planned date. Record date, boundary, season and activity covered. Check signs and buoys on site. If access remains uncertain choose a confirmed alternative.
 Read the shore without disturbance # Upper beach. Bretagne Vivante monitors Kentish plover breeding in the islands. Eggs and chicks blend into shingle or sand. Keep boats and trolleys on permitted access routes. If birds alarm or leave their roost, move away calmly.
@@ -425,10 +437,10 @@ Bananec exercise # A beach looks empty. A rope protects the upper shore and wind
 Answer Leave the rope in place. If the group cannot land and store boats without encroaching, use the authorised alternative. A photo or the 2025 monitoring report cannot establish today’s permission. The boat floats over sand but the chain crosses seagrass. Is this suitable?
 Answer No. Consider the entire swept area as wind and tide change. On return share litter and rope offcut collection, equipment stowage and reporting damage to the club. Back to my checklist
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:55,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
+`}),e.add({id:56,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
-`}),e.add({id:57,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
+`}),e.add({id:58,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
 Apparent wind — The wind felt on board, which also depends on the boat’s speed and heading.
 Bear away — Turn the bow away from the wind.
 Capsize — The dinghy overturns. Bringing it upright again is called righting.
@@ -445,5 +457,5 @@ Sheet — A line used to trim a sail. Pull it in to sheet in and let it out to e
 Tack — A change of tack in which the bow passes through the wind.
 Tidal hour — One sixth of the interval between successive high and low waters. It may differ from 60 minutes.
 Tidal range — The difference in water height between consecutive high and low tides.
-`}),e.add({id:58,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
+`}),e.add({id:59,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
 Weather Wind Dinghy mechanics Sail trim Manoeuvres Tides Buoyage and charts Racing Self-evaluation Plan a sail `})})()
