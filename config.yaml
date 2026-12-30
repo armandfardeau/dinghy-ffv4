@@ -107,3 +107,12 @@ params:
   # /!\ This is an experimental feature, might be removed or changed at any time
   # (Optional, experimental, default false) Enables service worker that caches visited pages and resources for offline use.
   BookServiceWorker: true
+
+# Also expose the original course illustrations to Hugo's image pipeline.
+module:
+  mounts:
+    - source: assets
+      target: assets
+    - source: content
+      target: assets/course
+      files: "**/images/**"

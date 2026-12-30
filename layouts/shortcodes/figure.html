@@ -1,0 +1,25 @@
+{{- $src := .Get "src" -}}
+{{- $dir := .Page.File.Dir -}}
+{{- if not .Page.IsNode }}{{ $dir = path.Join $dir .Page.File.ContentBaseName }}{{ end -}}
+{{- $image := resources.Get (path.Join "course" .Page.Lang $dir $src) -}}
+{{- $caption := .Get "caption" | default (.Get "title") -}}
+{{- $alt := .Get "alt" | default $caption -}}
+{{- $raster := and $image (ne $image.MediaType.SubType "svg") (ne $image.MediaType.SubType "svg+xml") -}}
+<figure>
+  {{- if $raster }}
+  <a href="{{ $src }}">
+    <picture>
+      {{- if and (ne $image.MediaType.SubType "gif") (gt $image.Width 480) }}
+        {{- $width := math.Min 1280 $image.Width | int }}
+        {{- $large := $image.Resize (printf "%dx webp q86" $width) }}
+        {{- $small := $image.Resize "480x webp q86" }}
+        <source type="image/webp" srcset="{{ $small.RelPermalink }} 480w, {{ $large.RelPermalink }} {{ $width }}w" sizes="(max-width: 48rem) 95vw, 48rem">
+      {{- end }}
+      <img src="{{ $src }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $alt }}" decoding="async"{{ if .Ordinal }} loading="lazy"{{ end }}>
+    </picture>
+  </a>
+  {{- else }}
+  <img src="{{ $src }}" alt="{{ $alt }}"{{ if .Ordinal }} loading="lazy"{{ end }}>
+  {{- end }}
+  {{ with $caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
