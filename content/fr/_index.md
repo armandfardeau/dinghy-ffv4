@@ -11,6 +11,10 @@ display_share_buttons: true
 
 [Où en suis-je ?]({{< relref "/docs/annexes/self-evaluation" >}}) · [Préparer une sortie]({{< relref "/docs/annexes/passage" >}})
 
+## Ateliers et examens blancs
+
+{{< workshops >}}
+
 ## Cours
 {{< wrapper "home_menu" >}}
     {{< button_link title="🌦 Météo" relref="/docs/meteorology" class="book-btn" >}}

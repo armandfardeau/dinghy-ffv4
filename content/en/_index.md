@@ -8,6 +8,10 @@ BookToC: false
 
 [Where do I stand?]({{< relref "/docs/annexes/self-evaluation" >}}) · [Plan a sail]({{< relref "/docs/annexes/passage" >}})
 
+## Practice and mock assessments
+
+{{< workshops >}}
+
 ## Lessons
 {{< wrapper "home_menu" >}}
     {{< button_link title="🌦 Weather forecast" relref="/docs/meteorology" class="book-btn" >}}
