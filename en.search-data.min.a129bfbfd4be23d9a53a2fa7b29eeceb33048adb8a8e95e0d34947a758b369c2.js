@@ -278,6 +278,7 @@ Point out two hazards, a landmark and an area still accessible after the shift. 
 A nearby area clear of the channel and shoals with a rig manageable in gusts may work. Cancelling is also valid. Require a corrected chart, tidal heights, local restrictions, actual weather and crew capabilities before deciding afloat.
 Confirm arrival with your shore contact. Share stowage, inspection and fault reporting. Each sailor explains one decision they would change.
 Safety and preparation · French biodiversity agency guide
+Protecting habitats in the Glénan islands
 `}),e.add({id:21,href:"/dinghy-ffv4/en/docs/settings/positions/",title:"Position of the crew",section:"🛠 Settings",content:`The crew position is fundamentally important for the performance of the dinghy. It is therefore important to set it correctly.
 Points of sail Longitudinal balance Lateral balance Close-hauled Forward Flat Close-hauled (light air) Forward Slight heel Beam Reaching Centered Flat Downwind Backward Counter-heeled Downwind (light air) Backward Flat `}),e.add({id:22,href:"/dinghy-ffv4/en/docs/buoyage_system_and_map/colregs/",title:"Preventing collisions at sea",section:"🗺 Buoyage and charts",content:` Detect risk # Follow the International Regulations for Preventing Collisions at Sea (COLREGs) and local requirements outside racing. When racing, account for non-participants too.
 Keep a lookout by sight and hearing, including behind the sail. Adjust speed for visibility, traffic and sea room. A nearly constant bearing at decreasing range indicates risk. If in doubt assume risk exists (rules 5 to 8).
@@ -550,7 +551,16 @@ Answer “MAYDAY, MAYDAY, MAYDAY. This is Alizé, Alizé, Alizé. MAYDAY Alizé.
 Answer No. Rehearse club gestures ashore. Slowly and repeatedly raising and lowering arms outstretched to each side is an international distress signal. Ask for a relay if necessary. RIPAM / COLREGs, annexe IV
 Back to my checklist
 ANFR, CRR · VHF et CROSS
-`}),e.add({id:50,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
+`}),e.add({id:50,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Docs",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
+01Habitat02Local rules03Alternative route
+A Natura 2000 site protects habitats and species. Check maritime authority, municipal and site manager notices for orders applicable on your planned date. Record date, boundary, season and activity covered. Check signs and buoys on site. If access remains uncertain choose a confirmed alternative.
+Read the shore without disturbance # Upper beach. Bretagne Vivante monitors Kentish plover breeding in the islands. Eggs and chicks blend into shingle or sand. Keep boats and trolleys on permitted access routes. If birds alarm or leave their roost, move away calmly.
+Below water. Eelgrass beds shelter young animals. Anchors and sweeping chains can damage seagrass and maerl beds. For the safety boat prefer a suitable authorised mooring. Otherwise verify sand, holding, depth and the entire swinging circle before anchoring.
+Bananec exercise # A beach looks empty. A rope protects the upper shore and wind pushes boats towards shingle. Where should the group stop?
+Answer Leave the rope in place. If the group cannot land and store boats without encroaching, use the authorised alternative. A photo or the 2025 monitoring report cannot establish today’s permission. The boat floats over sand but the chain crosses seagrass. Is this suitable?
+Answer No. Consider the entire swept area as wind and tide change. On return share litter and rope offcut collection, equipment stowage and reporting damage to the club. Back to my checklist
+OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
+`}),e.add({id:51,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
 `})})()

@@ -327,6 +327,7 @@ Montrez deux dangers, un amer et une zone qui reste accessible après la rotatio
 Une zone proche, hors chenal et à distance des hauts-fonds, avec une voilure maîtrisable dans les rafales, peut se défendre. Acceptez aussi un refus de partir. Exigez une carte corrigée, les hauteurs d’eau, les restrictions locales, la météo réelle et les capacités du binôme avant toute décision sur l’eau.
 Au retour, confirmez votre arrivée au contact à terre. Répartissez rangement, contrôle du matériel et signalement des anomalies. Chacun explique une décision qu’il modifierait.
 Préparation et sécurité · Guide de l’Office français de la biodiversité
+Préserver les milieux de l’archipel des Glénan
 `}),e.add({id:25,href:"/dinghy-ffv4/docs/regatta/main_rules/",title:"Principales règles",section:"🏁 La régate",content:` Qui doit se maintenir à l’écart ? # Exemples de course en flotte fondés sur les Règles de course à la voile (RCV) 2025–2028. Vérifiez l’édition et les instructions applicables à votre épreuve. Avec un usager hors course, consultez les règles de route.
 10 · Amures opposées
 Bâbord amures se maintient à l’écart de tribord amures, même si les routes ne sont pas opposées.
@@ -580,7 +581,16 @@ Correction « MAYDAY, MAYDAY, MAYDAY. Ici Alizé, Alizé, Alizé. MAYDAY Alizé.
 Correction Non. Faites répéter les gestes du club à terre. Pour attirer l’attention en détresse, le mouvement lent et répété des bras étendus de chaque côté vers le haut et le bas fait partie des signaux internationaux. Faites relayer l’appel si nécessaire. RIPAM / COLREGs, annexe IV
 Revenir à ma grille
 ANFR, CRR · VHF et CROSS
-`}),e.add({id:50,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
+`}),e.add({id:50,href:"/dinghy-ffv4/docs/annexes/glenan/",title:"Préserver les milieux de l’archipel des Glénan",section:"Docs",content:` Préparer une carte des usages # Sur une carte de l’archipel, repérez Saint-Nicolas, Bananec et Penfret. Distinguez la zone où vous pouvez naviguer, celle où vous pouvez mouiller et celle où vous pouvez débarquer. Une autorisation dans l’une ne règle pas les deux autres.
+01Habitat02Règles locales03Autre itinéraire
+Un site Natura 2000 vise la conservation d’habitats et d’espèces. Pour décider, recherchez auprès de la préfecture maritime, de la commune et du gestionnaire les arrêtés applicables le jour prévu. Notez la date, les limites, la période et l’activité visée. Vérifiez les panneaux et bouées en place. Si l’accès reste incertain, choisissez un autre site confirmé.
+Lire le rivage sans le déranger # Haut de plage. Le suivi du gravelot à collier interrompu par Bretagne Vivante documente des secteurs de reproduction dans l’archipel. Sur galets ou sable, œufs et poussins se confondent avec le sol. Gardez les bateaux et chariots sur les accès autorisés. Si des oiseaux s’alarment ou quittent leur reposoir, éloignez-vous calmement.
+Sous la surface. Les zostères sont des plantes marines qui abritent des juvéniles. Une ancre et le balayage de sa chaîne peuvent endommager ces herbiers et les bancs de maërl. Pour le bateau de sécurité, privilégiez un mouillage organisé autorisé et compatible. Sinon vérifiez le fond sableux, la tenue, la profondeur et tout le rayon d’évitage avant de mouiller.
+Cas pratique à Bananec # Une plage paraît vide. Une corde protège le haut de plage et le vent pousse les bateaux vers les galets. Où organiser la pause ?
+Correction Ne déplacez pas la corde. Si le groupe ne peut débarquer et stocker les bateaux sans empiéter, utilisez le repli autorisé. Une photo ou le rapport de suivi de 2025 ne donne pas l’autorisation du jour. La coque flotte au-dessus du sable mais la chaîne traverse un herbier. Le choix est-il satisfaisant ?
+Correction Non. Reconsidérez toute la zone balayée au changement de vent et de marée. Au retour, répartissez collecte des déchets et chutes de bouts, rangement et signalement au club des dégradations observées. Revenir à ma grille
+OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
+`}),e.add({id:51,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
 Those-icons
 Ludomił Sawicki
 `})})()
