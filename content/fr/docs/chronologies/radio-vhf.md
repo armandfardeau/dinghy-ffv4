@@ -28,10 +28,18 @@ L’un annonce la position, l’autre la reporte sur une carte. Utilisez le nom 
 « MAYDAY, MAYDAY, MAYDAY. Ici Alizé, Alizé, Alizé. MAYDAY Alizé. Deux cents mètres à l’ouest de la jetée nord de Port-Exemple. Dériveur chaviré, un équipier disparu. Demandons secours immédiats. Deux personnes au total, une sur la coque blanche, gilets orange. À vous. » Relâchez le bouton, écoutez et renouvelez l’appel sans réponse. Actualisez la position et le bilan.
 {{< /details >}}
 
-**Le club a convenu d’un signe de retour. Peut-il remplacer une alerte de détresse ?**
+**Retour à terre ou détresse ?**
+
+Avant le départ, vous convenez d’un geste avec le moniteur pour lui dire « je rentre à la base ». Un plaisancier passe à proximité. Il n’a pas assisté au briefing.
+
+1. Vous écourtez la séance. Vous êtes tous les deux à bord et pouvez rentrer seuls. Comment prévenez-vous le moniteur ?
+2. Reprenez maintenant le chavirage de l’exercice précédent. Votre équipier a disparu. Que dites-vous à la VHF ? Quel geste peut attirer l’attention du plaisancier ?
 
 {{< details title="Correction" >}}
-Non. Faites répéter les gestes du club à terre. Pour attirer l’attention en détresse, le mouvement lent et répété des bras étendus de chaque côté vers le haut et le bas fait partie des signaux internationaux. Faites relayer l’appel si nécessaire.
+
+1. **Retour à la base.** Faites le geste convenu avec le moniteur. Vous lui indiquez votre intention de rentrer. Le plaisancier, lui, ne connaît pas forcément ce code.
+2. **Équipier disparu.** Lancez immédiatement le MAYDAY de l’exercice précédent sur le canal 16, sans attendre que le moniteur vous voie. Pour signaler aussi la détresse au plaisancier, tendez les deux bras de chaque côté du corps, puis levez-les et abaissez-les lentement, plusieurs fois. C’est un signal international de détresse. Si vous ne pouvez pas émettre, demandez au plaisancier de relayer l’alerte dès que vous pouvez communiquer avec lui.
+
 {{< /details >}}
 
 [RIPAM / COLREGs, annexe IV](https://www.imo.org/en/ourwork/safety/pages/preventing-collisions.aspx)

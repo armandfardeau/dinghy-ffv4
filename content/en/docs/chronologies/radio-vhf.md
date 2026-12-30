@@ -28,10 +28,18 @@ One sailor gives the position, the other plots it. Include vessel name, call sig
 “MAYDAY, MAYDAY, MAYDAY. This is Alizé, Alizé, Alizé. MAYDAY Alizé. Two hundred metres west of the north pier at Example Harbour. Dinghy capsized, one crew member missing. Require immediate assistance. Two people in total, one on white hull, orange buoyancy aids. Over.” Release the button, listen and repeat if unanswered. Update position and head count.
 {{< /details >}}
 
-**Can an agreed club return signal replace a distress call?**
+**Returning to shore or in distress?**
+
+Before launching, you agree on a hand signal with your instructor to mean “I’m heading back to base.” A passing sailor missed the briefing.
+
+1. You decide to finish early. Both of you are on board and can sail back without help. How do you let your instructor know?
+2. Now go back to the capsize in the previous drill. Your crew member is missing. What do you say on the VHF? How can you attract the passing sailor’s attention?
 
 {{< details title="Answer" >}}
-No. Rehearse club gestures ashore. Slowly and repeatedly raising and lowering arms outstretched to each side is an international distress signal. Ask for a relay if necessary.
+
+1. **Returning to base.** Use the agreed signal to tell your instructor you’re heading back. The passing sailor may have no idea what it means.
+2. **Crew member missing.** Make the MAYDAY call from the previous drill immediately on channel 16. Don’t wait for your instructor to see you. To signal distress to the passing sailor as well, stretch both arms out to your sides, then slowly raise and lower them several times. This is an international distress signal. If you can’t transmit, ask the sailor to relay the distress call as soon as you can communicate with them.
+
 {{< /details >}}
 
 [RIPAM / COLREGs, annexe IV](https://www.imo.org/en/ourwork/safety/pages/preventing-collisions.aspx)
