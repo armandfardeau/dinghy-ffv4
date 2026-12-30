@@ -21,3 +21,5 @@ Non (9). Attendez hors de sa route dans une zone sûre. Vérifiez les deux sens 
 {{< /details >}}
 
 [OMI, RIPAM](https://www.imo.org/en/ourwork/safety/pages/preventing-collisions.aspx)
+
+[Résoudre des croisements avec le RIPAM]({{< relref "/docs/buoyage_system_and_map/croisements" >}})
