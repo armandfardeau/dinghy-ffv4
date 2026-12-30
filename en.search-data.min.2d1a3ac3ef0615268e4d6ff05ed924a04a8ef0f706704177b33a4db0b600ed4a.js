@@ -362,6 +362,7 @@ Head up smoothly. In a two-person dinghy the crew prepares both jib sheets. Duck
 Roll tack # In supervised light-air practice, watch how crew movement helps the turn and recovery to level trim. Compare exit speed with a conventional tack.
 Gybing # Look astern and to leeward. Call the gybe, clear the sheets and agree an exit heading. Bear away smoothly. Control the mainsheet and keep heads clear of the boom. In a double the crew guides the jib across and calls when clear. Steady the heading, adjust the sheet and move across while keeping the hull balanced. Check — If the boat rounds up, check heel and an overtrimmed main. Repeat in open water with an agreed exit angle. Swap roles for the next run.
 Roll gybe # In light air, watch when the boat returns to level trim. When racing check rule 42 limits before practising roll techniques.
+Coordinating helm and crew in a double
 `}),e.add({id:32,href:"/dinghy-ffv4/en/docs/dinghy_mecanic/balance/",title:"The balances",section:"⚖️ Dinghy Mechanics",content:` Static balances # The center of gravity # The drifter has a center of gravity noted
 \\(CG\\) , like any object entering the field of attraction of a planet, point of application of Newton's force: Gravity. This force is exerted vertically from top to bottom.
 If we take the dinghy alone (without its crew), its center of gravity is invariable whatever the position of the boat.
@@ -551,7 +552,20 @@ Answer “MAYDAY, MAYDAY, MAYDAY. This is Alizé, Alizé, Alizé. MAYDAY Alizé.
 Answer No. Rehearse club gestures ashore. Slowly and repeatedly raising and lowering arms outstretched to each side is an international distress signal. Ask for a relay if necessary. RIPAM / COLREGs, annexe IV
 Back to my checklist
 ANFR, CRR · VHF et CROSS
-`}),e.add({id:50,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Docs",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
+`}),e.add({id:50,href:"/dinghy-ffv4/en/docs/chronologies/equipage/",title:"Coordinating helm and crew in a double",section:"🔂 Chronologies",content:` Call, acknowledge, act # Assign main, jib, lookout and gust spotting before sailing. Here the helm holds the main. Adapt roles to the boat. Both keep watch. “Wait” stops the start of a manoeuvre when there is room.
+01Ready?02Ready or wait03Course steady
+Tack together # The helm points out the exit course and checks traffic. The crew looks under the jib, prepares the new sheet and confirms the crossing space is clear.
+The helm turns smoothly. As the jib loses pressure, the crew releases the old sheet and guides the sail across without pulling against it.
+The helm centres the tiller. The crew trims progressively, reads the telltales and calls when speed builds. Move together to keep the hull level.
+Upwind on a steady course compare upper and lower telltales. Moving an adjustable jib lead forward generally tensions the leech. Moving aft opens the upper sail. Compare one change at a time.
+Gybe and prepare the spinnaker # Without a spinnaker agree when the boom will cross. The crew confirms clearance, keeps low, guides the jib and calls any snag. The helm controls the main and stops the turn on the agreed reference.
+Ashore identify halyard, sheets and retrieval system. A symmetric spinnaker typically uses a pole transferred during a gybe. The asymmetric tack stays forward, often on a bowsprit. Rehearse recovery before hoisting afloat. Follow the class guide.
+Trapeze and capsize # Learn to unhook on a simulator with an instructor first. Call before coming in to change sides. After capsize confirm both are visible and free immediately. Raise the alarm without delay if anyone is missing or caught. For supervised righting agree who rights and who watches the recovery. Stay clear of the moving rig and account for both aboard.
+The boat stops after a tack with the jib hard in. What would you compare?
+Answer Hold the same exit angle, ease the jib slightly and trim as speed returns. Swap roles and compare distance to regain speed. The helm calls for a gybe but the lazy sheet is caught. What is the response?
+Answer “Wait, sheet caught.” If clear, steady the boat, free the unloaded line and confirm readiness again. If room is tight, avoid the hazard first. Back to my checklist
+RS500, Rigging Guide · RYA, entrapment
+`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Docs",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
 01Habitat02Local rules03Alternative route
 A Natura 2000 site protects habitats and species. Check maritime authority, municipal and site manager notices for orders applicable on your planned date. Record date, boundary, season and activity covered. Check signs and buoys on site. If access remains uncertain choose a confirmed alternative.
 Read the shore without disturbance # Upper beach. Bretagne Vivante monitors Kentish plover breeding in the islands. Eggs and chicks blend into shingle or sand. Keep boats and trolleys on permitted access routes. If birds alarm or leave their roost, move away calmly.
@@ -560,7 +574,7 @@ Bananec exercise # A beach looks empty. A rope protects the upper shore and wind
 Answer Leave the rope in place. If the group cannot land and store boats without encroaching, use the authorised alternative. A photo or the 2025 monitoring report cannot establish today’s permission. The boat floats over sand but the chain crosses seagrass. Is this suitable?
 Answer No. Consider the entire swept area as wind and tide change. On return share litter and rope offcut collection, equipment stowage and reporting damage to the club. Back to my checklist
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:51,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
+`}),e.add({id:52,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
 `})})()

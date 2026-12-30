@@ -407,6 +407,7 @@ Lofez progressivement. En double, l’équipier prépare les deux écoutes de fo
 Virement bascule # Par petit temps et sous supervision, observez comment le déplacement de l’équipage accompagne la rotation puis le retour à plat. Comparez la vitesse de sortie avec un virement classique.
 Empannage # Regardez derrière et sous le vent. Annoncez la manœuvre, dégagez les écoutes et convenez de la trajectoire de sortie. Abattez progressivement. Contrôlez l’écoute de grand-voile et gardez les têtes hors du passage de la bôme. En double, l’équipier accompagne le foc et signale son passage. Stabilisez le cap, adaptez l’écoute et changez de côté en gardant la coque équilibrée. Contrôle — Un départ au lof en sortie invite à vérifier la gîte et une grand-voile trop bordée. Recommencez en eau libre avec un angle de sortie annoncé. Inversez les rôles à l’essai suivant.
 Empannage bascule # En petit temps, repérez le moment où le bateau revient à plat. En course, vérifiez les limites de la règle 42 avant de travailler les bascules.
+Coordonner le barreur et l’équipier en double
 `}),e.add({id:33,href:"/dinghy-ffv4/docs/meteorology/clouds/",title:"Les nuages",section:"🌦 Méteo",content:`Un nuage est composé de gouttelettes d’eau ou de glace. L’air y est totalement saturé.
 Types de refroidissement # Pour saturer de l’air (à pression quasi- constante), il faut le refroidir. Il existe 4 types de refroidissement :
 Frontal Refroidissement frontal
@@ -581,7 +582,20 @@ Correction « MAYDAY, MAYDAY, MAYDAY. Ici Alizé, Alizé, Alizé. MAYDAY Alizé.
 Correction Non. Faites répéter les gestes du club à terre. Pour attirer l’attention en détresse, le mouvement lent et répété des bras étendus de chaque côté vers le haut et le bas fait partie des signaux internationaux. Faites relayer l’appel si nécessaire. RIPAM / COLREGs, annexe IV
 Revenir à ma grille
 ANFR, CRR · VHF et CROSS
-`}),e.add({id:50,href:"/dinghy-ffv4/docs/annexes/glenan/",title:"Préserver les milieux de l’archipel des Glénan",section:"Docs",content:` Préparer une carte des usages # Sur une carte de l’archipel, repérez Saint-Nicolas, Bananec et Penfret. Distinguez la zone où vous pouvez naviguer, celle où vous pouvez mouiller et celle où vous pouvez débarquer. Une autorisation dans l’une ne règle pas les deux autres.
+`}),e.add({id:50,href:"/dinghy-ffv4/docs/chronologies/equipage/",title:"Coordonner le barreur et l’équipier en double",section:"🔂 Chronologies",content:` Une consigne, une réponse, une action # Au départ, répartissez grand-voile, foc, veille et observation des rafales. Ici le barreur tient la grand-voile. Adaptez les rôles au bateau. Les deux restent responsables de la veille. Un « attends » annule le départ de la manœuvre si l’espace le permet.
+01Parés ?02Paré ou attends03Cap stabilisé
+Virer à deux # Le barreur montre le cap de sortie et vérifie le trafic. L’équipier regarde sous le foc, prépare la nouvelle écoute et confirme qu’il peut traverser.
+Au lof, le barreur garde une rotation régulière. Quand le foc dévente, l’équipier libère l’ancienne écoute et accompagne la voile sur l’autre bord sans tirer contre elle.
+Le barreur recentre la barre. L’équipier reprend progressivement, observe les penons et annonce « relancé » lorsque le bateau accélère. Ajustez ensemble le poids pour rester à plat.
+Au près à cap stable, comparez les penons du haut et du bas. Sur un foc à chariot réglable, avancer le point de tire tend généralement davantage la chute. Le reculer ouvre le haut. Comparez un seul changement à la fois.
+Empanner et préparer le spi # Sans spi, convenez du passage de bôme. L’équipier confirme la zone libre, garde la tête basse, accompagne le foc et annonce toute écoute coincée. Le barreur contrôle la grand-voile et arrête la rotation sur le repère prévu.
+Au ponton, identifiez drisse, écoutes et système d’affalage. Le spi symétrique utilise généralement un tangon déplacé à l’empannage. Sur un asymétrique, le point d’amure reste à l’avant, souvent sur un bout-dehors. Répétez l’affalage avant l’envoi sur l’eau. Suivez la notice de la série.
+Trapèze et chavirage # Apprenez d’abord le décrochage sur simulateur avec un moniteur. Annoncez le retour à bord avant de changer de côté. Après dessalage, confirmez immédiatement que chacun est visible et libre. Si quelqu’un manque ou reste accroché, alertez sans délai. Pour le ressalage encadré, convenez de qui redresse et qui surveille la remontée. Restez hors de la trajectoire du gréement et recomptez à bord.
+Le bateau s’arrête en sortie, foc déjà bordé à fond. Quel essai comparer ?
+Correction Gardez le même angle de sortie, laissez le foc respirer puis bordez à mesure que la vitesse revient. Comparez la distance nécessaire pour relancer après échange des postes. Le barreur demande l’empannage mais la contre-écoute est coincée. Quelle réponse ?
+Correction « Attends, écoute coincée. » Si la route est libre, stabilisez, dégagez sans charge et redemandez confirmation. Si l’espace manque, la priorité est d’éviter le danger. Revenir à ma grille
+RS500, Rigging Guide · RYA, entrapment
+`}),e.add({id:51,href:"/dinghy-ffv4/docs/annexes/glenan/",title:"Préserver les milieux de l’archipel des Glénan",section:"Docs",content:` Préparer une carte des usages # Sur une carte de l’archipel, repérez Saint-Nicolas, Bananec et Penfret. Distinguez la zone où vous pouvez naviguer, celle où vous pouvez mouiller et celle où vous pouvez débarquer. Une autorisation dans l’une ne règle pas les deux autres.
 01Habitat02Règles locales03Autre itinéraire
 Un site Natura 2000 vise la conservation d’habitats et d’espèces. Pour décider, recherchez auprès de la préfecture maritime, de la commune et du gestionnaire les arrêtés applicables le jour prévu. Notez la date, les limites, la période et l’activité visée. Vérifiez les panneaux et bouées en place. Si l’accès reste incertain, choisissez un autre site confirmé.
 Lire le rivage sans le déranger # Haut de plage. Le suivi du gravelot à collier interrompu par Bretagne Vivante documente des secteurs de reproduction dans l’archipel. Sur galets ou sable, œufs et poussins se confondent avec le sol. Gardez les bateaux et chariots sur les accès autorisés. Si des oiseaux s’alarment ou quittent leur reposoir, éloignez-vous calmement.
@@ -590,7 +604,7 @@ Cas pratique à Bananec # Une plage paraît vide. Une corde protège le haut de 
 Correction Ne déplacez pas la corde. Si le groupe ne peut débarquer et stocker les bateaux sans empiéter, utilisez le repli autorisé. Une photo ou le rapport de suivi de 2025 ne donne pas l’autorisation du jour. La coque flotte au-dessus du sable mais la chaîne traverse un herbier. Le choix est-il satisfaisant ?
 Correction Non. Reconsidérez toute la zone balayée au changement de vent et de marée. Au retour, répartissez collecte des déchets et chutes de bouts, rangement et signalement au club des dégradations observées. Revenir à ma grille
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:51,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
+`}),e.add({id:52,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
 Those-icons
 Ludomił Sawicki
 `})})()
