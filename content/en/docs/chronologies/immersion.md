@@ -18,7 +18,7 @@ Plan accessible drinking water, breaks, sun protection, secured sunglasses and d
 
 **After exposure**, shivering, clumsiness, altered speech, confusion or drowsiness may suggest hypothermia. Seek emergency help immediately if suspected. In shelter, handle gently, replace wet clothes with dry ones if possible, cover and insulate from the ground. Avoid rubbing, alcohol and direct heat. Monitor breathing and follow rescue instructions.
 
-## Prevent entrapment
+## Risk of entrapment under the boat after a capsize
 
 Ashore identify loops, straps and hooks. Check the trapeze release unloaded with the instructor. Immediately locate and count everyone after capsize. Anyone missing or trapped requires an immediate alarm and safety response. Never stage breath-holding drills under a hull.
 

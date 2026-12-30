@@ -18,7 +18,7 @@ Prévoyez eau potable accessible, pauses, protection solaire, lunettes retenues 
 
 **Après exposition**, frissons, maladresse, parole inhabituelle, confusion ou somnolence peuvent évoquer une hypothermie. Alertez immédiatement en cas de suspicion. À l’abri, manipulez doucement, remplacez les vêtements mouillés par du sec si possible, couvrez et isolez du sol. Évitez friction, alcool et chaleur directe. Surveillez la respiration et suivez les secours.
 
-## Prévenir le coincement
+## Risque de coincement sous le bateau après dessalage
 
 À terre, repérez boucles, sangles et crochets. Vérifiez le largage du trapèze avec l’encadrant, sans charge. Après chavirage, comptez et localisez immédiatement l’équipage. Toute personne manquante ou coincée impose une alerte immédiate et l’intervention de la sécurité. N’organisez aucun exercice d’apnée sous une coque.
 
