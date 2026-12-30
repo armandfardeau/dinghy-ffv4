@@ -181,6 +181,7 @@ Two vessels in sight # Overtaking (13). A vessel overtaking from more than 22.5�
 Answer No (9). Wait safely clear of its path. Check both directions and drift before crossing. IMO, COLREGs
 `}),e.add({id:23,href:"/dinghy-ffv4/en/docs/annexes/laser_rigging/",title:"Rigging a Laser",section:"Dinghy sailing lessons",content:` Check the rig ashore # Use the guide for the actual rig and ask your instructor to check it. Keep spars well clear of overhead power lines. Check the hull, drain plug, mast step and spars before assembly.
 Match sail and lower mast. Join the mast sections, align the sail sleeve without twists and insert the battens into their matching pockets. With the boat head to wind and help if needed, seat the mast fully. Fit the retention line and attach the boom at the gooseneck. Secure the clew to the boom. Connect the outhaul, vang and cunningham. Trace each control from the sail to its cleat and check that it releases freely. Follow the mainsheet from the cockpit ratchet block through the boom blocks and guide, around the traveller block and back to the becket. Check ratchet direction and free travel with the instructor. Verify rudder retention, tiller clearance under the traveller and daggerboard restraint. Lower the blades only when there is enough depth. Confirm steering before sailing away. Rig details # Rig overview Mast base controls Outhaul at the boom end ILCA rigging guide, London Corinthian Sailing Club
+Choosing a knot and inspecting a repair
 `}),e.add({id:24,href:"/dinghy-ffv4/en/docs/settings/statics/",title:"Statics settings",section:"🛠 Settings",content:`On the laser, only the choice of sail (Standard, Radial or 4.7) is a static setting, everything else is a dynamic setting.
 More informations... You will find more information on &ldquo;How to rig a laser&rdquo; in the appendix.
 How to rig a laser dinghy Difference between the different laser sails Laser 4.7 Laser radial Laser standard On other dinghy supports, it is possible to reef the sail. This consists of reducing the surface area of a sail by folding it in part: the objective is to adapt the sail surface to the wind force when it strengthens and to lower the center of velic thrust. A sailboat that carries the canvas of time is more maneuverable, safer and often faster than a sailboat that carries too much.
@@ -377,7 +378,20 @@ Answer “MAYDAY, MAYDAY, MAYDAY. This is Alizé, Alizé, Alizé. MAYDAY Alizé.
 Answer No. Rehearse club gestures ashore. Slowly and repeatedly raising and lowering arms outstretched to each side is an international distress signal. Ask for a relay if necessary. RIPAM / COLREGs, annexe IV
 Back to my checklist
 ANFR, CRR · VHF et CROSS
-`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/chronologies/equipage/",title:"Coordinating helm and crew in a double",section:"🔂 Chronologies",content:` Call, acknowledge, act # Assign main, jib, lookout and gust spotting before sailing. Here the helm holds the main. Adapt roles to the boat. Both keep watch. “Wait” stops the start of a manoeuvre when there is room.
+`}),e.add({id:51,href:"/dinghy-ffv4/en/docs/annexes/matelotage/",title:"Choosing a knot and inspecting a repair",section:"Dinghy sailing lessons",content:` Shore workshop # Take two different coloured lines, a ring and a round post. The working end is the part you move. The standing part takes the load. Tie each knot unloaded, then swap roles. Trace the line, dress the knot and leave a tail suitable for the rope.
+01Choose02Tie03Inspect
+Six knots and their limits # Figure eight. Cross the working end over the standing part, go around it and return through the first loop. Check the eight shape and that it stops at the fairlead. Leave sheets free to run out where required.
+Bowline. Form a small loop in the standing part. Bring the end up through it, round behind the standing part and back through the same loop. The large loop stays fixed. Watch for loosening under cyclic load.
+Clove hitch. Make two turns in the same direction around a post, crossing the first. Tuck the end under the last turn. For a watched temporary attachment, check for slipping.
+Round turn and two half hitches. Take one and a half turns around the ring, then tie two half hitches the same way around the standing part. Notice the friction of the round turn.
+Reef knot. Right over left, then left over right to bind a bundle. Do not use it to join loaded ropes.
+Sheet bend. Make a bight in the thicker line. Pass the thinner line through the bight, around both legs and under itself. Both tails emerge on the same side. Check for slipping with your materials.
+Inspect before replacing # For a sheet check grip, flexibility and block diameter limits. For a halyard check stretch too. Follow builder specifications. Coil without adding twists, then flake out and check the line runs without snags.
+A new sheet wears in exactly the same spot. What should you check?
+Answer Unload ashore, trace the lead and look for a sharp edge, bad angle or seized sheave. Fix the cause before fitting an equivalent line. Have the lead and a low-load test checked. Can a lashing make a cracked chainplate fit to sail?
+Answer No. Take the boat out of service and report the part. A temporary repair to a non-structural item such as a stowage tie cannot certify a load-bearing rig repair. Back to my checklist
+RYA, Essential Knots · Animated Knots
+`}),e.add({id:52,href:"/dinghy-ffv4/en/docs/chronologies/equipage/",title:"Coordinating helm and crew in a double",section:"🔂 Chronologies",content:` Call, acknowledge, act # Assign main, jib, lookout and gust spotting before sailing. Here the helm holds the main. Adapt roles to the boat. Both keep watch. “Wait” stops the start of a manoeuvre when there is room.
 01Ready?02Ready or wait03Course steady
 Tack together # The helm points out the exit course and checks traffic. The crew looks under the jib, prepares the new sheet and confirms the crossing space is clear.
 The helm turns smoothly. As the jib loses pressure, the crew releases the old sheet and guides the sail across without pulling against it.
@@ -390,7 +404,7 @@ The boat stops after a tack with the jib hard in. What would you compare?
 Answer Hold the same exit angle, ease the jib slightly and trim as speed returns. Swap roles and compare distance to regain speed. The helm calls for a gybe but the lazy sheet is caught. What is the response?
 Answer “Wait, sheet caught.” If clear, steady the boat, free the unloaded line and confirm readiness again. If room is tight, avoid the hazard first. Back to my checklist
 RS500, Rigging Guide · RYA, entrapment
-`}),e.add({id:52,href:"/dinghy-ffv4/en/docs/chronologies/vent-et-mer/",title:"Adapting to wind, waves and beach landings",section:"🔂 Chronologies",content:` One baseline leg, one change # In clear water with an instructor, choose two landmarks and a point of sail. Compare two runs of equal duration. Record progress towards the goal, stalls and fatigue. Allow for the return before starting.
+`}),e.add({id:53,href:"/dinghy-ffv4/en/docs/chronologies/vent-et-mer/",title:"Adapting to wind, waves and beach landings",section:"🔂 Chronologies",content:` One baseline leg, one change # In clear water with an instructor, choose two landmarks and a point of sail. Compare two runs of equal duration. Record progress towards the goal, stalls and fatigue. Allow for the return before starting.
 01Observe02Change one control03Compare
 Light wind. Move smoothly, minimise helm movement and let the sail fill before pointing higher. On flat water move slightly forward if the transom drags. In chop watch the bow and move back towards the centre if it buries.
 Breeze. Spot gusts upwind. Prepare to hike and keep the sheet free to run. Upwind try a flatter sail using class controls and ease progressively to limit heel. If you can no longer bear away or slow down on demand, shorten the outing before exhaustion.
@@ -402,7 +416,7 @@ The boat points high but slams to a stop at each wave. What would you test?
 Answer Sail a few degrees lower to build speed, trim accordingly and compare windward progress over two minutes. Pointing higher can lose distance. The beach is no longer usable. Should you wait just outside the breakers?
 Answer Maintain sea room while still able to manoeuvre. Choose the agreed alternative early if reachable and request assistance before losing control. Back to my checklist
 ILCA, light wind · ILCA, strong wind · RYA, weather and tides
-`}),e.add({id:53,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Dinghy sailing lessons",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
+`}),e.add({id:54,href:"/dinghy-ffv4/en/docs/annexes/glenan/",title:"Protecting habitats in the Glénan islands",section:"Dinghy sailing lessons",content:` Make a map of local activities # On a chart of the islands locate Saint-Nicolas, Bananec and Penfret. Distinguish areas for sailing, anchoring and landing. Permission for one activity does not settle the others.
 01Habitat02Local rules03Alternative route
 A Natura 2000 site protects habitats and species. Check maritime authority, municipal and site manager notices for orders applicable on your planned date. Record date, boundary, season and activity covered. Check signs and buoys on site. If access remains uncertain choose a confirmed alternative.
 Read the shore without disturbance # Upper beach. Bretagne Vivante monitors Kentish plover breeding in the islands. Eggs and chicks blend into shingle or sand. Keep boats and trolleys on permitted access routes. If birds alarm or leave their roost, move away calmly.
@@ -411,10 +425,10 @@ Bananec exercise # A beach looks empty. A rope protects the upper shore and wind
 Answer Leave the rope in place. If the group cannot land and store boats without encroaching, use the authorised alternative. A photo or the 2025 monitoring report cannot establish today’s permission. The boat floats over sand but the chain crosses seagrass. Is this suitable?
 Answer No. Consider the entire swept area as wind and tide change. On return share litter and rope offcut collection, equipment stowage and reporting damage to the club. Back to my checklist
 OFB, Natura 2000 · OFB, guide · Bretagne Vivante, 2025
-`}),e.add({id:54,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
+`}),e.add({id:55,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
-`}),e.add({id:56,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
+`}),e.add({id:57,href:"/dinghy-ffv4/en/docs/annexes/glossary/",title:"Dinghy sailing glossary",section:"Dinghy sailing lessons",content:`Look up dinghy sailing terms and follow each linked term to the illustrated lesson.
 Apparent wind — The wind felt on board, which also depends on the boat’s speed and heading.
 Bear away — Turn the bow away from the wind.
 Capsize — The dinghy overturns. Bringing it upright again is called righting.
@@ -431,5 +445,5 @@ Sheet — A line used to trim a sail. Pull it in to sheet in and let it out to e
 Tack — A change of tack in which the bow passes through the wind.
 Tidal hour — One sixth of the interval between successive high and low waters. It may differ from 60 minutes.
 Tidal range — The difference in water height between consecutive high and low tides.
-`}),e.add({id:57,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
+`}),e.add({id:58,href:"/dinghy-ffv4/en/docs/",title:"Dinghy sailing lessons",section:"Theoretical course Level 4 FFV",content:`Explore dinghy sailing lessons by topic, from weather to racing, and plan your next sail.
 Weather Wind Dinghy mechanics Sail trim Manoeuvres Tides Buoyage and charts Racing Self-evaluation Plan a sail `})})()
