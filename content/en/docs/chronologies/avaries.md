@@ -24,16 +24,24 @@ Account for everyone and check where wind and current are taking you. If anyone 
 
 For a short sheltered distance, check whether paddling actually makes progress. For a tow agree the designated attachment, stop signal and release procedure with the operator. Keep hands and feet out of loops, watch for snatch loads and report problems immediately. Rehearse unloaded ashore first.
 
-**The extension breaks 100 m from the slipway. Is distance enough to decide?**
+## What would you do on board?
+
+**1. The tiller extension breaks 100 m from the slipway.** You can still hold the tiller directly. There is room to manoeuvre in open water, but once between the pontoons you cannot turn back. What would you try before entering? When would you ask for help?
 
 {{< details title="Answer" >}}
-No. Check tiller control, speed control, drift and traffic. A nearby downwind slipway may leave no room to abort.
+In open water, hold the tiller directly and try slowing down and changing course while keeping the boat flat. If you lose your balance or cannot steer as you slow down, stay clear of the pontoons and ask for help. Between the pontoons there would be no room for a second approach.
 {{< /details >}}
 
-**The lee shore is 0.2 nautical miles away. Drift towards it is one knot. How long in theory?**
+**2. You have lost the rudder.** You cannot stop the boat drifting towards rocks. Your crew suggests trying to steer with the sails before calling for help. What do you say?
 
 {{< details title="Answer" >}}
-At constant speed, 0.2 × 60 = 12 minutes to shore. Shallower hazards may come sooner. If control is lost, call now.
+“Call for help now.” You are closing on the rocks and cannot control your course. Each attempt delays the call and leaves rescuers less time to reach you.
+{{< /details >}}
+
+**3. The safety boat is about to tow you.** The driver asks if you are ready. The towline is still slack and your crew has a foot inside a loop. What do you tell the driver and what do you check before giving the go-ahead?
+
+{{< details title="Answer" >}}
+“Wait, keep the line slack!” Have your crew step clear while the line is slack. Check that everyone’s hands and feet are clear of loops and that the towline is secured to the designated towing point. Agree on a stop signal and how to release the towline with the driver.
 {{< /details >}}
 
 [Back to my checklist]({{< relref "/docs/annexes/self-evaluation" >}})
