@@ -495,6 +495,7 @@ En mer, privilégiez la radio VHF sur le canal 16. Par téléphone, appelez le 1
 Prévoir le retour avant la panne # À terre, vérifiez le moyen d’alerte étanche accessible après dessalage. Convenez des signes avec l’encadrant. Repérez les dangers sous le vent et un abri accessible. Une fois en difficulté, comptez les équipiers et surveillez la dérive avant de tenter une réparation.
 Situation Décision Équipage fatigué, bateau manœuvrant Raccourcir la sortie avant de perdre la capacité de rentrer. Réduire la toile seulement sur un gréement prévu pour cela et avec une méthode maîtrisée. Vent tombé Estimer la dérive. N’envisager la pagaie que sur un trajet court et dégagé, si elle est disponible et efficace. Démâtage, courant vers un obstacle ou équipier épuisé Demander de l’aide sans attendre. Ne pas improviser un dégréage ou un remorquage sous charge. Exercice à terre, sans émission radio. Un équipier ne répond plus à 200 m à l’ouest de la jetée. Que transmettez-vous ?
 Réponse Alerter immédiatement. Nommer le port et la jetée, donner distance et direction, décrire la personne à l’eau qui ne répond pas, compter toutes les personnes et identifier le dériveur. Si possible, une personne garde le contact visuel pendant que l’autre appelle. Ministère chargé de la Mer · Numéros d’urgence
+Transmettre une alerte en VHF
 `}),e.add({id:45,href:"/dinghy-ffv4/docs/meteorology/local_weather/",title:"Météorologie locale",section:"🌦 Méteo",content:` Météorologie locale # La brise thermique côtière # Les brises thermiques côtières sont liées à l’interaction eau / terre : les capacités thermiques de l’eau et de la terre sont très différentes, elles vont donc s’échauffer et se refroidir à des vitesses différentes.
 La mer est quasi stable en température sur 24h, alors que la terre s’échauffe en journée et se refroidit la nuit. Cette différence de température est à l’origine de la brise.
 Certaines brises thermiques peuvent souffler jusqu&rsquo;à force 6.
@@ -568,7 +569,18 @@ On constate que les deux modèles donnent des prévisions différentes, GFS donn
 Modèle GFS 23km
 Modèle Arôme 1,3KM
 On peut supposer que la présence d&rsquo;un vent de terre (vent de sud-ouest) a influencé la prévision du modèle GFS qui ne prend pas en compte aussi précisement l&rsquo;atténuation de la côte.
-`}),e.add({id:49,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
+`}),e.add({id:49,href:"/dinghy-ffv4/docs/chronologies/radio-vhf/",title:"Transmettre une alerte en VHF",section:"🔂 Chronologies",content:` Préparer la radio avant de partir # En mer en France, privilégiez la VHF marine sur le canal 16 pour alerter le CROSS, centre de coordination des secours. À défaut, appelez le 196 par téléphone. Vérifiez batterie, étanchéité, volume et accès au poste après dessalage. Repérez le bouton d’émission. Appuyez pour parler, relâchez pour écouter. Apprenez séparément l’appel sélectif numérique (ASN) avec la notice du poste.
+01Où ?02Quel danger ?03Qui et quelle aide ?
+Quel signal choisir ? # MAYDAY — danger grave et imminent nécessitant une assistance immédiate. Une personne manque après un dessalage.
+PAN PAN — urgence concernant la sécurité d’une personne ou d’un bateau sans détresse immédiate. Réévaluez si la situation évolue.
+SÉCURITÉ — avis important pour la navigation ou la météo. Pour un obstacle dérivant, transmettez l’observation au CROSS. Laissez la priorité aux appels de détresse.
+Simulation à deux, poste éteint # L’un annonce la position, l’autre la reporte sur une carte. Utilisez le nom du bateau, son indicatif et son identité numérique MMSI si attribués. Dites les degrés, les minutes puis les points cardinaux. Sans coordonnées fiables, nommez le site et un amer précis.
+Un équipier disparaît après chavirage. Composez le message avec un port fictif.
+Correction « MAYDAY, MAYDAY, MAYDAY. Ici Alizé, Alizé, Alizé. MAYDAY Alizé. Deux cents mètres à l’ouest de la jetée nord de Port-Exemple. Dériveur chaviré, un équipier disparu. Demandons secours immédiats. Deux personnes au total, une sur la coque blanche, gilets orange. À vous. » Relâchez le bouton, écoutez et renouvelez l’appel sans réponse. Actualisez la position et le bilan. Le club a convenu d’un signe de retour. Peut-il remplacer une alerte de détresse ?
+Correction Non. Faites répéter les gestes du club à terre. Pour attirer l’attention en détresse, le mouvement lent et répété des bras étendus de chaque côté vers le haut et le bas fait partie des signaux internationaux. Faites relayer l’appel si nécessaire. RIPAM / COLREGs, annexe IV
+Revenir à ma grille
+ANFR, CRR · VHF et CROSS
+`}),e.add({id:50,href:"/dinghy-ffv4/icons-credits/",title:"Icons Credits",section:"Cours théorique Niveau 4 FFV",content:`Google
 Those-icons
 Ludomił Sawicki
 `})})()

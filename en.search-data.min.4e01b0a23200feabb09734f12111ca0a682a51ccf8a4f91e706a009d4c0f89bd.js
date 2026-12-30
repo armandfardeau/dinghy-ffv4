@@ -468,6 +468,7 @@ At sea, use VHF channel 16 first. By phone call 196 for the French maritime resc
 Plan the return before equipment fails # Check that your waterproof means of calling for help will be within reach after a capsize. Agree signals with the instructor. Identify hazards downwind and a reachable refuge. In difficulty, account for the crew and check drift before attempting repairs.
 Situation Decision Tired crew, boat under control Shorten the sail before you lose the ability to return. Reef only with suitable equipment and a practised method. Wind dies Check drift. Consider paddling only over a short clear route with a suitable paddle and effective progress. Dismasting, drift towards danger or exhausted crew Seek help early. Avoid improvised towing or dismantling a loaded rig. Dry exercise, no radio transmission. A crew member is unresponsive 200 m west of the pier. What do you report?
 Answer Call immediately. Name the harbour and pier, give distance and direction, report the unresponsive person in the water, account for everyone and identify your boat. Where possible one person keeps watch while another calls. French maritime rescue guidance · Emergency numbers
+Calling for help by VHF
 `}),e.add({id:45,href:"/dinghy-ffv4/en/docs/meteorology/local_weather/",title:"Local weather",section:"🌦 Weather forecast",content:` Daytime sea breeze # Land warms more quickly than the sea. Air rises over land and cooler marine air flows inland near the surface. The background wind can reinforce, displace or suppress this circulation. Watch for a change in direction and a lull near the breeze front.
 Coastal circulation
 Sea breeze
@@ -538,7 +539,18 @@ Future trend
 Observed weather at different locations in the area of validity of the bulletin
 Date and time of the next bulletin
 When taking a written bulletin, since the flow is important, consider a pre-filled sheet and use abbreviations.
-`}),e.add({id:49,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
+`}),e.add({id:49,href:"/dinghy-ffv4/en/docs/chronologies/radio-vhf/",title:"Calling for help by VHF",section:"🔂 Chronologies",content:` Set up before launching # At sea in France, use marine VHF channel 16 first to contact the CROSS rescue centre. Alternatively call 196 by telephone. Check battery, waterproofing, volume and access after capsize. Locate push-to-talk. Press to speak, release to listen. Learn digital selective calling (DSC) separately with your radio manual.
+01Where?02What danger?03Who needs what?
+Which signal? # MAYDAY — grave and imminent danger requiring immediate assistance. Someone is missing after a capsize.
+PAN PAN — urgent concern for a vessel or person without immediate distress. Reassess as conditions change.
+SÉCURITÉ — important navigational or weather warning. Report drifting hazards to the CROSS. Give distress calls priority.
+Paired drill with the radio switched off # One sailor gives the position, the other plots it. Include vessel name, call sign and MMSI number if assigned. Speak degrees, minutes and hemisphere. Without reliable coordinates name the area and a specific landmark.
+A crew member disappears after a capsize. Compose the message using a fictional port.
+Answer “MAYDAY, MAYDAY, MAYDAY. This is Alizé, Alizé, Alizé. MAYDAY Alizé. Two hundred metres west of the north pier at Example Harbour. Dinghy capsized, one crew member missing. Require immediate assistance. Two people in total, one on white hull, orange buoyancy aids. Over.” Release the button, listen and repeat if unanswered. Update position and head count. Can an agreed club return signal replace a distress call?
+Answer No. Rehearse club gestures ashore. Slowly and repeatedly raising and lowering arms outstretched to each side is an international distress signal. Ask for a relay if necessary. RIPAM / COLREGs, annexe IV
+Back to my checklist
+ANFR, CRR · VHF et CROSS
+`}),e.add({id:50,href:"/dinghy-ffv4/en/icons-credits/",title:"Icons Credits",section:"Theoretical course Level 4 FFV",content:`google
 those-icons
 Ludomił Sawicki
 `})})()
