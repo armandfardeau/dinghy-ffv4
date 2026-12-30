@@ -13,7 +13,7 @@ correctly.
 |        Points of sail          | Longitudinal balance |    Lateral balance    |
 |:------------------------------:|:--------------------:|:---------------------:|
 |          Close-hauled          |       Forward        |         Flat          |
-|    Close-hauled (light air)    |       Forward        | Ahead slightly heeled |
+|    Close-hauled (light air)    |       Forward        | Slight heel |
 |         Beam Reaching          |       Centered       |         Flat          |
-|       Breeze on the back       |       Backward       |    Counter-heeled     |
-| Breeze on the back (light air) |       Backward       |         Flat          |
+|       Downwind       |       Backward       |    Counter-heeled     |
+| Downwind (light air) |       Backward       |         Flat          |

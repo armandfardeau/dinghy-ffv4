@@ -27,11 +27,10 @@ The friction is due to the earth surface. The geostrophic wind is therefore a (t
 
 At the surface, the friction will slow down the wind. The Coriolis force applied to the air masses will be weaker and the wind will deviate slightly (to the left in the northern hemisphere) and strengthen as it rises in altitude.
 
-The wind "exits" the highs and "enters" the lows. The deviation due to
-The deviation due to friction is of the order of 15° on the sea and 30° on land.
+The wind "exits" the highs and "enters" the lows. The deviation due to friction is of the order of 15° on the sea and 30° on land.
 {{< /columns >}}
 
-Consequence: for a person placed with his back to the wind, the high pressures are to his right and the low pressures to his left (Buys-Ballot law).
+In the Northern Hemisphere, for a person placed with his back to the wind, the high pressures are to his right and the low pressures to his left (Buys-Ballot law).
 
 {{< figure caption="Buys-Ballot law" src="../images/buys-ballot-law.png" >}}
 

@@ -1,46 +1,22 @@
 ---
-title: Passing a reef
+title: Sailing through a gust
 weight: 3
----
-
-A reef is an increase in the actual wind. This chart can be taken the other way around for the passage of a squall (but we try to avoid them). A strengthening wind (while remaining stable in direction) makes the apparent wind increase. The boat's objective is to take the most direct route.
-
-{{< tabs "Passing a reef" >}}
-{{< tab "Upwind" >}}
-{{< columns >}}
-Increasing force:
-
-* You **shock** a little - You **maintain** the course - **bends**.
-* If the true wind is too strong, the **apparent wind (will) give way** without being able to hold the boat and one must then **loaf or shock**.
-
-<--->
-Variable in direction:
-
-* Wind that **gives**: one **luffs** in order to follow the wind.
-* Wind that **refuses**: we **maintain** the current heading for a few seconds (gain to the wind thanks to inertia) then we **shock** to find the optimal speed.
-
-{{< /columns >}}
-{{< /tab >}}
-{{< tab "Across" >}}
-To reduce the lengthening of the course, it is preferable **to follow the changes** of wind (adonnant or refusant) with the sheets.
-{{< /tab >}}
-{{< tab "Downwind" >}}
-{{< columns >}}
-Increasing force:
-
-* We **keep** the setting and **lower**.
-
 display_reading_time: true
 display_share_buttons: true
 navigation:
   - "/docs/winds/changing_speed_with_fixed_real_wind_speed"
   - "/docs/winds"
-<--->
-Variable in direction:
+---
+A gust increases true wind speed and may also change its direction. Watch the water upwind, call the gust to your crew and check room to manoeuvre. Distinguish a change of apparent wind as the boat accelerates from a lasting wind shift.
 
-* Wind that **refuses**: one **shuts down** right away.
-* Wind that **gives**: we **keep** the current heading for a few seconds (gain downwind thanks to inertia) then we **lofe** to find the optimal speed.
+## Upwind
 
-{{< /columns >}}
-{{< /tab >}}
-{{< /tabs >}}
+Balance the hull and ease the mainsheet as needed to stay in control. If the wind lifts, head up to follow it when safe. In a header, bear away enough to restore flow. As the gust passes, move back in and trim for the new speed.
+
+## Reaching
+
+When following a fixed track, adjust the sheet as apparent wind changes. Keep enough space to alter course if the gust overwhelms the boat.
+
+## Downwind
+
+Watch for rolling and the risk of an unintended gybe. Keep the boom under control, coordinate weight changes and reassess the course as the gust passes. A squall may bring a major shift. Plan shelter early.

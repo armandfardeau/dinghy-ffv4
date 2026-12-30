@@ -37,15 +37,15 @@ It is exerted vertically from bottom to top.
 {{< /columns >}}
 The center of buoyancy varies according to the boat's inclination to the water, its heel, its pitch, or its sinkage into the water.
 
-### Desalting
+### Capsize
 
 {{< columns >}}
 In the lateral stability of the dinghy, gravity and buoyancy form a pair of
 forces.
 <--->
-{{< figure src="../images/dessalage.png" title="Desalting" >}}
+{{< figure src="../images/dessalage.png" title="Capsize" >}}
 {{< /columns >}}
-A capsized boat is likely to capsize because of this force couple called here capsizing torque.
+When the resulting moment increases heel, the dinghy may capsize.
 
 {{< columns >}}
 {{< figure src="../images/ressalage.png" title="Ressalage" >}}

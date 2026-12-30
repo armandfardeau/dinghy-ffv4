@@ -32,7 +32,7 @@ headless: true
 
 - [**🔂 Les chronologies**]({{<relref"/docs/chronologies">}})
     - [Virement et Empannage]({{<relref"/docs/chronologies/tacking_and_gybing">}})
-    - [Abbattée à la bouée]({{<relref"/docs/chronologies/abattee">}})
+    - [Abattée à la bouée]({{<relref"/docs/chronologies/abattee">}})
     - [Oloffée à la bouée]({{<relref"/docs/chronologies/oloffee">}})
     - [Ressalage]({{<relref"/docs/chronologies/resalage">}})
     - [Prise de mât]({{<relref"/docs/chronologies/mast_grabbing">}})
