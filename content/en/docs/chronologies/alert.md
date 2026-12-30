@@ -29,3 +29,5 @@ Call immediately. Name the harbour and pier, give distance and direction, report
 {{< /details >}}
 
 [French maritime rescue guidance](https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer) · [Emergency numbers](https://lannuaire.service-public.fr/?lang=en)
+
+[Calling for help by VHF]({{< relref "/docs/chronologies/radio-vhf" >}})
