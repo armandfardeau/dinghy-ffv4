@@ -54,6 +54,7 @@ headless: true
 
 - **➡️ Appendix**
   - [Self-evaluation]({{<relref"/docs/annexes/self-evaluation">}})
+  - [Plan a sail]({{<relref"/docs/annexes/passage">}})
   - [How to rig a laser]({{<relref"/docs/annexes/laser_rigging">}})
   - [Recognize clouds]({{<relref"/docs/annexes/clouds_recognition">}})
   - [Meteorological Fronts]({{<relref"/docs/annexes/annexe-fronts">}})

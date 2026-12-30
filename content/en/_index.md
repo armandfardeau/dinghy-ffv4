@@ -6,15 +6,17 @@ BookToC: false
 
 {{< figure caption="Lasers in competition in Portugal" src="images/laser-solo.jpg" >}}
 
-Table of Contents:
+[Where do I stand?]({{< relref "/docs/annexes/self-evaluation" >}}) · [Plan a sail]({{< relref "/docs/annexes/passage" >}})
+
+## Lessons
 {{< wrapper "home_menu" >}}
     {{< button_link title="🌦 Weather forecast" relref="/docs/meteorology" class="book-btn" >}}
     {{< button_link title="💨 The winds" relref="/docs/winds" class="book-btn" >}}
     {{< button_link title="⚖️ Dinghy mechanics" relref="/docs/dinghy_mecanic" class="book-btn" >}}
     {{< button_link title="🛠 The settings" relref="/docs/settings" class="book-btn" >}}
-    {{< button_link title="🔂 Timelines" relref="/docs/chronologies" class="book-btn" >}}
+    {{< button_link title="🔂 Manoeuvres" relref="/docs/chronologies" class="book-btn" >}}
     {{< button_link title="🌊 Tides" relref="/docs/tides" class="book-btn" >}}
-    {{< button_link title="🗺 Landmarks and map" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
+    {{< button_link title="🗺 Buoyage and charts" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
     {{< button_link title="🏁 Regatta" relref="/docs/regatta" class="book-btn" >}}
 {{< /wrapper >}}
 
