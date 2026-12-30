@@ -2,17 +2,29 @@ const itemLocalStorageKey = "self-evaluator";
 const levelLocalStorageKey = "completed-level";
 const itemClass = "evaluator-item";
 const levelClass = "evaluator-level";
-const storedItems = JSON.parse(localStorage.getItem(itemLocalStorageKey));
-const storedLevels = JSON.parse(localStorage.getItem(levelLocalStorageKey));
+const readState = (key) => {
+    try {
+        const value = JSON.parse(localStorage.getItem(key));
+        if (value && typeof value === "object" && !Array.isArray(value)) {
+            return value;
+        }
+    } catch (error) {
+        // Storage may be disabled or contain malformed JSON.
+    }
+    return {};
+};
+
+const storedItems = readState(itemLocalStorageKey);
+const storedLevels = readState(levelLocalStorageKey);
 const completedClass = "completed";
 
 const setElement = (store, storageKey, key, value) => {
-    let items = store;
-    if (!items) {
-        items = {};
+    store[key] = value;
+    try {
+        localStorage.setItem(storageKey, JSON.stringify(store));
+    } catch (error) {
+        // Keep the form usable when storage is blocked or full.
     }
-    items[key] = value;
-    localStorage.setItem(storageKey, JSON.stringify(items));
 };
 
 const registerItemState = (e) => {
@@ -78,7 +90,7 @@ Array.from(levels).forEach((item) => {
 if (storedItems) {
     Array.from(Object.keys(storedItems)).forEach((element) => {
         let item = document.getElementById(element);
-        if (item) {
+        if (item && item.classList.contains(itemClass)) {
             item.checked = storedItems[element] === "1";
         }
     });
