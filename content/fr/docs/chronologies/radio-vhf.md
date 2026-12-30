@@ -8,7 +8,7 @@ weight: 22
 
 En mer en France, privilégiez la VHF marine sur le **canal 16** pour alerter le CROSS, centre de coordination des secours. À défaut, appelez le **196** par téléphone. Vérifiez batterie, étanchéité, volume et accès au poste après dessalage. Repérez le bouton d’émission. Appuyez pour parler, relâchez pour écouter. Apprenez séparément l’appel sélectif numérique (ASN) avec la notice du poste.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 108" width="100%" role="img" aria-label="Où ? → Quel danger ? → Qui et quelle aide ?"><rect x="10" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="105" y="38" font-size="19" fill="#80e7d7">01</text><text text-anchor="middle" x="105" y="73" font-size="17" fill="white">Où ?</text><path d="M205 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="235" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="330" y="38" font-size="19" fill="#80e7d7">02</text><text text-anchor="middle" x="330" y="73" font-size="17" fill="white">Quel danger ?</text><path d="M430 53h22l-8 -8m8 8 -8 8" fill="none" stroke="#25988e" stroke-width="3"/><rect x="460" y="6" rx="9" width="190" height="94" fill="#103851"/><text text-anchor="middle" x="555" y="38" font-size="19" fill="#80e7d7">03</text><text text-anchor="middle" x="555" y="73" font-size="17" fill="white">Qui et quelle aide ?</text></svg>
+{{< course-steps "Où ?" "Quel danger ?" "Qui et quelle aide ?" >}}
 
 ## Quel signal choisir ?
 
