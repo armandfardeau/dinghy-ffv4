@@ -1,0 +1,9 @@
+{{- $keys := slice -}}
+{{- range .groups -}}
+  {{- range .items }}{{ $keys = $keys | append .key }}{{ end -}}
+{{- end -}}
+{{- $ids := slice -}}
+{{- range $id, $criteria := hugo.Data.question_skills.quiz -}}
+  {{- if intersect $criteria $keys }}{{ $ids = $ids | append $id }}{{ end -}}
+{{- end -}}
+{{- return $ids -}}

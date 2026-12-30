@@ -51,3 +51,32 @@ test('open answers require a separate marking step and support partial credit', 
     assert.equal(result.score, 3);
     assert.equal(result.total, 4);
 });
+
+for (const size of [1, 14]) {
+    test('targeted quiz samples up to ten distinct questions from ' + size, () => {
+        const fields = Array.from({ length: size }, (_, i) => question(1, 1, String(i)));
+        const selected = [];
+        const form = {
+            dataset: {exercise: 'quiz', skill: 'trim'},
+            querySelectorAll: () => fields,
+            querySelector: key => key === 'select' ? null : {},
+            addEventListener() {},
+            insertBefore(field) { selected.push(field.dataset.id); }
+        };
+        for (const field of fields) {
+            const lookup = field.querySelector;
+            field.querySelector = key => key === 'legend span' ? {} : lookup(key);
+        }
+        vm.runInNewContext(fs.readFileSync('assets/exercise.js', 'utf8'), {
+            URLSearchParams, location: {search: ''},
+            document: {
+                querySelectorAll: key => key.startsWith('form') ? [form] : [],
+                getElementById: () => ({dataset: {quick: 'Trim'}})
+            }
+        });
+        assert.equal(selected.length, Math.min(size, 10));
+        assert.equal(new Set(selected).size, selected.length);
+        assert.equal(fields.filter(f => !f.disabled).length, selected.length);
+        assert.equal(form.dataset.topic, 'trim');
+    });
+}

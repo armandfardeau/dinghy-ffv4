@@ -39,6 +39,7 @@
     <p><strong>Theory</strong> · This browser keeps the last 20 sessions per language. Across both languages, only the latest points earned on each question count, once per relevant branch. “Not assessed” means no detailed results apply. Older scores without details remain in the history.</p>
     <p><strong>Practice</strong> · Currently ticked items out of all items in the branch, shared across languages. This does not certify a level.</p>
   {{ end }}
+  {{ partial "session-plan.html" . }}
   <h3>{{ cond $fr "Historique des exercices" "Exercise history" }}</h3>
   <p>{{ cond $fr "Les réponses écrites ne sont pas enregistrées." "Written answers are not saved." }}</p>
   <p role="status"></p>
@@ -47,7 +48,7 @@
     <summary>{{ cond $fr "Effacer les résultats théoriques en français et en anglais" "Clear theory results in French and English" }}</summary>
     <button type="button">{{ cond $fr "Confirmer la suppression" "Confirm deletion" }}</button>
   </details>
-  <template>
+  <template id="question-catalog">
     {{ range $id, $questions := index hugo.Data.exercises .Lang }}
       {{ $lesson := cond (eq $id "quiz") "quiz" "examens" }}
       {{ with $.Site.GetPage (printf "/docs/annexes/%s" $lesson) }}
@@ -60,7 +61,7 @@
           {{ $ids = $ids | append ($branches.Get .) }}
         {{ end }}
         {{ with $.Site.GetPage $q.lesson }}
-          <a data-branches="{{ delimit ($ids | uniq) " " }}" data-question="{{ $id }}/{{ $q.id }}" href="{{ .RelPermalink }}">{{ $q.question }}</a>
+          <a data-criteria="{{ delimit (index hugo.Data.question_skills $id $q.id) " " }}" data-branches="{{ delimit ($ids | uniq) " " }}" data-question="{{ $id }}/{{ $q.id }}" href="{{ .RelPermalink }}">{{ $q.question }}</a>
         {{ end }}
       {{ end }}
     {{ end }}

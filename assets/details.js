@@ -1,15 +1,17 @@
 const detailsLocalStorageKey = "details-state";
 const className = "collabsible";
 
-const detailsStoredItems = JSON.parse(localStorage.getItem(detailsLocalStorageKey));
+let detailsStoredItems = {};
+try {
+    const saved = JSON.parse(localStorage.getItem(detailsLocalStorageKey));
+    if (saved && typeof saved === "object") detailsStoredItems = saved;
+} catch { /* Use page defaults. */ }
 
 const setDetailsItem = (key, value) => {
-    let items = detailsStoredItems;
-    if (!items) {
-        items = {};
-    }
-    items[key] = value;
-    localStorage.setItem(detailsLocalStorageKey, JSON.stringify(items));
+    detailsStoredItems[key] = value;
+    try {
+        localStorage.setItem(detailsLocalStorageKey, JSON.stringify(detailsStoredItems));
+    } catch { /* Keep state in memory. */ }
 };
 
 const registerDetailsItemState = (item) => {

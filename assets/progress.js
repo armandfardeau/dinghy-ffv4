@@ -20,7 +20,12 @@
 
     function track(event, form) {
         if (typeof gtag === "function") {
-            gtag("event", event, { exercise_type: form.dataset.exercise });
+            try {
+                gtag("event", event, { exercise_type: form.dataset.exercise });
+                if (event === "practice_start" && form.dataset.skill) {
+                    gtag("event", "skill_quiz_start", { branch: form.dataset.skill, language: lang });
+                }
+            } catch { /* Analytics is optional. */ }
         }
     }
 
@@ -56,7 +61,7 @@
     const status = panel.querySelector("[role=status]");
     const list = panel.querySelector("ol");
     const clear = panel.querySelector("details");
-    const catalog = panel.querySelector("template").content;
+    const catalog = panel.querySelector("#question-catalog").content;
     const links = Array.from(catalog.querySelectorAll("a"));
 
     const branches = panel.querySelectorAll("[data-branch]");
@@ -65,7 +70,7 @@
 
     function renderBranches(rows, answers) {
         const totals = new Map();
-        const seen = new Set();
+        const seen = new Map();
         for (const row of rows) {
             // Legacy review lists cannot tell us which questions were attempted.
             if (!Array.isArray(row.results)) continue;
@@ -75,7 +80,7 @@
                 const key = row.set + "/" + id;
                 if (seen.has(key) || !Number.isInteger(points) || !Number.isInteger(max) ||
                     max <= 0 || points < 0 || points > max) continue;
-                seen.add(key);
+                seen.set(key, { points, max, date: row.date });
                 for (const branch of questions.get(key) || []) {
                     const total = totals.get(branch) || { points: 0, max: 0 };
                     total.points += points;
@@ -92,34 +97,39 @@
                 ? total.points + " / " + total.max : panel.dataset.unassessed;
             branch.querySelector("[data-practice]").textContent = done + " / " + items.length;
         }
+        return seen;
+    }
+
+    function updatePlan(results, answers, available) {
+        if (window.sessionPlan) window.sessionPlan(results, answers || {}, links, available);
     }
 
     function render() {
         list.replaceChildren();
         clear.hidden = true;
         clear.open = false;
-        let rows;
+        let rows, answers;
         try {
             rows = languages.flatMap(language => read(language).map(row => ({ ...row, language })))
                 .sort((a, b) => b.date - a.date);
             const raw = localStorage.getItem("self-evaluator");
-            let answers;
             try {
                 answers = JSON.parse(raw);
             } catch {
                 answers = {};
             }
-            renderBranches(rows, answers);
         } catch {
             for (const cell of panel.querySelectorAll("td")) cell.textContent = "—";
+            updatePlan(new Map(), {}, false);
             status.textContent = panel.dataset.unavailable;
             return;
         }
+        updatePlan(renderBranches(rows, answers), answers, true);
         for (const row of rows) {
             const set = links.find(a => a.dataset.set === row.set);
             if (!set) continue;
             const item = document.createElement("li");
-            const topic = Array.from(document.querySelectorAll(".practice-topics a"))
+            const topic = Array.from(document.querySelectorAll(".practice-topics a, .training a[data-topic]"))
                 .find(a => a.dataset.topic === row.topic);
             const link = (topic || set).cloneNode(true);
             if (row.set === "papera" || row.set === "paperb") {

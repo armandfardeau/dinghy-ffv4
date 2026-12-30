@@ -1,5 +1,12 @@
 {{ $fr := eq .Page.Lang "fr" }}
 <div class="training">
+  <h2>{{ cond $fr "Choisir un parcours" "Choose a path" }}</h2>
+  <p><a href="{{ relref .Page "/docs/annexes/skill-tree" }}">{{ cond $fr "Par compétence" "By skill" }}</a> ·
+  <a href="{{ relref .Page "/docs/annexes/self-evaluation" }}">{{ cond $fr "Par niveau" "By level" }}</a> ·
+  <a href="#practice-history">{{ cond $fr "Ma progression" "My progress" }}</a></p>
+  <ul>{{ range hugo.Data.skills }}
+    <li><a data-topic="{{ .id }}" href="{{ relref $.Page (print "/docs/annexes/training-" .id) }}">{{ index . $.Page.Lang }}</a></li>
+  {{ end }}</ul>
   {{ with .Site.GetPage "/docs/annexes/quiz" }}
   <h2><a href="{{ .RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a></h2>
   <p>{{ .Description }}</p>

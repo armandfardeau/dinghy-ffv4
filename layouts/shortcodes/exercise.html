@@ -1,7 +1,18 @@
 {{- $fr := eq .Page.Lang "fr" -}}
 {{- $id := .Get 0 -}}
 {{- $questions := index hugo.Data.exercises .Page.Lang $id -}}
-{{- if not $questions }}{{ errorf "Missing exercise %s in %s" $id .Page.Lang }}{{ end -}}
+{{- $branch := .Page.Params.branch -}}
+{{- if $branch -}}
+  {{- $skill := index (where hugo.Data.skills "id" $branch) 0 -}}
+  {{- $questions = where $questions "id" "in" (partial "branch-questions.html" $skill) -}}
+  <h2 id="lessons">{{ cond $fr "Cours à revoir" "Lessons to review" }}</h2>
+  <ul>{{ range (apply $skill.groups "index" "." "lesson") | uniq }}{{ with $.Page.GetPage (print "/docs/" .) }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}{{ end }}</ul>
+  <p><a href="{{ relref .Page "/docs/annexes/skill-tree" }}#{{ $branch }}">← {{ index $skill .Page.Lang }}</a>
+  {{ if $questions }} · <a href="#series">{{ cond $fr "Démarrer le quiz" "Start quiz" }}</a>{{ end }}</p>
+{{- end -}}
+{{- if and (not $branch) (not $questions) }}{{ errorf "Missing exercise %s in %s" $id .Page.Lang }}{{ end -}}
 {{- if not (.Page.Store.Get "exerciseAssets") }}
   {{ .Page.Store.Set "exerciseAssets" true }}
   {{ with resources.Get "exercise.css" | minify | fingerprint }}
@@ -11,7 +22,10 @@
     <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
   {{ end }}
 {{ end }}
-{{ if eq $id "quiz" }}
+{{ if $questions }}
+{{ if $branch }}
+  <h2 id="series" data-quick="{{ .Page.Title }}">{{ cond $fr "Quiz ciblé" "Targeted quiz" }}</h2>
+{{ else if eq $id "quiz" }}
   <details>
     <summary>{{ cond $fr "Changer de série" "Choose a set" }}</summary>
     <a href="{{ .Page.RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a>
@@ -19,7 +33,7 @@
   </details>
   <h2 id="series" data-quick="{{ cond $fr "Quiz rapide" "Quick quiz" }}"></h2>
 {{ end }}
-<form class="sailing-quiz" data-exercise="{{ $id }}" autocomplete="off"
+<form class="sailing-quiz" data-exercise="{{ $id }}" autocomplete="off" {{ with $branch }}data-skill="{{ . }}"{{ end }}
       data-right="{{ cond $fr "Bonne réponse" "Correct" }}"
       data-wrong="{{ cond $fr "À revoir" "Review" }}"
       data-grade="{{ cond $fr "Indiquez vos points sous chaque correction, puis validez le score." "Mark each answer below its explanation, then confirm your score." }}"
@@ -63,4 +77,10 @@
   <button type="submit" hidden>{{ cond $fr "Voir la correction" "Check answers" }}</button>
   <button type="reset" hidden>{{ cond $fr "Recommencer" "Try again" }}</button>
 </form>
+{{ else }}
+  <p>{{ cond $fr "Aucune question disponible. Reprenez les cours ci-dessus." "No questions available. Review the lessons above." }}</p>
+{{ end }}
+{{ with $branch }}
+  <p><a href="{{ relref $.Page "/docs/annexes/skill-tree" }}#{{ . }}">{{ cond $fr "Retour à la branche" "Back to branch" }}</a></p>
+{{ end }}
 <a href="{{ relref .Page "/docs/annexes/training" }}">{{ cond $fr "Tous les entraînements" "All practice activities" }}</a>

@@ -71,7 +71,9 @@
 
     if (!branches.length) return;
     function selectBranch() {
-        const target = branches.find(branch => branch.id === location.hash.slice(1));
+        const id = location.hash.slice(1);
+        const item = items.find(input => input.id === id);
+        const target = item ? item.closest(".tree-branch") : branches.find(branch => branch.id === id);
         const selected = target || branches.find(branch => !branch.hidden) || branches[0];
         for (const branch of branches) {
             branch.hidden = branch !== selected;
@@ -80,8 +82,9 @@
             else link.removeAttribute("aria-current");
         }
         if (target) {
-            selected.focus({ preventScroll: true });
-            selected.scrollIntoView();
+            const destination = item || selected;
+            destination.focus({ preventScroll: true });
+            destination.scrollIntoView({ block: item ? "center" : "start" });
         }
     }
     selectBranch();

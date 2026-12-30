@@ -46,7 +46,9 @@ keys.first.each do |set, questions|
 end
 criteria.each do |branch, items|
   count = mapping.values.sum { |links| links.values.count { |linked| !(linked & items).empty? } }
-  puts "#{branch} - #{count} questions"
+  quiz = mapping.fetch("quiz").values.count { |linked| !(linked & items).empty? }
+  gaps = items - mapping.values.flat_map(&:values).flatten
+  puts "#{branch} - #{quiz} quiz, #{count - quiz} exam, #{gaps.size} uncovered criteria"
 end
 %w[fr en].each do |lang|
   prefix = lang == "fr" ? "" : "en/"
@@ -62,6 +64,29 @@ end
     questions.each do |id, linked|
       expected = criteria.select { |_, items| !(linked & items).empty? }.keys.sort
       abort "Wrong branches for #{lang}/#{set}/#{id}" unless actual["#{set}/#{id}"] == expected
+    end
+  end
+end
+
+%w[fr en].each do |lang|
+  prefix = lang == "fr" ? "" : "en/"
+  sitemap = File.read("#{root}/#{lang}/sitemap.xml")
+  tree = File.read("#{root}/#{prefix}docs/annexes/skill-tree/index.html")
+  criteria.each do |branch, items|
+    path = "docs/annexes/training-#{branch}/"
+    html = File.read("#{root}/#{prefix}#{path}index.html")
+    expected = mapping.fetch("quiz").select { |_, linked| !(linked & items).empty? }.keys
+    actual = html.scan(/<fieldset [^>]*data-id=["']?([\w-]+)/).flatten
+    abort "Wrong quiz #{path}" unless expected.sort == actual.sort
+    anchor = expected.empty? ? "lessons" : "series"
+    abort "Missing action #{path}" unless tree.include?("/#{prefix}#{path}##{anchor}")
+    abort "Missing sitemap entry #{path}" unless sitemap.include?("/#{prefix}#{path}</loc>")
+    %w[fr en].each do |locale|
+      link = html.scan(/<link [^>]+>/).find { |tag| tag.match?(/hreflang=["']?#{locale}/) }
+      abort "Wrong alternate #{path}" unless link&.include?("/dinghy-ffv4/#{locale == 'fr' ? '' : 'en/'}#{path}")
+    end
+    html.scan(/<a [^>]*href=["']?\/dinghy-ffv4\/([^"' >?#]*)/).flatten.each do |href|
+      abort "Broken link #{href}" unless File.file?(File.join(root, href, "index.html")) || File.file?(File.join(root, href))
     end
   end
 end
