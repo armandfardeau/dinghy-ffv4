@@ -1,4 +1,4 @@
-.sailing-quiz {
+.sailing-quiz, .exam-steps {
     --accent: #075d88;
     --wash: #edf6fb;
 }
@@ -52,3 +52,10 @@
 .sailing-quiz textarea { width: 100%; resize: vertical; }
 .sailing-quiz { margin-bottom: 1.5rem; }
 .sailing-quiz input, .sailing-quiz textarea, .sailing-quiz select { scroll-margin-top: 5rem; }
+
+.exam-steps { fill: var(--accent); }
+.exam-steps rect {
+    fill: var(--wash);
+    stroke: #bccdd7;
+}
+.exam-steps path { stroke: var(--accent); }
