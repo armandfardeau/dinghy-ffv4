@@ -8,6 +8,8 @@ navigation:
   - "/docs/chronologies"
   - "/docs/chronologies/man_overboard"
 ---
+[Calling for help and planning a safe return]({{< relref "/docs/chronologies/alert" >}})
+
 It happens that the dinghy dismasts, it can happen because of a mast breakage (on the laser at the sleeve) or because of a mast foot breakage. In any case, it is impressive and should not be taken lightly.
 
 ## Preparation of the tow

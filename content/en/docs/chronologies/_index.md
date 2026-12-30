@@ -7,6 +7,8 @@ navigation:
   - "/"
   - "/docs/chronologies/tacking_and_gybing"
 ---
+[Calling for help and planning a safe return]({{< relref "/docs/chronologies/alert" >}})
+
 ## The cape
 
 To stop at the cape with a laser, you must:
@@ -68,5 +70,6 @@ Be careful, the wind will often become almost zero near the beach.
 ### Wind parallel to the beach
 Arrive at a slow speed and luff gradually to reach the beach as close to the wind as possible.
 
-### If the waves are big
-In case of a big shore-break (more than 70cm), go in the direction of the waves, shock the daggerboard and remove it (make sure it is well attached). Throw yourself into the water and let yourself drift for the remaining meters. The challenge of the maneuver is to control the timing, neither too late nor too late.
+### Breaking waves on the beach
+
+Watch several sets before committing. If waves close out the landing area or exceed your skills, keep sea room, use your agreed alternative if accessible and seek assistance.

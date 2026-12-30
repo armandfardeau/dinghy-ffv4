@@ -1,5 +1,5 @@
 ---
-title: "Resalage"
+title: "Ressalage"
 weight: 1
 display_reading_time: true
 display_share_buttons: true
@@ -8,6 +8,10 @@ navigation:
   - "/docs/chronologies"
   - "/docs/chronologies/mast_grabbing"
 ---
+[Alerter et organiser le retour]({{< relref "/docs/chronologies/alert" >}})
+
+Comptez immédiatement les équipiers et vérifiez que personne ne reste coincé.
+
 ## Évaluer la situation
 Dessaler n’est pas anodin. Selon les conditions, on peut se faire mal (et peur).
 

@@ -8,6 +8,7 @@ navigation:
   - "/docs/chronologies"
   - "/docs/chronologies/man_overboard"
 ---
+[Alerter et organiser le retour]({{< relref "/docs/chronologies/alert" >}})
 
 Il arrive que le dériveur démâte, cela peut arriver suite à une casse du mat (sur le laser au niveau du manchon) ou d'une casse du pied de mat. Dans tous les cas, c'est impressionnant et ne doit pas être pris à la légère.
 

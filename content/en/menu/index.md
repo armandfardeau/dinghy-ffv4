@@ -34,10 +34,11 @@ headless: true
   - [Tacking and Gybing]({{<relref"/docs/chronologies/tacking_and_gybing">}})
   - [Bearing away from the buoy]({{<relref"/docs/chronologies/abattee">}})
   - [Oloffee to the buoy]({{<relref"/docs/chronologies/oloffee">}})
-  - [Resalage]({{<relref"/docs/chronologies/resalage">}})
+  - [Ressalage]({{<relref"/docs/chronologies/resalage">}})
   - [Mast grabbing]({{<relref"/docs/chronologies/mast_grabbing">}})
   - [Towing under sail after dismasting]({{<relref"/docs/chronologies/dematage">}})
   - [Man overboard]({{<relref"/docs/chronologies/man_overboard">}})
+  - [Calling for help and planning a safe return]({{< relref "/docs/chronologies/alert" >}})
 
 - [**🌊 The tides**]({{<relref"/docs/tides">}})
   - [Water height calculation]({{<relref"/docs/tides/water_height_calculation">}})

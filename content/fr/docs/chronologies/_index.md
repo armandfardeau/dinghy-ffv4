@@ -7,6 +7,8 @@ navigation:
   - "/"
   - "/docs/chronologies/tacking_and_gybing"
 ---
+[Alerter et organiser le retour]({{< relref "/docs/chronologies/alert" >}})
+
 ## La cape
 
 Pour s'arrêter à la cape en laser il faut:
@@ -68,5 +70,6 @@ Attention, le vent va souvent devenir quasiment nul proche de la plage.
 ### Vent parallèle à la plage
 Arriver avec une vitesse faible et lofer progressivement pour tangenter la plage le plus face au vent possible.
 
-### Si les vagues sont grosses
-En cas deshore-break important (supérieur à 70cm env.), arriver dans la direction des vagues, choquer en grand et retirer la dérive (s'assurer qu'elle est bien accrochée). Jetez vous à l'eau et laissez vous dériver sur les mêtres restants. L'enjeu de la manoeuvre est de doser le timing, ni trop tard, ni trop tard.
+### Déferlantes à la plage
+
+Observez plusieurs séries avant de vous engager. Si les vagues ferment la zone ou si vous ne maîtrisez pas l’arrivée, gardez de l’espace au large, rejoignez le repli convenu si accessible et demandez assistance.
