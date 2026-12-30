@@ -1,0 +1,30 @@
+- id: b1
+  question: Vous êtes bâbord amures, un voilier tribord amures approche à relèvement constant et distance décroissante. Quel risque et quelle action ?
+  criteria:
+  - Risque d’abordage.
+  - Maintenez-vous à l’écart tôt et franchement et contrôlez que la distance augmente.
+  lesson: /docs/buoyage_system_and_map/croisements
+- id: b2
+  question: À la sortie du virement le bateau s’arrête, le foc est très bordé. Donnez une action à chacun.
+  criteria:
+  - Le barreur retrouve une allure de relance et évite les grands coups de barre.
+  - L’équipier choque un peu le foc puis reborde progressivement avec la vitesse.
+  lesson: /docs/chronologies/tacking_and_gybing
+- id: b3
+  question: La dérive casse. L’étrave vise la cale mais le bateau glisse vers des rochers. Que vérifier et quand alerter ?
+  criteria:
+  - Vérifiez la route fond sur des amers.
+  - Si l’obstacle ne peut plus être paré, alertez immédiatement sans attendre une réparation.
+  lesson: /docs/chronologies/avaries
+- id: b4
+  question: Après dessalage, votre équipier manque. Quel signal et quel canal en mer ?
+  criteria:
+  - Détresse immédiate, MAYDAY.
+  - VHF canal 16. Faites alerter aussi la sécurité du club.
+  lesson: /docs/chronologies/radio-vhf
+- id: b5
+  question: À 300 m au sud du feu rouge de Port-Exemple, coque jaune, deux personnes au départ. Quels renseignements prioriser ?
+  criteria:
+  - Identifiez le dériveur et donnez la position avec direction, distance et amer nommé.
+  - Annoncez chavirage, deux personnes dont une disparue et besoin de secours immédiats. Restez à l’écoute.
+  lesson: /docs/chronologies/radio-vhf
