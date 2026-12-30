@@ -1,22 +1,24 @@
 ---
-title: 🗺 Markup and map
+title: 🗺 Buoyage and charts
 weight: 1
 ---
-## Lateral marks
-The side markers are used to mark the channels reserved for sailboats and boats. **Their direction is always given for a vehicle coming from the open sea to the harbor.
+## Read a channel in both directions
 
-### Classic channel
+Check the chart for the buoyage region and conventional direction set by the local authority, usually from sea towards harbour. In metropolitan France (Region A), following this direction, leave red lateral marks to port and green to starboard. Region B reverses these colours.
 
-* Any green, conical-shaped marker should be left to starboard when entering the harbor.
-* Any red markings, cylindrical in shape, should be left to port when entering the harbor.
+{{< figure caption="Region A lateral marks" src="images/marques-laterales.jpg" >}}
 
-{{< figure caption="Classic channel side markings" src="images/marques-laterales.jpg" >}}
+Leaving by the same channel in the opposite direction in Region A, where do you leave red lateral marks?
 
-Mnemonic: "When entering the harbor, I wear a green knit and two so-red socks".
+{{< details title="Answer" >}}
+To starboard. The marks stay put while your direction reverses.
+{{< /details >}}
 
-### Favorite Channel
-{{< figure caption="Lateral marks with preferred channel" src="images/marques-laterales-prefere.jpg" >}}
-If a channel splits, the side channel marks have an additional horizontal striped band.
+At a junction, a broad horizontal band of the opposite colour identifies a preferred channel mark. Check the course and depth of each branch.
+
+{{< figure caption="Preferred channel" src="images/marques-laterales-prefere.jpg" >}}
+
+
 
 ## Cardinals
 
@@ -55,7 +57,30 @@ This marker indicates an area subject to special regulations. We can mention the
 
 {{< figure caption="Marker near the beaches" src="images/beach_marks.png" >}}
 
-### Serious New Hazard
-This mark identifies hazards that are not yet marked on the maps.
-The new hazard is indicated by a combination of **2 laterals**, or **2 cardinals** very close together (20 meters...).
-In this case, the marks keep their meaning. Their doubling can
+### New danger
+
+A new hazard may be marked before charts are updated. Some marks may be duplicated. Check notices to mariners and give the hazard a wide berth.
+
+## Read a chart from a dinghy
+
+Check edition, corrections, scale, units and chart datum. Use current local charts. The extracts below are for practice.
+
+{{< figure caption="Approaches to Concarneau" src="images/concarneau.png" >}}
+
+Identify the foreshore, soundings and depth contours. Subtract an underlined drying height above datum from tidal height. Check depths on both legs.
+
+{{< figure caption="Landmarks near Penfret" src="images/penfret.png" >}}
+
+Choose two landmarks visible from water level. When aligned they put you on a line. Use an independent second reference to locate yourself along it. If a landmark disappears, allow extra clearance.
+
+{{< figure caption="A transit at Concarneau" src="images/alignement-concarneau.png" >}}
+
+## Current and leeway
+
+A one-knot cross-current sets east for 15 minutes. How far will it carry you, assuming steady flow and ignoring wind-induced leeway?
+
+{{< details title="Answer" >}}
+1 × 15 / 60 = **0.25 nautical miles east**, or 463 m. Plot that displacement from the end of your track through the water to obtain the ground track. Account separately for leeway. Check against landmarks, especially if the current changes on the way home.
+{{< /details >}}
+
+[Preventing collisions]({{< relref "/docs/buoyage_system_and_map/colregs" >}}) · [IALA buoyage system, R1001](https://www.iala.int/content/uploads/2022/05/C75-10.3.7-Revised-Recommendation-R1001-Ed2.0-The-IALA-Maritime-Buoyage-System-June-2022.pdf)

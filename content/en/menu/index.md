@@ -42,7 +42,8 @@ headless: true
 - [**🌊 The tides**]({{<relref"/docs/tides">}})
   - [Water height calculation]({{<relref"/docs/tides/water_height_calculation">}})
 
-- [**🗺 Landmarks and map**]({{<relref"/docs/buoyage_system_and_map">}})
+- [**🗺 Buoyage and charts**]({{<relref"/docs/buoyage_system_and_map">}})
+    - [Preventing collisions]({{<relref"/docs/buoyage_system_and_map/colregs">}})
 
 - [**🏁 The regatta**]({{<relref"/docs/regatta">}})
   - [Getting a good start]({{<relref"/docs/regatta/getting_off_to_a_good_start">}})

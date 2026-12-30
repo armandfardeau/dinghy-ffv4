@@ -8,54 +8,40 @@ navigation:
   - "/docs/regatta/getting_off_to_a_good_start"
   - "/docs/regatta/flags"
 ---
+## Qui doit se maintenir à l’écart ?
 
-# Principales règles
+Exemples de course en flotte fondés sur les Règles de course à la voile (RCV) **2025–2028**. Vérifiez l’édition et les instructions applicables à votre épreuve. Avec un usager hors course, consultez les [règles de route]({{< relref "/docs/buoyage_system_and_map/colregs" >}}).
 
-## Privilèges de barre
+{{< figure caption="10 · Amures opposées" src="../images/tribord.png" >}}
 
-### Règle 10 - Priorité tribord amure
-{{< columns >}}
-{{< figure caption="Le voilier en noir ne doit pas forcer le blanc à manoeuvrer" src="../images/tribord.png" >}}
-<--->
-Lorsque deux voiliers se croisent en faisant route en direction opposée, celui qui se trouve tribord amure (qui reçoit le vent de tribord) est prioritaire. Le voilier bâbord amure doit alors manoeuvre pour ne pas géner l'autre.
-{{< /columns >}}
+Bâbord amures se maintient à l’écart de tribord amures, même si les routes ne sont pas opposées.
 
-### Règle 11 - Priorité sous le vent
-{{< columns >}}
-{{< figure caption="Le voilier au vent ne doit pas géner le voiler sous le vent" src="../images/sous-vent.png" >}}
-<--->
-Lorsque deux voiliers font route sous la même amure et que leurs trajectoires convergent, la priorité appartient au voilier sous le vent. Le voilier au vent ne doit pas généer la trajectoire du voilier sous le vent ni le forcer à manoeuvrer.
+{{< figure caption="11 · Même amure, engagement" src="../images/sous-vent.png" >}}
 
-En revanche, le voilier sous le vent ne peut géner le voilier au vent **au delà du vent debout**.
-{{< /columns >}}
+Sur la même amure, si les bateaux sont engagés, celui au vent se maintient à l’écart de celui sous le vent.
 
-### Règle 12 - Priorité au rattrapé
-{{< columns >}}
-{{< figure caption="Le voilier rattrapant ne doit pas géner le voilier devant" src="../images/devant.png" >}}
-<--->
-Lorsqu'un voilier en rattrape un autre, la priorité appartient au voilier rattrapé.
+{{< figure caption="12 · Même amure, sans engagement" src="../images/devant.png" >}}
 
-Le voilier rattrapant ne doit pas géner le voilier devant lui.
-{{< /columns >}}
+Si la coque et l’équipement en position normale sont entièrement derrière la perpendiculaire passant par le point le plus arrière de l’autre bateau et de son équipement en position normale, le bateau en route libre derrière se maintient à l’écart. Réévaluez dès l’engagement.
 
-### Règle 18 - Priorité lors du passage de la bouée
-{{< columns >}}
-{{< figure caption="Le voilier le plus à l'intérieur est prioritaire" src="../images/passage-bouee.png" >}}
-<--->
-Lors du passage d'une marque, le voilier prioritaire est celui se trouvant le plus à l'intérieur du virage. Les autres voiliers devront s'écarter s'ils génent le voilier prioritaire.
-{{< /columns >}}
+## Les limites de la priorité
 
-## Autres règles
-### Règle 14 - Éviter le contact
+Pendant un virement, après avoir passé le vent debout et jusqu’à la route au plus près, gardez-vous à l’écart (13). Évitez le contact dès que raisonnablement possible (14). En acquérant la priorité, laissez initialement à l’autre la place de se maintenir à l’écart, sauf si la priorité résulte de son action (15). En changeant de route, laissez-lui cette place (16.1).
 
-Les participants doivent éviter le contact si c'est raisonnablement possible, toutefois un voilier prioritaire :
+## Place à la marque (18)
 
-- n'a pas besoin d'agir pour éviter le contact tant qu'il n'est pas clair que l'autre ne le fera pas.
-- doit être exonéré s'il enfreint cette règle et que le contact ne cause de dommage ou de blessure.
+{{< figure caption="Identifier l’engagement à l’entrée de la zone" src="../images/passage-bouee.png" >}}
 
-### Règle 15 - Acquérier la priorité
-Un voilier lorsqu'il acquiert la priorité doit laisser le temps et la place à l'autre de se maintenir à l'écart. Sauf si il acquiert la priorité en raison d'une action de sa part.
+Deux dériveurs sur la même amure doivent laisser la même marque sous le vent du même côté. Dans ce cas simple, observez quand le premier atteint la zone de trois longueurs de sa coque. S’ils sont engagés, l’extérieur donne la place à la marque à l’intérieur. Sans engagement, celui qui n’a pas atteint la zone donne cette place à l’autre. Vérifiez les exceptions, notamment entre bateaux sur des amures opposées sur un bord de près où la règle 18 ne s’applique pas.
 
-### Règle 42 - Règle de propulsion
+L’intérieur au vent devient-il automatiquement prioritaire ?
 
-Tout moyens de propulsion en dehors du vent et de l'eau sont interdits.
+{{< details title="Réponse" >}}
+Non. Il peut avoir droit à la place à la marque tout en devant se maintenir à l’écart selon la règle 11. Distinguez la place nécessaire pour effectuer le passage de la liberté de choisir une trajectoire tactique.
+{{< /details >}}
+
+## Propulsion (42)
+
+Utilisez le vent et l’eau pour avancer. Les mouvements de l’équipage pour régler et conduire le bateau restent encadrés. Avant de pomper ou de faire rouler le bateau, vérifiez les exceptions de la règle 42.3, les règles de classe et les signaux applicables.
+
+[World Sailing](https://www.sailing.org/inside-world-sailing/rules-regulations/racingrules/) · [Arbitrage FFVoile](https://arbitrage.ffvoile.fr/regles-et-documents/regles-de-course-a-la-voile/)

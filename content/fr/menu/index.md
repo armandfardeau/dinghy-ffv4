@@ -43,6 +43,7 @@ headless: true
     - [Calcul de la hauteur d’eau]({{<relref"/docs/tides/water_height_calculation">}})
 
 - [**🗺 Balisage et carte**]({{<relref"/docs/buoyage_system_and_map">}})
+    - [Éviter les collisions]({{<relref"/docs/buoyage_system_and_map/colregs">}})
 
 - [**🏁 La régate**]({{<relref"/docs/regatta">}})
     - [Prendre un bon départ]({{<relref"/docs/regatta/getting_off_to_a_good_start">}})
