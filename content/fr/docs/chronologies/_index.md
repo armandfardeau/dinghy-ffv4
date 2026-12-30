@@ -73,3 +73,5 @@ Arriver avec une vitesse faible et lofer progressivement pour tangenter la plage
 ### Déferlantes à la plage
 
 Observez plusieurs séries avant de vous engager. Si les vagues ferment la zone ou si vous ne maîtrisez pas l’arrivée, gardez de l’espace au large, rejoignez le repli convenu si accessible et demandez assistance.
+
+[Adapter le pilotage au vent, aux vagues et à la plage]({{< relref "/docs/chronologies/vent-et-mer" >}})

@@ -73,3 +73,5 @@ Arrive at a slow speed and luff gradually to reach the beach as close to the win
 ### Breaking waves on the beach
 
 Watch several sets before committing. If waves close out the landing area or exceed your skills, keep sea room, use your agreed alternative if accessible and seek assistance.
+
+[Adapting to wind, waves and beach landings]({{< relref "/docs/chronologies/vent-et-mer" >}})
