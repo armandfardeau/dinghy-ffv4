@@ -56,6 +56,10 @@ headless: true
     - [Les pavillons en régate]({{<relref"/docs/regatta/flags">}})
     - [Notion de cadre]({{<relref"/docs/regatta/laylines">}})
 
+- **📝 Ateliers et examens blancs**
+
+    {{< workshops "sidebar" >}}
+
 - **➡️ Annexes**
     - [S’auto-évaluer par niveau]({{<relref"/docs/annexes/self-evaluation">}})
     - [S’auto-évaluer par compétence]({{<relref"/docs/annexes/skill-tree">}})

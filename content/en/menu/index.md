@@ -56,6 +56,10 @@ headless: true
   - [Flags in regattas]({{<relref"/docs/regatta/flags">}})
   - [Laylines]({{<relref"/docs/regatta/laylines">}})
 
+- **📝 Practice and mock assessments**
+
+  {{< workshops "sidebar" >}}
+
 - **➡️ Appendix**
   - [Self-evaluation by level]({{<relref"/docs/annexes/self-evaluation">}})
   - [Self-evaluation by skill]({{<relref"/docs/annexes/skill-tree">}})
