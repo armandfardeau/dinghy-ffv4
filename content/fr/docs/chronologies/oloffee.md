@@ -19,12 +19,12 @@ navigation:
 2. Préparation :
     * Remettre la dérive
     * Reprendre de la bordure
-    * Reprendre du cuningham
+    * Reprendre du cunningham
 3. Oloffée :
     * Border l'écoute
     * Loffer
 4. Fin de l'oloffée
-    * Reprendre du hale bas
+    * Reprendre du hale-bas
 
 {{< /columns >}}
 

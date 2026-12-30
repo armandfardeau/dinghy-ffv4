@@ -28,3 +28,7 @@ You will find more information on "How to rig a laser" in the appendix.
 {{< /columns >}}
 
 On other dinghy supports, it is possible to **reef the sail**. This consists of reducing the surface area of a sail by folding it in part: the objective is to adapt the sail surface to the wind force when it strengthens and to lower the center of velic thrust. A sailboat that carries the canvas of time is more maneuverable, safer and often faster than a sailboat that carries too much.
+
+## Choose before rigging
+
+Compare two rigs compatible with hull and mast. For a light crew expecting gusts and chop on the return, choose a sail area you can balance and recover after capsize. In steady light air compare acceleration with a larger rig. In a double consider total weight, coordination and reefing options. If neither rig allows control, postpone.
