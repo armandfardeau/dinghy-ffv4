@@ -31,7 +31,7 @@ function question(correct, value, type) {
         mark, dataset: { correct, id: type },
         querySelectorAll: () => [],
         querySelector: key => ({
-            select: mark, details, textarea: {}, input: { value },
+            select: mark, details, summary: {}, textarea: {}, input: { value },
             'input:checked': type === 'choice' ? {value} : null
         })[key]
     };
