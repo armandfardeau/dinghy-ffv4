@@ -24,24 +24,16 @@ Comptez les personnes et regardez où le vent et le courant vous poussent. Si un
 
 Pour une courte distance abritée, vérifiez si la pagaie permet vraiment de progresser. Pour un remorquage, convenez avec le pilote du point de traction prévu sur le support, du signal d’arrêt et de la procédure de largage. Maintenez mains et pieds hors des boucles, surveillez les à-coups et signalez immédiatement tout problème. Répétez d’abord à terre sans charge.
 
-## Que feriez-vous à bord ?
-
-**1. Le stick casse à 100 m de la cale.** Vous pouvez encore tenir la barre directement. Il reste de la place pour manœuvrer en eau libre, mais une fois entre les pontons, vous ne pourrez plus faire demi-tour. Quel essai faites-vous avant de vous engager ? Dans quel cas demandez-vous de l’aide ?
+**Le stick casse à 100 m de la cale. La barre est intacte. Que vérifiez-vous avant de décider si vous pouvez rejoindre la cale sans assistance ?**
 
 {{< details title="Correction" >}}
-En eau libre, tenez la barre directement et essayez de ralentir puis de changer de cap en gardant le bateau à plat. Si vous perdez l’équilibre ou le contrôle de la trajectoire en ralentissant, restez à l’écart des pontons et demandez de l’aide. Entre les pontons, vous n’auriez plus la place de recommencer l’approche.
+En eau libre, vérifiez que vous pouvez tenir la barre directement sans déséquilibrer le bateau, changer de cap et ralentir. Observez où le vent et le courant vous poussent et si d’autres bateaux manœuvrent devant la cale. Si vous ne pouvez pas interrompre l’approche en cas d’obstacle, demandez de l’aide.
 {{< /details >}}
 
-**2. Le safran est perdu.** Vous ne parvenez plus à écarter le bateau des rochers. Votre équipier propose d’essayer de gouverner avec les voiles avant d’appeler les secours. Que lui répondez-vous ?
+**Après une avarie, votre bateau dérive droit vers la côte, située à 0,2 mille nautique sous le vent. À une vitesse constante de 1 nœud, dans combien de minutes atteindrez-vous la côte ?**
 
 {{< details title="Correction" >}}
-« On alerte tout de suite. » Le bateau se rapproche des rochers et vous ne maîtrisez plus sa route. Chaque essai retarde l’appel et réduit le temps dont les secours disposent pour vous rejoindre.
-{{< /details >}}
-
-**3. Le bateau de sécurité vient vous remorquer.** Le pilote vous demande si vous êtes prêts. La remorque est encore détendue et le pied de votre équipier est dans une boucle. Que dites-vous au pilote et que vérifiez-vous avant de lui donner le feu vert ?
-
-{{< details title="Correction" >}}
-« Attendez, ne mettez pas la remorque en tension ! » Faites dégager le pied tant que le bout est mou. Vérifiez que les mains et les pieds de chacun sont hors des boucles et que la remorque est fixée au point prévu. Convenez avec le pilote du signal d’arrêt et de la façon de larguer la remorque.
+À 1 nœud, vous parcourez 1 mille nautique en 60 minutes. Pour 0,2 mille, il faut donc 0,2 × 60 = **12 minutes**. Vous risquez de toucher le fond avant d’atteindre la côte. Si vous ne maîtrisez plus le bateau, alertez immédiatement.
 {{< /details >}}
 
 [Revenir à ma grille]({{< relref "/docs/annexes/self-evaluation" >}})

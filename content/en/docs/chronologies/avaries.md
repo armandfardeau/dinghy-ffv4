@@ -24,24 +24,16 @@ Account for everyone and check where wind and current are taking you. If anyone 
 
 For a short sheltered distance, check whether paddling actually makes progress. For a tow agree the designated attachment, stop signal and release procedure with the operator. Keep hands and feet out of loops, watch for snatch loads and report problems immediately. Rehearse unloaded ashore first.
 
-## What would you do on board?
-
-**1. The tiller extension breaks 100 m from the slipway.** You can still hold the tiller directly. There is room to manoeuvre in open water, but once between the pontoons you cannot turn back. What would you try before entering? When would you ask for help?
+**The tiller extension breaks 100 m from the slipway. The tiller itself is intact. What do you check before deciding whether you can reach the slipway without assistance?**
 
 {{< details title="Answer" >}}
-In open water, hold the tiller directly and try slowing down and changing course while keeping the boat flat. If you lose your balance or cannot steer as you slow down, stay clear of the pontoons and ask for help. Between the pontoons there would be no room for a second approach.
+In open water, check that you can hold the tiller directly without upsetting the boat’s balance, change course and slow down. Look at where the wind and current are taking you and check for other boats manoeuvring near the slipway. If you cannot break off the approach should an obstacle appear, ask for help.
 {{< /details >}}
 
-**2. You have lost the rudder.** You cannot stop the boat drifting towards rocks. Your crew suggests trying to steer with the sails before calling for help. What do you say?
+**After a breakdown, your boat drifts straight towards a shore 0.2 nautical miles downwind. At a constant speed of 1 knot, how many minutes will it take to reach the shore?**
 
 {{< details title="Answer" >}}
-“Call for help now.” You are closing on the rocks and cannot control your course. Each attempt delays the call and leaves rescuers less time to reach you.
-{{< /details >}}
-
-**3. The safety boat is about to tow you.** The driver asks if you are ready. The towline is still slack and your crew has a foot inside a loop. What do you tell the driver and what do you check before giving the go-ahead?
-
-{{< details title="Answer" >}}
-“Wait, keep the line slack!” Have your crew step clear while the line is slack. Check that everyone’s hands and feet are clear of loops and that the towline is secured to the designated towing point. Agree on a stop signal and how to release the towline with the driver.
+At 1 knot, you cover 1 nautical mile in 60 minutes. For 0.2 nautical miles, that gives 0.2 × 60 = **12 minutes**. You could run aground before reaching the shore. If you have lost control of the boat, call for help immediately.
 {{< /details >}}
 
 [Back to my checklist]({{< relref "/docs/annexes/self-evaluation" >}})
