@@ -1,4 +1,6 @@
 ---
+subtitle: "A crew member has fallen overboard. How can you keep them in sight as the boat turns back to reach them?"
+description: "Review person overboard recovery under sail and each crew member’s role during the approach."
 title: Man overboard
 weight: 5
 display_reading_time: true

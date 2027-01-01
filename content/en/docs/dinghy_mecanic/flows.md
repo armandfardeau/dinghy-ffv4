@@ -1,4 +1,6 @@
 ---
+subtitle: "One telltale lifts while the other streams straight back. Learn to read the pair to picture how air flows over each side of the sail."
+description: "Read sail telltales to visualise airflow and explore the relationship between speed and pressure."
 title: The flows
 weight: 1
 ---

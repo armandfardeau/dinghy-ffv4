@@ -12,9 +12,9 @@ root = ARGV.fetch(0, "public")
   abort "Missing workshop icons in #{lang}" if workshops.empty? || entries.size != menu.scan(/<a\b/).size
   abort "Duplicate workshop icons in #{lang}" unless entries.map { |entry| entry[1] }.uniq.size == entries.size
   abort "Inconsistent workshop menus in #{lang}" unless home.scan(workshop_link) == entries * 2
-  index_url = File.join("/dinghy-ffv4", prefix, "#workshops")
+  index_url = File.join("/", prefix, "#workshops")
   workshops.each_with_index do |url, i|
-    path = url.delete_prefix("/dinghy-ffv4/")
+    path = url.delete_prefix("/")
     page = File.read(File.join(root, path, "index.html"))
     nav = page[%r{<nav class=practice-nav>(.*?)</nav>}m, 1]
     expected_links = [index_url]
@@ -42,7 +42,7 @@ root = ARGV.fetch(0, "public")
     abort "Mismatched labels in #{lang}/#{view}" unless labels.map(&:first) == ids
     if view == "skill-tree"
       abort "Missing explanations" unless page.scan("<details>").size == expected.size
-      lessons = page.scan(%r{<a class=tree-lesson href=["']?/dinghy-ffv4/([^"'> ]+)}).flatten
+      lessons = page.scan(%r{<a class=tree-lesson href=["']?/([^"'> ]+)}).flatten
       abort "Missing lessons" unless lessons.size == page.scan("class=tree-group").size && lessons.any?
       lessons.each do |path|
         abort "Broken lesson #{path}" unless path.start_with?(prefix.empty? ? "docs/" : "en/docs/") &&

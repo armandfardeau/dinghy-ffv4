@@ -1,4 +1,7 @@
 ---
+subtitle: "How do you stop the dinghy, sail backwards or land on a beach? Break each manoeuvre down to coordinate the helm, sail and crew movements."
+seoTitle: "Dinghy manoeuvres step by step"
+description: "Break down dinghy manoeuvres into steps and see how helm and crew coordinate their actions."
 title: "🔂 Chronologies"
 weight: 1
 display_reading_time: true

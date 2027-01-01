@@ -1,4 +1,5 @@
 ---
+subtitle: "Le dériveur est couché sur le côté ou complètement retourné. Comment sa position et celle de l’équipage modifient-elles la manœuvre de redressement ?"
 seoTitle: "Dessalage en dériveur et manœuvre de ressalage"
 description: "Que veut dire dessaler en voile ? Distinguez dessalage et ressalage et révisez les étapes de la manœuvre avec votre équipage."
 title: "Ressalage"

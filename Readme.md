@@ -7,7 +7,7 @@ This project is done with Hugo cms and aims to help prepare the passage of level
 ```bash
 docker compose up --build
 ```
-Then visit `http://localhost:1313/dinghy-ffv4/`
+Then visit `http://localhost:1313/`
 
 For local Markdown linting, use the Ruby version in `.ruby-version` and run `bundle install`.
 

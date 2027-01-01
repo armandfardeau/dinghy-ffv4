@@ -1,0 +1,20 @@
+{{- if .IsHome }}
+  {{- $site := dict "@context" "https://schema.org" "@type" "WebSite" "url" .Permalink "name" .Site.Title "inLanguage" .Lang -}}
+  <script type="application/ld+json">{{ $site | jsonify | safeJS }}</script>
+{{- else if and (eq .Section "docs") (in (slice "section" "page") .Kind) }}
+  {{- $items := slice -}}
+  {{- range .Ancestors.Reverse | append $ }}
+    {{- if .Permalink }}
+      {{- $name := cond .IsHome .Site.Title .Title -}}
+      {{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" $name "item" .Permalink) -}}
+    {{- end }}
+  {{- end }}
+  {{- $trail := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items -}}
+  <script type="application/ld+json">{{ $trail | jsonify | safeJS }}</script>
+  {{- if .IsPage }}
+    {{- $article := dict "@context" "https://schema.org" "@type" "Article" "url" .Permalink "headline" .Title "inLanguage" .Lang -}}
+    {{- with .Description }}{{ $article = merge $article (dict "description" .) }}{{ end -}}
+    {{- if not .Lastmod.IsZero }}{{ $article = merge $article (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) }}{{ end -}}
+    <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+  {{- end }}
+{{- end }}

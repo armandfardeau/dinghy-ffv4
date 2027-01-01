@@ -1,4 +1,6 @@
 ---
+subtitle: "When two racing boats converge, what can the right-of-way boat do? Compare each boat’s obligations when clear ahead or astern, overlapped and at a mark."
+description: "Review racing rules on right of way, mark-room and restrictions on propulsion."
 title: Main rules
 weight: 2
 display_reading_time: true

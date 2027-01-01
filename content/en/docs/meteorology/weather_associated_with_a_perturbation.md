@@ -1,4 +1,6 @@
 ---
+subtitle: "Cloud builds and the wind shifts along the Brittany coast. Follow the fronts as they pass and put the changes seen from shore in sequence."
+description: "Track changes in wind, cloud and rainfall as a weather system moves through."
 title: Time associated with a disturbance
 weight: 6
 display_reading_time: true

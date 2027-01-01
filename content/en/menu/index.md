@@ -2,7 +2,7 @@
 headless: true
 ---
 
-- [**Level 4 practice**]({{< relref "/docs/annexes/training" >}})
+- [**🎯 Skills tracking**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Weather forecast**]({{<relref"/docs/meteorology">}})
   - [General circulation]({{<relref"/docs/meteorology/general_circulation">}})
@@ -61,8 +61,6 @@ headless: true
   {{< workshops "sidebar" >}}
 
 - **➡️ Appendix**
-  - [Self-evaluation by level]({{<relref"/docs/annexes/self-evaluation">}})
-  - [Self-evaluation by skill]({{<relref"/docs/annexes/skill-tree">}})
   - [Plan a sail]({{<relref"/docs/annexes/passage">}})
   - [Teaching in English]({{< relref "/docs/annexes/teaching-in-english" >}})
   - [How to rig a laser]({{<relref"/docs/annexes/laser_rigging">}})

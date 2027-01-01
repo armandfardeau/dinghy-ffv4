@@ -1,4 +1,7 @@
 ---
+subtitle: "Want to flatten the sail or adjust how far the leech opens? Identify each control and see what changes as you tension it."
+seoTitle: "How to use the kicker, cunningham and outhaul"
+description: "Explore how the sheet, kicker, cunningham and outhaul change sail shape while sailing."
 title: Sail and hull trim
 weight: 1
 display_reading_time: true

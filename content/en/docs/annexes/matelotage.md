@@ -1,4 +1,6 @@
 ---
+subtitle: "Stopping a sheet, making a loop and joining two lines call for different knots. Work in pairs to choose a knot for each task and check each other’s work."
+description: "Choose a sailing knot for the job and learn how to check your work before loading the line."
 title: "Choosing a knot and inspecting a repair"
 practice: 7
 weight: 27

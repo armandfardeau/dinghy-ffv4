@@ -1,4 +1,5 @@
 ---
+subtitle: "Comment immobiliser le dériveur, reculer ou rejoindre la plage ? Décomposez chaque manœuvre pour coordonner la barre, la voile et vos déplacements."
 title: "🔂 Chronologies"
 weight: 1
 display_reading_time: true

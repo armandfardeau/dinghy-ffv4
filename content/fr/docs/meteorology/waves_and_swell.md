@@ -1,4 +1,5 @@
 ---
+subtitle: "La houle peut arriver de travers alors que vous naviguez face au vent. Pour comprendre ce décalage, suivez les vagues depuis la zone où elles se forment."
 title: "Les vagues et la houle"
 weight: 9
 display_reading_time: true
@@ -8,14 +9,14 @@ navigation:
   - "/docs/meteorology"
   - "/docs/meteorology/weather_report"
 ---
-# Définitions
+## Définitions
 
 - Houle : mer du vent qui a quitté son aire génératrice
 - Vague : mer du vent local
 - Le fetch est la distance sur laquelle le vent agit pour créer les vagues.
 - Longueur d’onde : distance entre deux crêtes d’un train de vague
 
-# Formation
+## Formation
 {{< columns >}}
 {{< figure caption="Naissance de la houle et des vagues" src="../images/waves-birth.jpg" >}}
 <--->
@@ -30,7 +31,7 @@ Dès que la profondeur maritime est inférieure à environ deux fois la hauteur 
 La hauteur (du creux à la crête) d’une vague est une hauteur statistique.
 Exemple: on prend une série de 100 vagues. Sur ces 100 vagues on ne retient que les 33 plus hautes (le tiers). On moyenne la hauteur de ces 33 vagues et c’est la hauteur « de référence ». Elle est des fois notée H1/3.
 
-# Energie de la vague
+## Énergie de la vague
 {{< columns >}}
 {{< figure caption="Déplacement d'onde" src="../images/wave-energy.png" >}}
 <--->

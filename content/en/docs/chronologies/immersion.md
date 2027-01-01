@@ -1,4 +1,6 @@
 ---
+subtitle: "If the boat turns upside down, how might cold water and loose lines affect the crew? Consider both risks while preparing ashore."
+description: "Recognise the effects of cold water immersion and the warning signs to watch for after a capsize."
 title: "Cold water, fatigue and entrapment"
 practice: 3
 weight: 23

@@ -1,4 +1,5 @@
 ---
+subtitle: "Deux bateaux se croisent près du port. Entraînez-vous à interpréter leurs routes, les marques de jour et les signaux sonores pour comprendre la situation."
 title: "Résoudre des croisements avec le RIPAM"
 practice: 6
 weight: 26
