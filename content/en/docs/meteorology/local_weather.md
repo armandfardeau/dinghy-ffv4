@@ -1,4 +1,5 @@
 ---
+description: "Explore sea breezes, coastal terrain and squalls to understand why local wind can differ from the forecast."
 title: Local weather
 weight: 8
 display_reading_time: true

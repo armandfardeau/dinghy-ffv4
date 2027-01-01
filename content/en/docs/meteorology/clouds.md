@@ -1,4 +1,5 @@
 ---
+description: "Explore how clouds form and learn to classify them by altitude and appearance."
 title: Clouds
 weight: 4
 display_reading_time: true

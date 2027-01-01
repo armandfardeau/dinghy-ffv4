@@ -1,4 +1,6 @@
 ---
+seoTitle: "How wind forms and the Beaufort scale"
+description: "Explore how pressure and the Coriolis effect shape wind and use the Beaufort scale to describe its strength."
 title: The wind
 weight: 2
 display_reading_time: true

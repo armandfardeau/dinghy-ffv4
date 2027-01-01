@@ -1,4 +1,5 @@
 ---
+description: "Identify front symbols on weather charts and compare the cloud patterns associated with warm and cold fronts."
 title: "Appendix: the fronts"
 weight: 1
 display_reading_time: true

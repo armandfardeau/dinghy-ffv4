@@ -1,4 +1,6 @@
 ---
+seoTitle: "Dinghy manoeuvres step by step"
+description: "Break down dinghy manoeuvres into steps and see how helm and crew coordinate their actions."
 title: "🔂 Chronologies"
 weight: 1
 display_reading_time: true

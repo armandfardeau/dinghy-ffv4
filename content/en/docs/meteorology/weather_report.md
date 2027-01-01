@@ -1,4 +1,5 @@
 ---
+description: "Read a marine weather bulletin and identify the forecast area, validity period and expected conditions."
 title: The weather report
 weight: 9
 display_reading_time: true

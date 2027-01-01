@@ -1,4 +1,5 @@
 ---
+description: "Use a trial leg to compare the effects of wind and waves on your dinghy, changing one aspect of boat handling at a time."
 title: "Adapting to wind, waves and beach landings"
 practice: 9
 weight: 29

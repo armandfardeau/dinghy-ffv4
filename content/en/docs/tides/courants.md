@@ -1,4 +1,5 @@
 ---
+description: "Read tidal stream arrows and plot a ground track to work out how to allow for current."
 title: "Plotting ground track and compensating for current"
 practice: 4
 weight: 24

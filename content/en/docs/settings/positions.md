@@ -1,4 +1,5 @@
 ---
+description: "Adjust your position in the dinghy to control heel and fore-and-aft trim as wind and point of sail change."
 title: Position of the crew
 weight: 2
 display_reading_time: true

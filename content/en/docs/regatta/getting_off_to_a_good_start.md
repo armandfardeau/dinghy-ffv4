@@ -1,4 +1,5 @@
 ---
+description: "Plan a dinghy race start by assessing the line, wind direction and time remaining before the signal."
 title: Getting a good start
 weight: 1
 display_reading_time: true

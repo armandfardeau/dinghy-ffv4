@@ -1,4 +1,5 @@
 ---
+description: "Combine the forecast, tides, chart and crew experience to decide whether to launch and plan your return."
 title: "Plan a dinghy sail"
 weight: 2
 ---

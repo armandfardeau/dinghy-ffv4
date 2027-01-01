@@ -1,4 +1,6 @@
 ---
+seoTitle: "What is the difference between wind waves and swell?"
+description: "Distinguish swell from local wind waves and explore how fetch affects wave formation and energy transfer."
 title: The waves and the swell
 weight: 9
 display_reading_time: true

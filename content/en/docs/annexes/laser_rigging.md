@@ -1,4 +1,5 @@
 ---
+description: "Follow the sequence for rigging a Laser dinghy, from preparing the sail to checking the control lines."
 title: Rigging a Laser
 weight: 2
 ---

@@ -1,4 +1,5 @@
 ---
+description: "Read sail telltales to visualise airflow and explore the relationship between speed and pressure."
 title: The flows
 weight: 1
 ---

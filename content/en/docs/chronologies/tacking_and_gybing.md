@@ -1,4 +1,5 @@
 ---
+description: "Compare tacking and gybing, with a focus on steering, sail handling and crew movement through each turn."
 title: Tacking and gybing
 weight: 3
 display_reading_time: true

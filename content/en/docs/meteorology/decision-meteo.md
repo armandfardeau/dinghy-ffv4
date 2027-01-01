@@ -1,4 +1,5 @@
 ---
+description: "Compare a forecast with observations on the water and explain whether you would launch, change the plan or stay ashore."
 title: "Turning a forecast into a sailing plan"
 practice: 11
 weight: 31

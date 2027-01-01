@@ -1,4 +1,5 @@
 ---
+description: "Compare how a gust changes apparent wind upwind and downwind and what that means for sail trim."
 title: Sailing through a gust
 weight: 3
 display_reading_time: true

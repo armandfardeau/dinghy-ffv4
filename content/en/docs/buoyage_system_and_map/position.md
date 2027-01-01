@@ -1,4 +1,5 @@
 ---
+description: "Use landmarks to plot a fix on a nautical chart and assess the uncertainty in your position."
 title: "Fixing position and plotting a route"
 practice: 5
 weight: 25

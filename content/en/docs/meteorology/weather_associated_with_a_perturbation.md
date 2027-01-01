@@ -1,4 +1,5 @@
 ---
+description: "Track changes in wind, cloud and rainfall as a weather system moves through."
 title: Time associated with a disturbance
 weight: 6
 display_reading_time: true

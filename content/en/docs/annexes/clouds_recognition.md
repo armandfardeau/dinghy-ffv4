@@ -1,4 +1,5 @@
 ---
+description: "Use photographs to tell cloud types apart by their shape, height and appearance."
 title: "Appendix: Recognizing clouds"
 weight: 1
 display_reading_time: true
