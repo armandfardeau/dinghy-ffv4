@@ -1,4 +1,5 @@
 ---
+description: "Agree on roles and practise short calls to coordinate manoeuvres between helm and crew."
 title: "Coordinating helm and crew in a double"
 practice: 8
 weight: 28

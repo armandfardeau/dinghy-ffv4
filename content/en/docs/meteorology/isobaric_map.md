@@ -1,4 +1,5 @@
 ---
+description: "Learn to read isobars on a weather chart and relate pressure patterns to wind at sea."
 title: Isobaric map
 weight: 7
 display_reading_time: true

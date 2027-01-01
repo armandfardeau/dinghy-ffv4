@@ -1,4 +1,5 @@
 ---
+description: "Review pre-start checks on a powerboat and learn what to monitor while the engine is running."
 title: The proper use of a motorboat
 weight: 5
 display_reading_time: true

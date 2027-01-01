@@ -1,4 +1,6 @@
 ---
+seoTitle: "How to calculate the height of tide at a given time"
+description: "Estimate tidal height on the rise and fall, then use a worked example to find the latest time to pass."
 title: Calculation of the water level
 weight: 2
 ---

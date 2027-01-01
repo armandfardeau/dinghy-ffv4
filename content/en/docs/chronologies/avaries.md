@@ -1,4 +1,5 @@
 ---
+description: "Assess drift, time available and the controls that still work after a dinghy suffers damage."
 title: "Keeping control after gear failure"
 practice: 1
 weight: 21

@@ -1,4 +1,5 @@
 ---
+description: "Review person overboard recovery under sail and each crew member’s role during the approach."
 title: Man overboard
 weight: 5
 display_reading_time: true

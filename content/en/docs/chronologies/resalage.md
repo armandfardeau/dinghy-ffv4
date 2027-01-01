@@ -1,4 +1,5 @@
 ---
+description: "Review how to right a capsized dinghy and what to check before resuming your sail."
 title: Righting a dinghy
 weight: 1
 ---

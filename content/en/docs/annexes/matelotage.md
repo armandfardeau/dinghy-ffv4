@@ -1,4 +1,5 @@
 ---
+description: "Choose a sailing knot for the job and learn how to check your work before loading the line."
 title: "Choosing a knot and inspecting a repair"
 practice: 7
 weight: 27

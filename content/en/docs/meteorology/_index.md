@@ -1,4 +1,6 @@
 ---
+seoTitle: "Marine weather for dinghy sailors"
+description: "Learn how pressure, humidity and temperature help explain the weather before a dinghy sail."
 weight: 1
 title: "🌦 Weather forecast"
 display_reading_time: true

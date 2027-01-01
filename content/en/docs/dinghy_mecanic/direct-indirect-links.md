@@ -1,4 +1,5 @@
 ---
+description: "Trace how helm, sail trim and crew weight affect direction, drive and balance through linked diagrams."
 title: Direct and indirect links
 weight: 4
 display_reading_time: true

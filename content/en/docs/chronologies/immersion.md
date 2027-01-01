@@ -1,4 +1,5 @@
 ---
+description: "Recognise the effects of cold water immersion and the warning signs to watch for after a capsize."
 title: "Cold water, fatigue and entrapment"
 practice: 3
 weight: 23

@@ -1,4 +1,5 @@
 ---
+description: "Plan your rig settings ashore and identify adjustments that will be difficult to make afloat."
 title: Statics settings
 weight: 2
 display_reading_time: true

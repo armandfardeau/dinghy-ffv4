@@ -1,4 +1,5 @@
 ---
+description: "Identify race flags and follow the sequence of visual signals leading up to a sailing race start."
 title: Regatta flags
 weight: 3
 display_reading_time: true

@@ -1,4 +1,6 @@
 ---
+seoTitle: "Warm and cold fronts in marine weather"
+description: "Follow the development of a weather system and locate its warm and cold fronts on diagrams."
 title: Frontology
 weight: 5
 display_reading_time: true

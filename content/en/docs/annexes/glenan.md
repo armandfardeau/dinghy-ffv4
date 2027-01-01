@@ -1,4 +1,5 @@
 ---
+description: "Plan a sail in the Glénan islands with a Bananec case study on sensitive habitats and shoreline use."
 title: "Protecting habitats in the Glénan islands"
 practice: 10
 weight: 30

@@ -1,4 +1,6 @@
 ---
+seoTitle: "Marine buoyage and nautical chart reading"
+description: "Match buoyage and chart symbols to the marks and hazards you see on the water."
 title: 🗺 Buoyage and charts
 weight: 1
 ---

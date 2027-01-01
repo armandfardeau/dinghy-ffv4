@@ -1,4 +1,6 @@
 ---
+seoTitle: "How a dinghy sails – Forces and balance"
+description: "Explore how sails, hull and centreboard work together to drive a dinghy forward and keep it balanced."
 title: ⚖️ Dinghy Mechanics
 weight: 1
 display_reading_time: true

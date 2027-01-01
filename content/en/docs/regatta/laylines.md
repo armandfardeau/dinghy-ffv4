@@ -1,4 +1,5 @@
 ---
+description: "Visualise laylines and decide when to tack for the windward mark in a dinghy race."
 title: Laylines
 weight: 4
 display_reading_time: true

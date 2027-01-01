@@ -1,4 +1,6 @@
 ---
+seoTitle: "Dinghy sail trim and rig setup"
+description: "Compare rig setup ashore, sail controls afloat and the effect of crew position on a dinghy."
 title: 🛠 Settings
 weight: 1
 display_reading_time: true

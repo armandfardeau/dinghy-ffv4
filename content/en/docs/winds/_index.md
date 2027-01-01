@@ -1,4 +1,6 @@
 ---
+seoTitle: "True wind and apparent wind in dinghy sailing"
+description: "Use vector diagrams to distinguish true wind, boat-induced wind and apparent wind in dinghy sailing."
 title: 💨 The winds
 weight: 1
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+description: "Compare air masses by origin, temperature and humidity to understand changing weather."
 title: Air masses
 weight: 3
 display_reading_time: true

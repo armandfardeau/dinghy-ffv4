@@ -1,4 +1,5 @@
 ---
+description: "Review racing rules on right of way, mark-room and restrictions on propulsion."
 title: Main rules
 weight: 2
 display_reading_time: true

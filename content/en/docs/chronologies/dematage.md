@@ -1,4 +1,5 @@
 ---
+description: "Explore a dinghy dismasting scenario and identify the hazards of rigging in the water."
 title: Towing after a dismasting
 weight: 6
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+description: "Practise choosing the appropriate VHF call for a sailing scenario and reporting your position clearly."
 title: "Calling for help by VHF"
 practice: 2
 weight: 22

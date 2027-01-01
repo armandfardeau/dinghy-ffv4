@@ -1,4 +1,5 @@
 ---
+description: "Identify the forces acting on a sailing dinghy and see how they affect forward motion and leeway."
 title: Forces
 weight: 2
 display_reading_time: true

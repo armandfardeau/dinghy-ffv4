@@ -1,4 +1,5 @@
 ---
+description: "Explore how crew position and sail trim affect heel and the balance of a sailing dinghy."
 title: The balances
 weight: 3
 display_reading_time: true

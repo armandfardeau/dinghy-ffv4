@@ -1,4 +1,5 @@
 ---
+description: "See how apparent wind changes as a dinghy speeds up or slows down in steady true wind."
 title: Change of speed with real wind fixed
 weight: 2
 display_reading_time: true

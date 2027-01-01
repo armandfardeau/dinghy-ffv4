@@ -1,4 +1,5 @@
 ---
+description: "Work through crossing situations in a dinghy and explain your decisions using the tracks of both boats."
 title: "Working through COLREG encounters"
 practice: 6
 weight: 26

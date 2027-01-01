@@ -1,4 +1,5 @@
 ---
+description: "See how uneven heating of the Earth drives atmospheric circulation and prevailing winds."
 weight: 1
 title: "General circulation"
 display_reading_time: true

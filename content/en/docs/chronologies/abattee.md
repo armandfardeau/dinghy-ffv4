@@ -1,4 +1,5 @@
 ---
+description: "Plan a bear-away at a mark by coordinating the helm, sail trim and crew movement."
 title: Bearing away at a mark
 weight: 3
 display_reading_time: true

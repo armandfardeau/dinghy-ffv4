@@ -1,4 +1,5 @@
 ---
+description: "Compare weather model grid sizes and interpret differences between forecasts for the same area."
 title: Modèles méteo
 weight: 9
 display_reading_time: true
