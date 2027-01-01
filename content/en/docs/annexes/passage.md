@@ -1,4 +1,5 @@
 ---
+subtitle: "Can you still get back if the wind shifts or the tide falls? Plan your outing by identifying the limits of your sailing area and alternative places to land."
 description: "Combine the forecast, tides, chart and crew experience to decide whether to launch and plan your return."
 title: "Plan a dinghy sail"
 weight: 2

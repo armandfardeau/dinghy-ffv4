@@ -1,4 +1,5 @@
 ---
+subtitle: "The wind indicator swings as the dinghy accelerates. Draw the apparent wind with arrows to see how boat speed and current affect what you feel on board."
 seoTitle: "True wind and apparent wind in dinghy sailing"
 description: "Use vector diagrams to distinguish true wind, boat-induced wind and apparent wind in dinghy sailing."
 title: 💨 The winds

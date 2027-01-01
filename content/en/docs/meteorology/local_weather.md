@@ -1,4 +1,5 @@
 ---
+subtitle: "Why does the wind change as you round a headland or sail along a beach? Explore how terrain and daytime heating affect the breeze along your route."
 description: "Explore sea breezes, coastal terrain and squalls to understand why local wind can differ from the forecast."
 title: Local weather
 weight: 8

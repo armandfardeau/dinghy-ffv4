@@ -1,4 +1,5 @@
 ---
+subtitle: "Que faut-il décider sur la plage et que peut-on encore ajuster en navigation ? Classez les réglages selon le moment où vous pouvez intervenir."
 title: "Les réglages"
 weight: 1
 display_reading_time: true

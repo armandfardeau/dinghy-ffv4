@@ -1,4 +1,5 @@
 ---
+subtitle: "How late can you cross a sill on your way back? Use the heights at high and low water to estimate the depth available at your chosen time."
 seoTitle: "How to calculate the height of tide at a given time"
 description: "Estimate tidal height on the rise and fall, then use a worked example to find the latest time to pass."
 title: Calculation of the water level

@@ -1,4 +1,5 @@
 ---
+subtitle: "Can you turn the boat without touching the tiller? Trace how moving your weight or adjusting a sail can change your heading."
 description: "Trace how helm, sail trim and crew weight affect direction, drive and balance through linked diagrams."
 title: Direct and indirect links
 weight: 4

@@ -1,4 +1,5 @@
 ---
+subtitle: "What happens when two air masses meet? Follow a weather system as it develops and locate its fronts from above."
 seoTitle: "Warm and cold fronts in marine weather"
 description: "Follow the development of a weather system and locate its warm and cold fronts on diagrams."
 title: Frontology

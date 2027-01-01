@@ -1,4 +1,5 @@
 ---
+subtitle: "Leaving harbour, you encounter the same buoys in reverse order. Use the chart to identify the direction of buoyage and which side of each mark to pass."
 seoTitle: "Marine buoyage and nautical chart reading"
 description: "Match buoyage and chart symbols to the marks and hazards you see on the water."
 title: 🗺 Buoyage and charts

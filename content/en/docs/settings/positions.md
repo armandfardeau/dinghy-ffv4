@@ -1,4 +1,5 @@
 ---
+subtitle: "Where should you sit as you bear away onto a run? Compare how to distribute your weight fore and aft and from side to side on each point of sail."
 description: "Adjust your position in the dinghy to control heel and fore-and-aft trim as wind and point of sail change."
 title: Position of the crew
 weight: 2

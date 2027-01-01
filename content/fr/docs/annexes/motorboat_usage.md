@@ -1,4 +1,5 @@
 ---
+subtitle: "Avant de quitter le mouillage, quels contrôles permettent au pilote de vérifier le fonctionnement du moteur et de son coupe-circuit ?"
 title: "Du bon usage d’un bateau à moteur"
 weight: 5
 display_reading_time: true

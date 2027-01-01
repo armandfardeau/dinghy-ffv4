@@ -1,4 +1,5 @@
 ---
+subtitle: "You’re on the line at the gun, but nearby boats are blanketing your sails. Watch the starts to spot clear air and room to accelerate."
 description: "Plan a dinghy race start by assessing the line, wind direction and time remaining before the signal."
 title: Getting a good start
 weight: 1

@@ -1,4 +1,5 @@
 ---
+subtitle: "What needs deciding on the beach, and what can you still adjust afloat? Sort the controls by when you can use them."
 seoTitle: "Dinghy sail trim and rig setup"
 description: "Compare rig setup ashore, sail controls afloat and the effect of crew position on a dinghy."
 title: 🛠 Settings

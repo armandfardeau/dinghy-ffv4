@@ -1,4 +1,5 @@
 ---
+subtitle: "Peut-on faire tourner le bateau sans toucher à la barre ? Suivez les effets d’un déplacement de l’équipage ou d’un changement de réglage sur le cap."
 title: "Liaisons directes et indirectes"
 weight: 4
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+subtitle: "Practise choosing the right call and delivering a clear message in a two-person exercise with the radio switched off."
 description: "Practise choosing the appropriate VHF call for a sailing scenario and reporting your position clearly."
 title: "Calling for help by VHF"
 practice: 2

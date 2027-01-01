@@ -1,4 +1,5 @@
 ---
+subtitle: "Deux modèles annoncent des vents différents pour la même sortie. Comparez les zones couvertes, la résolution et les échéances avant d’interpréter cet écart."
 title: "Modèles méteo"
 weight: 9
 display_reading_time: true

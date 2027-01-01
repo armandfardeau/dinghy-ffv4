@@ -1,4 +1,5 @@
 ---
+subtitle: "Comment un dériveur peut-il remonter au vent ? Repérez les points où l’air et l’eau agissent sur le bateau pour comprendre ce qui le fait avancer et pencher."
 title: "⚖️ Mécanique du Dériveur"
 weight: 1
 display_reading_time: true

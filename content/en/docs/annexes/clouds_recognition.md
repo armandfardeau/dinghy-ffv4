@@ -1,4 +1,5 @@
 ---
+subtitle: "Look at the shape, texture and height of the clouds above the water. Compare your observations with the photographs to identify each cloud family."
 description: "Use photographs to tell cloud types apart by their shape, height and appearance."
 title: "Appendix: Recognizing clouds"
 weight: 1

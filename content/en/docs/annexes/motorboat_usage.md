@@ -1,4 +1,5 @@
 ---
+subtitle: "Before leaving the mooring, how can the driver check that the engine and kill switch are working properly?"
 description: "Review pre-start checks on a powerboat and learn what to monitor while the engine is running."
 title: The proper use of a motorboat
 weight: 5

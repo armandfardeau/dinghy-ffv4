@@ -1,4 +1,5 @@
 ---
+subtitle: "Un autre bateau se rapproche. Apprenez à repérer un risque de collision puis à déterminer lequel des deux bateaux doit s’écarter."
 title: "Éviter les collisions en mer"
 weight: 2
 ---

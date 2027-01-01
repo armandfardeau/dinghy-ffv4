@@ -1,4 +1,5 @@
 ---
+subtitle: "Five minutes before the start, all eyes turn to the committee boat. Follow the flags to synchronise your countdown and recognise a recall."
 description: "Identify race flags and follow the sequence of visual signals leading up to a sailing race start."
 title: Regatta flags
 weight: 3

@@ -1,4 +1,5 @@
 ---
+subtitle: "How would you explain your decisions in an exam? Work through two scenarios, then compare your reasoning with the suggested answers."
 seoTitle: "FFVoile Level 4 practice assessments for dinghy sailors"
 title: "Two mock dinghy assessments"
 description: "Two fifteen-minute dinghy scenarios with guided self-assessment. Explain your decisions and mark each paper out of ten."

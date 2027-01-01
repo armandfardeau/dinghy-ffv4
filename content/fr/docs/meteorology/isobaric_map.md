@@ -1,4 +1,5 @@
 ---
+subtitle: "Avant de partir, situez votre plan d’eau sur la carte. La courbure et l’espacement des isobares vous aideront à estimer la direction et la force du vent."
 seoTitle: "Comment lire une carte isobarique en navigation ?"
 description: "Identifiez les isobares, le gradient de pression et les fronts sur une carte de surface grâce à un exemple annoté."
 title: "La carte isobarique"
