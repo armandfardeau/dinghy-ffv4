@@ -1,5 +1,6 @@
 ---
 description: "Préparez l’abattée à la bouée en coordonnant la barre, le réglage des voiles et le déplacement de l’équipage."
+subtitle: "À la bouée au vent, vous quittez le près pour le portant. Repérez les réglages à préparer avant de tourner et ceux qui peuvent attendre la sortie du virage."
 title: "L'abattée à la bouée"
 weight: 3
 display_reading_time: true

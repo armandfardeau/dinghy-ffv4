@@ -1,5 +1,6 @@
 ---
 description: "Visualisez les laylines pour choisir le moment de virer et rejoindre la marque au vent en régate."
+subtitle: "Jusqu’où prolonger votre bord avant de virer vers la bouée ? Tracez les limites du cadre et observez comment elles se déplacent quand le vent tourne."
 title: "Notions de cadre"
 weight: 4
 display_reading_time: true

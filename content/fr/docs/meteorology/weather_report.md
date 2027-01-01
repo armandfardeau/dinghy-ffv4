@@ -1,5 +1,6 @@
 ---
 description: "Apprenez à lire un bulletin météo marine en repérant la zone, la période de validité et les conditions annoncées."
+subtitle: "Que faut-il noter quand on écoute un bulletin côtier ? Entraînez-vous à relever les prévisions qui concernent votre zone et votre créneau de navigation."
 title: "Le bulletin météo"
 weight: 9
 display_reading_time: true

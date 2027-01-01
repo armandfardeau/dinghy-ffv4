@@ -1,4 +1,6 @@
 ---
+subtitle: "What should you write down as you listen to a coastal forecast? Practise picking out the details that apply to where and when you plan to sail."
+description: "Read a marine weather bulletin and identify the forecast area, validity period and expected conditions."
 title: The weather report
 weight: 9
 display_reading_time: true

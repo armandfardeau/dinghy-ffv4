@@ -1,4 +1,5 @@
 ---
+subtitle: "De la voile encore roulée au bateau prêt à naviguer, suivez le montage du Laser et repérez le cheminement de chaque bout."
 seoTitle: "Comment gréer un Laser (ILCA) étape par étape ?"
 description: "Suivez le montage du gréement d’un Laser avec une vidéo et des photos, de la préparation de la voile à l’installation des réglages."
 title: "Annexe: Gréer un laser"

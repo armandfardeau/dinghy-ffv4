@@ -1,5 +1,6 @@
 ---
 description: "Quel nœud choisir à bord ? Comparez les usages des nœuds marins et vérifiez votre travail avant de mettre le bout en tension."
+subtitle: "Arrêter une écoute, former une boucle ou réunir deux bouts demande des gestes différents. À deux, choisissez un nœud pour chaque usage et vérifiez le travail de votre partenaire."
 title: "Choisir un nœud et contrôler une réparation"
 practice: 7
 weight: 27

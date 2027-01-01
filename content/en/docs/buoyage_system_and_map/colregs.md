@@ -1,4 +1,7 @@
 ---
+subtitle: "Another boat is closing in. Learn to recognise a risk of collision and work out which vessel must keep clear."
+seoTitle: "COLREGs and collision avoidance at sea"
+description: "Review the COLREGs and learn to recognise a developing risk of collision between boats."
 title: "Preventing collisions at sea"
 weight: 2
 ---

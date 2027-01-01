@@ -1,4 +1,7 @@
 ---
+subtitle: "Why does the wind often follow the isobars? Explore the forces that steer it, then learn to estimate wind strength from the sea surface."
+seoTitle: "How wind forms and the Beaufort scale"
+description: "Explore how pressure and the Coriolis effect shape wind and use the Beaufort scale to describe its strength."
 title: The wind
 weight: 2
 display_reading_time: true

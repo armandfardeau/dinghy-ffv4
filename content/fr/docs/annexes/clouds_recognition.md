@@ -1,5 +1,6 @@
 ---
 description: "Entraînez-vous à reconnaître les familles de nuages à partir de photographies et de leurs caractéristiques visibles."
+subtitle: "Observez la forme, la texture et la hauteur des nuages au-dessus du plan d’eau. Comparez vos observations aux photographies pour identifier chaque famille."
 title: "Annexe: Reconnaître les nuages"
 weight: 1
 display_reading_time: true

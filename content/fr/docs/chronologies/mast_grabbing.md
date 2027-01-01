@@ -1,5 +1,6 @@
 ---
 description: "Découvrez le rôle du moniteur lors d’une prise de mât et les risques de cette aide au ressalage."
+subtitle: "Quand un moniteur aide à redresser un dériveur, où doit-il arrêter son bateau ? Visualisez la trajectoire de la tête de mât pendant le ressalage."
 title: "Prise de mât"
 weight: 5
 display_reading_time: true

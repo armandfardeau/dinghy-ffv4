@@ -129,8 +129,7 @@
             const set = links.find(a => a.dataset.set === row.set);
             if (!set) continue;
             const item = document.createElement("li");
-            const topic = Array.from(document.querySelectorAll(".practice-topics a, .training a[data-topic]"))
-                .find(a => a.dataset.topic === row.topic);
+            const topic = row.topic && links.find(a => a.dataset.topic === row.topic);
             const link = (topic || set).cloneNode(true);
             if (row.set === "papera" || row.set === "paperb") {
                 const code = row.set.slice(-1).toUpperCase();

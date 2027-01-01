@@ -1,5 +1,6 @@
 ---
 description: "Identifiez les forces qui agissent sur le dériveur et décomposez leurs effets sur sa vitesse et sa dérive."
+subtitle: "Une partie de la poussée sur la voile entraîne le bateau sur le côté. Décomposez les forces sur la voile, la dérive et la coque pour expliquer la trajectoire du dériveur."
 title: "Les forces"
 weight: 2
 display_reading_time: true

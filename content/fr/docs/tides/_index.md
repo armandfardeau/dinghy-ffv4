@@ -1,6 +1,7 @@
 ---
-seoTitle: "Comprendre les marées en navigation"
 description: "Retrouvez le vocabulaire des marées et les repères nécessaires pour comprendre la variation du niveau de la mer."
+seoTitle: "Comprendre les marées en navigation"
+subtitle: "Pourquoi la mer monte-t-elle davantage certains jours ? Reliez les positions de la Terre, de la Lune et du Soleil aux variations du marnage."
 title: "🌊 Les marées"
 weight: 1
 display_reading_time: true

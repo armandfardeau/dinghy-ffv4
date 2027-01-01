@@ -1,4 +1,6 @@
 ---
+subtitle: "Why do you sometimes have to pull on the tiller to hold a steady course? See how the points where forces act affect steering and heel."
+description: "Explore how crew position and sail trim affect heel and the balance of a sailing dinghy."
 title: The balances
 weight: 3
 display_reading_time: true

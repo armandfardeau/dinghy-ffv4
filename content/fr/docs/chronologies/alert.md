@@ -1,5 +1,6 @@
 ---
 description: "Préparez les informations à transmettre aux secours en mer en France et distinguez urgence et problème de retour."
+subtitle: "Qui appeler en France et comment décrire votre position aux secours ?"
 title: "Alerter et organiser le retour"
 weight: 8
 ---

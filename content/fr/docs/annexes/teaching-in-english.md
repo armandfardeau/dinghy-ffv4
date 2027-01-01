@@ -1,4 +1,5 @@
 ---
+subtitle: "Votre équipier découvre le virement et parle anglais. Entraînez-vous à montrer le geste, à donner une consigne courte et à vérifier qu’elle a été comprise."
 title: "Enseigner en anglais"
 description: "Des phrases courtes pour animer un cours de voile en anglais, vérifier la compréhension et faire répéter un dialogue de virement."
 ---

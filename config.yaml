@@ -1,9 +1,10 @@
 # hugo server --minify --themesDir ... --baseURL=http://0.0.0.0:1313/theme/hugo-book/
 
-baseURL: https://armandfardeau.github.io/dinghy-ffv4/
+baseURL: https://www.dinghyacademy.com/
 title: Dériveur - FFV4
 theme: book
 defaultContentLanguage: fr
+disableKinds: [taxonomy, term]
 services:
   googleAnalytics:
     id: "G-YDQ4RB1BW5"
@@ -47,7 +48,7 @@ menu:
 
 params:
   images:
-   - "/dinghy-ffv4/opengraph.png"
+   - "/opengraph.png"
   description: "Site regroupant les ressources théoriques pour préparer le passage du niveau 4 de la fédération française de voile"
   gSearchConsole: "mdCc1B8vLVV2Pra03Jc3C9_e3GEGg8CuxJv2IlHFSwU"
   gAdClient: "ca-pub-1575081840371733"

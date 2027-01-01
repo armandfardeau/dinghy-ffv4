@@ -1,6 +1,7 @@
 ---
-seoTitle: "Météo marine pour la voile légère"
 description: "Découvrez comment pression, humidité et température aident à comprendre la météo avant une sortie en dériveur."
+seoTitle: "Météo marine pour la voile légère"
+subtitle: "Pourquoi la pression baisse-t-elle alors que le ciel est encore clair ? Pour interpréter un changement de temps, commencez par relier pression, température et humidité."
 weight: 1
 title: "🌦 Méteo"
 display_reading_time: true

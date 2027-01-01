@@ -2,6 +2,7 @@
 {{ $quiz := .Site.GetPage "/docs/annexes/quiz" }}
 <nav class="practice-topics" aria-label="{{ cond $fr "Réviser par thème" "Practise by topic" }}">
   <ul>
+    <li><a data-topic="quick" href="{{ $quiz.RelPermalink }}">{{ cond $fr "10 questions aléatoires" "10 random questions" }}</a></li>
     {{ range $key, $label := dict "weather" (cond $fr "Météo et vent" "Weather and wind") "handling" (cond $fr "Manœuvres" "Boat handling") "tides" (cond $fr "Marées et calculs" "Tides and calculations") "racing" (cond $fr "Régate" "Racing") }}
       <li><a data-topic="{{ $key }}" href="{{ $quiz.RelPermalink }}?topic={{ $key }}">{{ $label }}</a></li>
     {{ end }}

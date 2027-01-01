@@ -1,6 +1,7 @@
 ---
-seoTitle: "Front chaud, front froid et perturbations en mer"
 description: "Suivez la formation d’une perturbation et repérez ses fronts chaud et froid sur les schémas météo."
+seoTitle: "Front chaud, front froid et perturbations en mer"
+subtitle: "Que se passe-t-il quand deux masses d’air se rencontrent ? Suivez la formation d’une perturbation et repérez ses fronts sur une vue de dessus."
 title: "Frontologie"
 weight: 5
 display_reading_time: true
@@ -10,7 +11,6 @@ navigation:
   - "/docs/meteorology"
   - "/docs/meteorology/weather_associated_with_a_perturbation"
 ---
-# Frontologie
 
 ## Le front
 C'est une région de la troposphère constituant une zone de transition dynamique et thermique entre deux masses d'air différentes par leurs caractéristiques (Source : Météo-France).

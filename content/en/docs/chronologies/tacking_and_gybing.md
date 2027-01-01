@@ -1,4 +1,6 @@
 ---
+subtitle: "You’re about to change tack. Compare the two ways of bringing the sail across the boat and work out when to move to the other side."
+description: "Compare tacking and gybing, with a focus on steering, sail handling and crew movement through each turn."
 title: Tacking and gybing
 weight: 3
 display_reading_time: true

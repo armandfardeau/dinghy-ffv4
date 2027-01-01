@@ -26,14 +26,11 @@
 {{ if $branch }}
   <h2 id="series" data-quick="{{ .Page.Title }}">{{ cond $fr "Quiz ciblé" "Targeted quiz" }}</h2>
 {{ else if eq $id "quiz" }}
-  <details>
-    <summary>{{ cond $fr "Changer de série" "Choose a set" }}</summary>
-    <a href="{{ .Page.RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a>
-    {{ partial "practice-topics.html" .Page }}
-  </details>
+  <h2>{{ cond $fr "Choisir une série" "Choose a set" }}</h2>
+  {{ partial "practice-topics.html" .Page }}
   <h2 id="series" data-quick="{{ cond $fr "Quiz rapide" "Quick quiz" }}"></h2>
 {{ end }}
-<form class="sailing-quiz" data-exercise="{{ $id }}" autocomplete="off" {{ with $branch }}data-skill="{{ . }}"{{ end }}
+<form id="{{ $id }}" class="sailing-quiz" data-exercise="{{ $id }}" autocomplete="off" {{ with $branch }}data-skill="{{ . }}"{{ end }}
       data-right="{{ cond $fr "Bonne réponse" "Correct" }}"
       data-wrong="{{ cond $fr "À revoir" "Review" }}"
       data-grade="{{ cond $fr "Indiquez vos points sous chaque correction, puis validez le score." "Mark each answer below its explanation, then confirm your score." }}"
@@ -83,4 +80,4 @@
 {{ with $branch }}
   <p><a href="{{ relref $.Page "/docs/annexes/skill-tree" }}#{{ . }}">{{ cond $fr "Retour à la branche" "Back to branch" }}</a></p>
 {{ end }}
-<a href="{{ relref .Page "/docs/annexes/training" }}">{{ cond $fr "Tous les entraînements" "All practice activities" }}</a>
+<a href="{{ relref .Page "/docs/annexes/training" }}">{{ cond $fr "Suivi des compétences" "Skills tracking" }}</a>

@@ -1,6 +1,7 @@
 ---
-seoTitle: "Formation du vent et échelle de Beaufort"
 description: "Comprenez le rôle de la pression et de la force de Coriolis dans le vent et retrouvez les degrés de l’échelle de Beaufort."
+seoTitle: "Formation du vent et échelle de Beaufort"
+subtitle: "Pourquoi le vent suit-il souvent les isobares ? Découvrez les forces qui orientent le vent, puis apprenez à estimer sa force en observant la mer."
 title: "Le vent"
 weight: 2
 display_reading_time: true

@@ -1,6 +1,7 @@
 ---
-seoTitle: "Vent réel, vent vitesse et vent apparent en voile"
 description: "Distinguez vent réel, vent vitesse et vent apparent à l’aide de schémas adaptés à la navigation en dériveur."
+seoTitle: "Vent réel, vent vitesse et vent apparent en voile"
+subtitle: "À bord, la girouette tourne quand le dériveur accélère. Construisez le vent apparent à l’aide de flèches pour voir ce qui change avec la vitesse et le courant."
 title: "💨 Les vents"
 weight: 1
 navigation:
@@ -17,7 +18,7 @@ Très rapidement, voici quelques-unes de ses caractéristiques qui vont nous s
 ## Le vecteur
 
 {{< columns >}}
-{{< figure caption="Vecteurs" src="images/vectors.png" >}}
+{{< figure caption="Vecteurs" src="images/vectors.png" alt="Direction et intensité du vent représentées par des flèches" >}}
 <--->
 
 - La longueur du vecteur est proportionnelle à la force du vent

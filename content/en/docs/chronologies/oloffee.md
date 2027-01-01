@@ -1,4 +1,6 @@
 ---
+subtitle: "As you approach the leeward mark, prepare for the next beat. Follow the transition from running to sailing close-hauled, coordinating the tiller and mainsheet."
+description: "Review how the helm, sail trim and crew weight work together when heading up around a mark."
 title: Heading up at a mark
 weight: 3
 display_reading_time: true

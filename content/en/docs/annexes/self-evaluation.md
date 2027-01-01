@@ -1,4 +1,6 @@
 ---
+seoTitle: "Dinghy sailing skills self-assessment"
+description: "Assess your dinghy sailing skills and identify what to practise during your next session."
 title: Self-evaluation
 weight: 1
 BookToC: false

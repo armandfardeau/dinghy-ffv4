@@ -1,6 +1,7 @@
 ---
-seoTitle: "Comment avance un dériveur ? Forces et équilibre"
 description: "Comprenez comment la voile, la coque et la dérive interagissent pour faire avancer le bateau et maintenir son équilibre."
+seoTitle: "Comment avance un dériveur ? Forces et équilibre"
+subtitle: "Comment un dériveur peut-il remonter au vent ? Repérez les points où l’air et l’eau agissent sur le bateau pour comprendre ce qui le fait avancer et pencher."
 title: "⚖️ Mécanique du Dériveur"
 weight: 1
 display_reading_time: true

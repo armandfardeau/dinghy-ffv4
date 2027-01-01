@@ -5,17 +5,21 @@
 {{- $caption := .Get "caption" | default (.Get "title") -}}
 {{- $alt := .Get "alt" | default $caption -}}
 {{- $raster := and $image (ne $image.MediaType.SubType "svg") (ne $image.MediaType.SubType "svg+xml") -}}
+{{- $hero := and .Page.IsHome (eq $src "images/laser-solo.jpg") -}}
 <figure>
   {{- if $raster }}
   <a href="{{ $src }}">
     <picture>
+      {{- if $hero }}
+        <source type="image/avif" srcset="{{ "images/laser-solo-480.avif" | relURL }} 480w, {{ "images/laser-solo-800.avif" | relURL }} 800w, {{ "images/laser-solo-1280.avif" | relURL }} 1280w" sizes="(max-width: 48rem) 95vw, 48rem">
+      {{- end }}
       {{- if and (ne $image.MediaType.SubType "gif") (gt $image.Width 480) }}
         {{- $width := math.Min 1280 $image.Width | int }}
         {{- $large := $image.Resize (printf "%dx webp q86" $width) }}
         {{- $small := $image.Resize "480x webp q86" }}
         <source type="image/webp" srcset="{{ $small.RelPermalink }} 480w, {{ $large.RelPermalink }} {{ $width }}w" sizes="(max-width: 48rem) 95vw, 48rem">
       {{- end }}
-      <img src="{{ $src }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $alt }}" decoding="async"{{ if .Ordinal }} loading="lazy"{{ end }}>
+      <img src="{{ $src }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $alt }}" decoding="async"{{ if $hero }} fetchpriority="high"{{ else if .Ordinal }} loading="lazy"{{ end }}>
     </picture>
   </a>
   {{- else }}

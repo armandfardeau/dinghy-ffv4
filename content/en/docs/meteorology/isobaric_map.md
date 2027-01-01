@@ -1,4 +1,6 @@
 ---
+subtitle: "Locate your sailing area on the chart before you launch. Use the shape and spacing of the isobars to estimate wind direction and strength."
+description: "Learn to read isobars on a weather chart and relate pressure patterns to wind at sea."
 title: Isobaric map
 weight: 7
 display_reading_time: true

@@ -1,5 +1,6 @@
 ---
 description: "Suivez les changements de vent, de nuages et de précipitations au passage d’une perturbation."
+subtitle: "Sur la côte bretonne, le ciel se couvre et le vent tourne. Suivez le passage des fronts pour remettre dans l’ordre les changements observés depuis la côte."
 title: "Temps associé à une perturbation"
 weight: 6
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+subtitle: "Pourquoi faut-il parfois tirer sur la barre pour garder un cap constant ? Examinez comment la position des forces fait tourner ou incliner le bateau."
 seoTitle: "Gîte et équilibre du dériveur"
 description: "Visualisez les centres de gravité et de carène pour comprendre comment le déplacement de l’équipage modifie l’équilibre du dériveur."
 title: "Les équilibres"

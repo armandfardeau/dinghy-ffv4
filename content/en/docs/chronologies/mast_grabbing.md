@@ -1,4 +1,6 @@
 ---
+subtitle: "Where should an instructor stop when helping to right a capsized dinghy? Picture the path of the masthead as the boat comes upright."
+description: "Learn why an instructor might assist a capsized dinghy by lifting the mast and what hazards this involves."
 title: Taking the mast
 weight: 5
 display_reading_time: true

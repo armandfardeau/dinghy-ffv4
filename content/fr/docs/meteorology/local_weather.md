@@ -1,4 +1,5 @@
 ---
+subtitle: "Pourquoi le vent change-t-il en doublant une pointe ou en longeant une plage ? Examinez les effets du relief et du réchauffement du littoral sur votre bord."
 seoTitle: "Brise thermique en bord de mer, effets de site et grains"
 description: "Comment se forme une brise thermique côtière ? Comparez le jour et la nuit et repérez les effets du relief sur le vent."
 title: "Météorologie locale"
