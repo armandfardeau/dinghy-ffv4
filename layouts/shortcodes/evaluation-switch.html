@@ -9,7 +9,11 @@
     </a>
   {{- end -}}
 </nav>
-<p><a href="{{ relref .Page "/docs/annexes/training" }}">← {{ cond $fr "Tous les entraînements" "All practice activities" }}</a></p>
-{{ with resources.Get "skill-events.js" | minify | fingerprint }}
-<script defer src="{{ .RelPermalink }}"></script>
+{{ if .Page.HasShortcode "progress" }}
+  <p><a href="{{ relref .Page "/docs/annexes/training" }}">← {{ cond $fr "Suivi des compétences" "Skills tracking" }}</a></p>
+{{ else }}
+  <p><a href="{{ relref .Page "/docs/annexes/progress" }}">← {{ cond $fr "Ma progression" "My progress" }}</a></p>
+  {{ with resources.Get "skill-events.js" | minify | fingerprint }}
+    <script defer src="{{ .RelPermalink }}"></script>
+  {{ end }}
 {{ end }}

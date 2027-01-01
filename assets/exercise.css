@@ -52,3 +52,26 @@
 .sailing-quiz textarea { width: 100%; resize: vertical; }
 .sailing-quiz { margin-bottom: 1.5rem; }
 .sailing-quiz input, .sailing-quiz textarea, .sailing-quiz select { scroll-margin-top: 5rem; }
+
+.markdown .practice-topics ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    padding: 0;
+    list-style: none;
+}
+.markdown .practice-topics li { margin: 0; }
+.markdown .practice-topics a {
+    display: block;
+    padding: .6rem .85rem;
+    border-radius: 1.5rem;
+    background: #edf6fb;
+    color: #174966;
+    font-weight: 600;
+    font-size: .9rem;
+}
+.markdown .practice-topics a:hover,
+.markdown .practice-topics a:focus-visible {
+    color: white;
+    background: #154764;
+}

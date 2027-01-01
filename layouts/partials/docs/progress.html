@@ -4,7 +4,7 @@
          data-empty="{{ cond $fr "Aucun exercice terminé." "No activities completed." }}"
          data-unassessed="{{ cond $fr "Non évalué" "Not assessed" }}"
          data-review="{{ cond $fr "À revoir" "Review" }}">
-  <h2>{{ cond $fr "Ma progression" "My progress" }}</h2>
+  <h2>{{ cond $fr "Bilan par compétence" "Results by skill" }}</h2>
   <p>{{ cond $fr "Pour préparer votre prochaine séance, ouvrez une branche et choisissez un geste à travailler." "Open a branch and choose a skill to practise next time on the water." }}</p>
   {{ $tree := .Site.GetPage "/docs/annexes/skill-tree" }}
   {{ $branches := newScratch }}
@@ -49,10 +49,14 @@
     <button type="button">{{ cond $fr "Confirmer la suppression" "Confirm deletion" }}</button>
   </details>
   <template id="question-catalog">
+    {{ partial "practice-topics.html" . }}
+    {{ range hugo.Data.skills }}
+      <a data-topic="{{ .id }}" href="{{ relref $ (print "/docs/annexes/training-" .id) }}">{{ index . $.Lang }}</a>
+    {{ end }}
     {{ range $id, $questions := index hugo.Data.exercises .Lang }}
       {{ $lesson := cond (eq $id "quiz") "quiz" "examens" }}
       {{ with $.Site.GetPage (printf "/docs/annexes/%s" $lesson) }}
-        <a data-set="{{ $id }}" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <a data-set="{{ $id }}" href="{{ .RelPermalink }}{{ if ne $id "quiz" }}#{{ $id }}{{ end }}">{{ .Title }}</a>
       {{ end }}
       {{ range $questions }}
         {{ $q := . }}

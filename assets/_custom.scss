@@ -362,3 +362,43 @@ figure {
     }
   }
 }
+
+.training-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+
+  @media (max-width: 46rem) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.markdown a.training-card {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding: 0 1rem 1.25rem;
+  overflow: hidden;
+  border: 1px solid #b6ccd6;
+  border-radius: .8rem;
+  color: inherit;
+
+  img {
+    width: calc(100% + 2rem);
+    max-width: none;
+    height: auto;
+    margin: 0 -1rem .5rem;
+  }
+
+  h2 { margin: 0; font-size: 1.25rem; }
+  strong { margin-top: auto; padding-top: .5rem; color: #145d80; }
+
+  &:hover, &:focus-visible {
+    border-color: #145d80;
+    box-shadow: 0 .25rem .8rem rgba(20, 71, 100, .14);
+    text-decoration: none;
+    strong { text-decoration: underline; }
+  }
+}
+
+.training-credits { display: block; margin-top: 1rem; }

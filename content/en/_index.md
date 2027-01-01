@@ -8,7 +8,7 @@ BookToC: false
 {{< figure caption="Lasers in competition in Portugal" src="images/laser-solo.jpg" >}}
 
 {{< wrapper "home_menu" >}}
-    {{< button_link title="Where do I stand?" relref="/docs/annexes/self-evaluation" class="book-btn" >}}
+    {{< button_link title="Where do I stand?" relref="/docs/annexes/progress" class="book-btn" >}}
     {{< button_link title="Plan a sail" relref="/docs/annexes/passage" class="book-btn" >}}
 {{< /wrapper >}}
 

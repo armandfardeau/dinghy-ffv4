@@ -1,5 +1,5 @@
 ---
-title: "FFVoile Level 4 practice"
+title: "Skills tracking"
 description: "Check your knowledge, review the lessons you need and prepare for your next dinghy session."
 BookToC: false
 ---
