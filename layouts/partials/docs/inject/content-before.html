@@ -1,3 +1,4 @@
+{{ if not .IsHome }}
 <div class="top">
     <div class="intro">
         {{ if .Title }}
@@ -11,8 +12,4 @@
     <span class="reading_time">{{ partial "docs/reading_time.html" . }}</span>
     {{ end }}
 </div>
-{{ if .IsHome }}
-  {{ with .Site.GetPage "/docs/annexes/training" }}
-    <a class="book-btn" href="{{ .RelPermalink }}">{{ .Title }}</a>
-  {{ end }}
 {{ end }}
