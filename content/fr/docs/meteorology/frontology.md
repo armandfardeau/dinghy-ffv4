@@ -8,7 +8,6 @@ navigation:
   - "/docs/meteorology"
   - "/docs/meteorology/weather_associated_with_a_perturbation"
 ---
-# Frontologie
 
 ## Le front
 C'est une région de la troposphère constituant une zone de transition dynamique et thermique entre deux masses d'air différentes par leurs caractéristiques (Source : Météo-France).
