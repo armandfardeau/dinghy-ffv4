@@ -1,4 +1,6 @@
 ---
+subtitle: "The dinghy is on its side or fully inverted. How do the positions of the boat and crew affect the way you right it?"
+description: "Review how to right a capsized dinghy and what to check before resuming your sail."
 title: Righting a dinghy
 weight: 1
 ---

@@ -1,4 +1,7 @@
 ---
+subtitle: "The wind indicator swings as the dinghy accelerates. Draw the apparent wind with arrows to see how boat speed and current affect what you feel on board."
+seoTitle: "True wind and apparent wind in dinghy sailing"
+description: "Use vector diagrams to distinguish true wind, boat-induced wind and apparent wind in dinghy sailing."
 title: 💨 The winds
 weight: 1
 display_reading_time: true
@@ -13,7 +16,7 @@ To represent the wind, we use a mathematical tool: the vector. Here are some of 
 ## The vector
 
 {{< columns >}}
-{{< figure caption="Vectors" src="images/vectors.png" >}}
+{{< figure caption="Vectors" src="images/vectors.png" alt="Wind direction and strength shown by arrows" >}}
 <--->
 
 - The length of the vector is proportional to the strength of the wind

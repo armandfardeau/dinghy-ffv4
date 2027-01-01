@@ -1,4 +1,6 @@
 ---
+subtitle: "Two boats are crossing near the harbour. Practise interpreting their courses, day shapes and sound signals to understand the situation."
+description: "Work through crossing situations in a dinghy and explain your decisions using the tracks of both boats."
 title: "Working through COLREG encounters"
 practice: 6
 weight: 26

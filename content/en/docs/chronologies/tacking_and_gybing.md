@@ -1,4 +1,6 @@
 ---
+subtitle: "You’re about to change tack. Compare the two ways of bringing the sail across the boat and work out when to move to the other side."
+description: "Compare tacking and gybing, with a focus on steering, sail handling and crew movement through each turn."
 title: Tacking and gybing
 weight: 3
 display_reading_time: true
@@ -40,7 +42,5 @@ In supervised light-air practice, watch how crew movement helps the turn and rec
 {{< youtubestart BR6ec_nPWbw 46 >}}
 
 In light air, watch when the boat returns to level trim. When racing check rule 42 limits before practising roll techniques.
-
-[Coordinating helm and crew in a double]({{< relref "/docs/chronologies/equipage" >}})
 
 Before tacking, [agree on roles and calls]({{< relref "/docs/chronologies/equipage" >}}) and check [crew position]({{< relref "/docs/settings/positions" >}}).

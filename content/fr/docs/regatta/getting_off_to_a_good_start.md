@@ -1,4 +1,5 @@
 ---
+subtitle: "Vous êtes sur la ligne au signal, mais les bateaux voisins vous déventent. Observez les départs filmés pour repérer où trouver de l’air libre et de la place pour accélérer."
 title: "Prendre un bon départ"
 weight: 1
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+subtitle: "Depuis le dériveur, vous reconnaissez deux points fixes sur la côte. Utilisez leurs relèvements pour vous situer sur la carte et préparer la route du retour."
 title: "Se positionner et construire une route sur carte"
 practice: 5
 weight: 25

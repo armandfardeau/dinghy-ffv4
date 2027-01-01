@@ -1,4 +1,5 @@
 ---
+subtitle: "Un penon se soulève, l’autre reste horizontal. Apprenez à lire ces deux indices pour visualiser le trajet de l’air sur chaque face de la voile."
 title: "Les écoulements"
 weight: 1
 display_reading_time: true

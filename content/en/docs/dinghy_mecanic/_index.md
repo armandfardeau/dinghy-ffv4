@@ -1,4 +1,7 @@
 ---
+subtitle: "How can a dinghy sail upwind? Locate where air and water act on the boat to understand what drives it forward and makes it heel."
+seoTitle: "How a dinghy sails – Forces and balance"
+description: "Explore how sails, hull and centreboard work together to drive a dinghy forward and keep it balanced."
 title: ⚖️ Dinghy Mechanics
 weight: 1
 display_reading_time: true

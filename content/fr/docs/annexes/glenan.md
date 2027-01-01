@@ -1,4 +1,5 @@
 ---
+subtitle: "Vous envisagez une escale à Bananec. Préparez un itinéraire qui respecte les habitats fragiles et les conditions locales d’accès au rivage."
 title: "Préserver les milieux de l’archipel des Glénan"
 practice: 10
 weight: 30

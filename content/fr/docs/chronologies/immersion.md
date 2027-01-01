@@ -1,4 +1,5 @@
 ---
+subtitle: "Si le bateau se retourne, comment le froid et les bouts à bord peuvent-ils gêner l’équipage ? Examinez ces risques dès la préparation à terre."
 title: "Prévenir le froid, l’épuisement et le coincement"
 practice: 3
 weight: 23

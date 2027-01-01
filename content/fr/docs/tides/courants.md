@@ -1,4 +1,5 @@
 ---
+subtitle: "Vous visez une bouée, mais le courant vous décale. À partir de l’heure de passage, trouvez la bonne flèche sur la carte et tracez votre déplacement sur le fond."
 title: "Tracer la route fond et compenser le courant"
 practice: 4
 weight: 24

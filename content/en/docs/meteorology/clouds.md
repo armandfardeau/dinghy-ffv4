@@ -1,4 +1,6 @@
 ---
+subtitle: "Some clouds spread into layers while others grow into towers. See how their shape and height relate to the way air cools."
+description: "Explore how clouds form and learn to classify them by altitude and appearance."
 title: Clouds
 weight: 4
 display_reading_time: true

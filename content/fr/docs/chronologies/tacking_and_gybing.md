@@ -1,4 +1,5 @@
 ---
+subtitle: "Vous changez d’amure. Comparez les deux façons de faire passer la voile d’un bord à l’autre et repérez le moment où vous devez changer de côté."
 seoTitle: "Virement et empannage en dériveur"
 description: "Comparez les deux changements d’amure, le rôle de la barre et la coordination des équipiers à chaque étape."
 title: "Virement et Empannage"
@@ -44,7 +45,5 @@ Par petit temps et sous supervision, observez comment le déplacement de l’éq
 {{< youtubestart BR6ec_nPWbw 46 >}}
 
 En petit temps, repérez le moment où le bateau revient à plat. En course, vérifiez les limites de la règle 42 avant de travailler les bascules.
-
-[Coordonner le barreur et l’équipier en double]({{< relref "/docs/chronologies/equipage" >}})
 
 Avant de virer, [répartissez les rôles et les annonces]({{< relref "/docs/chronologies/equipage" >}}) puis vérifiez le [placement de l’équipage]({{< relref "/docs/settings/positions" >}}).

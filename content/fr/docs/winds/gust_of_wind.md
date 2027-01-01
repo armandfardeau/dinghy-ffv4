@@ -1,4 +1,5 @@
 ---
+subtitle: "Une zone plus sombre approche sur l’eau. Suivez l’évolution du vent apparent entre l’arrivée de la risée et le moment où le dériveur prend de la vitesse."
 seoTitle: "Qu’est-ce qu’une risée ? Vent apparent et réglages en dériveur"
 description: "Comparez les effets d’une risée au près et au portant. Les tableaux détaillent le rôle de la barre, des écoutes et de l’équipage."
 title: "Passage d’une risée"

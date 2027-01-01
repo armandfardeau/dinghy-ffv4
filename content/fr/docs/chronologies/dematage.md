@@ -1,4 +1,5 @@
 ---
+subtitle: "Le mât est tombé. Quelles informations transmettre au bateau de sécurité avant d’envisager un remorquage ?"
 title: "Remorquage à la voile après un démâtage"
 weight: 6
 display_reading_time: true

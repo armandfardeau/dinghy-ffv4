@@ -1,4 +1,6 @@
 ---
+subtitle: "How far should you sail before tacking for the mark? Plot the laylines and see how they move when the wind shifts."
+description: "Visualise laylines and decide when to tack for the windward mark in a dinghy race."
 title: Laylines
 weight: 4
 display_reading_time: true

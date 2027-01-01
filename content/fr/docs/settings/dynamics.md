@@ -1,4 +1,5 @@
 ---
+subtitle: "Vous voulez aplatir la voile ou modifier l’ouverture de sa chute ? Repérez le rôle de chaque commande et observez ce qui change quand vous la reprenez."
 title: "Les réglages dynamiques"
 weight: 1
 display_reading_time: true

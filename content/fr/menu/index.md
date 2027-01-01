@@ -4,7 +4,7 @@ headless: true
 
 - [**Tous les cours**]({{< relref "/docs" >}})
 
-- [**S’entraîner au niveau 4**]({{< relref "/docs/annexes/training" >}})
+- [**🎯 Suivi des compétences**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})
     - [Circulation générale]({{<relref"/docs/meteorology/general_circulation">}})
@@ -63,8 +63,6 @@ headless: true
     {{< workshops "sidebar" >}}
 
 - **➡️ Annexes**
-    - [S’auto-évaluer par niveau]({{<relref"/docs/annexes/self-evaluation">}})
-    - [S’auto-évaluer par compétence]({{<relref"/docs/annexes/skill-tree">}})
     - [Préparer une sortie]({{<relref"/docs/annexes/passage">}})
     - [Enseigner en anglais]({{< relref "/docs/annexes/teaching-in-english" >}})
     - [Comment gréer un laser]({{<relref"/docs/annexes/laser_rigging">}})

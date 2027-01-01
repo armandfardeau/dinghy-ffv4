@@ -1,4 +1,5 @@
 ---
+subtitle: "À cinq minutes du départ, tous les regards se tournent vers le bateau comité. Suivez les pavillons pour caler votre compte à rebours et reconnaître un rappel."
 seoTitle: "Pavillons de régate et signaux de départ"
 description: "Identifiez les pavillons de la procédure de départ et distinguez le rappel individuel du rappel général grâce aux illustrations."
 title: "Les pavillons de régates"

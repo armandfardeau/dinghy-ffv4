@@ -1,4 +1,5 @@
 ---
+subtitle: "À quelle heure faudra-t-il faire demi-tour ? À partir d’un bulletin fictif, préparez un briefing qui tient compte du vent prévu et de votre vitesse de retour."
 title: "Transformer un bulletin en stratégie de navigation"
 practice: 11
 weight: 31

@@ -1,4 +1,7 @@
 ---
+subtitle: "Why does the tide rise farther on some days? Connect changes in tidal range to the positions of the Earth, Moon and Sun."
+seoTitle: "Understanding tides for sailing"
+description: "Learn the terms used in tide tables and the reference levels needed to understand changes in sea level."
 title: 🌊 The tides
 weight: 1
 display_reading_time: true
@@ -68,7 +71,5 @@ Situation A is **syzygy** while situation B is **quadrature**.
 
 **The quadrature** is the position of the stars such that their actions **cancel**, that is to say an Earth-Moon-Sun set at right angle. This corresponds to the **dead period**.
 {{< /columns >}}
-
-[Plotting ground track and compensating for current]({{< relref "/docs/tides/courants" >}})
 
 To plan a passage, [estimate the tidal height]({{< relref "/docs/tides/water_height_calculation" >}}) and [allow for the current on your course]({{< relref "/docs/tides/courants" >}}).

@@ -1,4 +1,5 @@
 ---
+subtitle: "Your English-speaking crew member is learning to tack. Practise demonstrating a movement, giving a short instruction and checking that it was understood."
 title: "Teaching in English"
 description: "Use short instructions in a dinghy sailing lesson, check understanding and practise a tacking dialogue with French-speaking sailors."
 ---

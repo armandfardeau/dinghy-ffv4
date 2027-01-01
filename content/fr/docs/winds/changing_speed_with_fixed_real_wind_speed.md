@@ -1,4 +1,5 @@
 ---
+subtitle: "Le vent réel reste stable, mais le bateau ralentit dans une vague. Comparez le près et le portant pour savoir comment reprendre le réglage des voiles."
 title: "Changement de vitesse à vent réel fixé"
 weight: 2
 navigation:
@@ -16,9 +17,9 @@ Que se passe t-il lorsqu’un dériveur accélère et lorsqu’il ralentit ?
 ## Allure de près
 
 {{< columns >}}
-{{< figure caption="Vecteurs" src="../images/pres-serre.svg" >}}
+{{< figure caption="Vecteurs" src="../images/pres-serre.svg" alt="Vent apparent au près serré" >}}
 <--->
-{{< figure caption="Vecteurs" src="../images/pres-abattu.svg" >}}
+{{< figure caption="Vecteurs" src="../images/pres-abattu.svg" alt="Vent apparent en abattant au près" >}}
 {{< /columns >}}
 Au près, si on accélère, le vent apparent augmente et refuse.
 Pour garder le bon réglage: il faut border ou abattre.
@@ -26,14 +27,14 @@ Pour garder le bon réglage: il faut border ou abattre.
 ## Allure portante
 
 {{< columns >}}
-{{< figure caption="Vecteurs" src="../images/largue.svg" >}}
+{{< figure caption="Vecteurs" src="../images/largue.svg" alt="Vent apparent au largue" >}}
 <--->
-{{< figure caption="Vecteurs" src="../images/largue-abattu.svg" >}}
+{{< figure caption="Vecteurs" src="../images/largue-abattu.svg" alt="Vent apparent au grand largue" >}}
 {{< /columns >}}
 Au portant, si on accélère, le vent apparent augmente et refuse.
 Plus le dériveur est rapide, on peut avoir un vent apparent très lofé au portant.
 {{< columns >}}
-{{< figure caption="Vecteurs" src="../images/vent-arriere.svg" >}}
+{{< figure caption="Vecteurs" src="../images/vent-arriere.svg" alt="Vent apparent au vent arrière" >}}
 <--->
 Plus on avance au vite au vent arrière, plus le vent apparent est faible.
 {{< /columns >}}

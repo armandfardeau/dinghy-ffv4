@@ -1,4 +1,5 @@
 ---
+subtitle: "À l’approche de la bouée sous le vent, préparez le prochain bord de près. Suivez le passage de la descente à la remontée au vent en coordonnant barre et écoute."
 title: "L'oloffée à la bouée"
 weight: 3
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+subtitle: "Que se passe-t-il entre le signal de départ et l’arrivée ? Découvrez les formats de course et suivez le parcours des concurrents d’une bouée à l’autre."
 seoTitle: "Qu’est-ce qu’une régate à la voile ? Départ, parcours et règles"
 description: "Découvrez comment se déroule une régate en dériveur, du premier signal au passage des bouées. Comparez les parcours illustrés et les grades des épreuves."
 title: "🏁 La régate"

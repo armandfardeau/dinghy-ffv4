@@ -1,4 +1,7 @@
 ---
+subtitle: "Swell can roll in from the side as you sail upwind. Trace waves back to where they formed to understand why their direction can differ from the local wind."
+seoTitle: "What is the difference between wind waves and swell?"
+description: "Distinguish swell from local wind waves and explore how fetch affects wave formation and energy transfer."
 title: The waves and the swell
 weight: 9
 display_reading_time: true
@@ -9,14 +12,14 @@ navigation:
   - "/docs/meteorology/weather_report"
 ---
 
-# Definitions
+## Definitions
 
 - Swell: sea of wind that has left its generating area
 - Wave: sea of local wind
 - The fetch is the distance over which the wind acts to create the waves.
 - Wave length: distance between two crests of a wave train
 
-# Formation
+## Formation
 {{< columns >}}
 {{< figure caption="Birth of swell and waves" src="../images/waves-birth.jpg" >}}
 <--->
@@ -31,7 +34,7 @@ As soon as the sea depth is less than about twice the height of the waves, they 
 The height (from trough to crest) of a wave is a statistical height.
 Example: we take a series of 100 waves. On these 100 waves we keep only the 33 highest (the third). We average the height of these 33 waves and it is the "reference" height. It is sometimes noted H1/3.
 
-# Energy of the wave
+## Energy of the wave
 {{< columns >}}
 {{< figure caption="Wave displacement" src="../images/wave-energy.png" >}}
 <--->

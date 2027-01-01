@@ -1,4 +1,5 @@
 ---
+subtitle: "Comment garder le bateau de sécurité à distance de la plage tout en pouvant le ramener à terre ? Suivez les deux lignes de mouillage sur les schémas."
 seoTitle: "Mouillage du bateau de sécurité"
 description: "Repérez sur les schémas les rôles respectifs du mouillage avant et du mouillage arrière du bateau de sécurité."
 title: "Annexe: Mouiller son bateau de sécurité"

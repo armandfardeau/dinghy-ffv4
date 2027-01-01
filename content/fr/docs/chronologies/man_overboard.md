@@ -1,4 +1,5 @@
 ---
+subtitle: "Un équipier tombe à l’eau. Comment le garder en vue pendant que le bateau manœuvre pour le rejoindre ?"
 title: "Homme à la mer"
 weight: 5
 display_reading_time: true

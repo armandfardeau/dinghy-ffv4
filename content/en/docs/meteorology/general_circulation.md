@@ -1,4 +1,6 @@
 ---
+subtitle: "Trace how air moves between warm and cold regions of the Earth to see why prevailing winds vary with latitude."
+description: "See how uneven heating of the Earth drives atmospheric circulation and prevailing winds."
 weight: 1
 title: "General circulation"
 display_reading_time: true
@@ -8,7 +10,6 @@ navigation:
   - "/docs/meteorology/wind"
 ---
 
-# General Circulation
 
 ## Explanation of temperature differences on earth
 
