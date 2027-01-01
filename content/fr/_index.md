@@ -11,7 +11,7 @@ display_share_buttons: true
 {{< figure caption="Laséristes en compétition au Portugal" src="images/laser-solo.jpg" >}}
 
 {{< wrapper "home_menu" >}}
-    {{< button_link title="Où en suis-je ?" relref="/docs/annexes/self-evaluation" class="book-btn" >}}
+    {{< button_link title="Où en suis-je ?" relref="/docs/annexes/progress" class="book-btn" >}}
     {{< button_link title="Préparer une sortie" relref="/docs/annexes/passage" class="book-btn" >}}
 {{< /wrapper >}}
 

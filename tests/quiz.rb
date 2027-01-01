@@ -52,7 +52,24 @@ criteria.each do |branch, items|
 end
 %w[fr en].each do |lang|
   prefix = lang == "fr" ? "" : "en/"
-  dashboard = File.read("#{root}/#{prefix}docs/annexes/training/index.html")
+  base = "#{root}/#{prefix}docs/annexes"
+  training = File.read("#{base}/training/index.html")
+  dashboard = File.read("#{base}/progress/index.html")
+  home = File.read("#{root}/#{prefix}index.html")
+  abort "Missing progress shortcut #{lang}" unless home.include?("/#{prefix}docs/annexes/progress/")
+  abort "Dashboard still on training page" if training.include?("practice-history")
+  cards = training.scan(%r{class=["']?training-card["']? href=["']?[^ >]+/annexes/(\w+)/}).flatten
+  abort "Wrong training cards #{lang}" unless cards == %w[quiz examens progress]
+  cards.each do |page|
+    abort "Missing photo #{page}" unless File.file?("#{root}/training/#{page}.jpg")
+  end
+  %w[self-evaluation skill-tree].each do |view|
+    abort "Missing assessment #{view}" unless dashboard.include?("/#{prefix}docs/annexes/#{view}/")
+    abort "Assessment in menu #{view}" if home.include?("/#{prefix}docs/annexes/#{view}/")
+  end
+  %w[weather handling tides racing].each do |topic|
+    abort "Missing replay for #{topic}" unless dashboard.include?("/#{prefix}docs/annexes/quiz/?topic=#{topic}")
+  end
   criteria.each do |branch, items|
     ids = items.map { |item| item.sub("_section_", "_section") }.join(" ")
     abort "Wrong checklist #{lang}/#{branch}" unless dashboard.include?(%Q(data-items="#{ids}"))

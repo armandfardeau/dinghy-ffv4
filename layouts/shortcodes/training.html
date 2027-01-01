@@ -1,24 +1,25 @@
 {{ $fr := eq .Page.Lang "fr" }}
-<div class="training">
-  <h2>{{ cond $fr "Choisir un parcours" "Choose a path" }}</h2>
-  <p><a href="{{ relref .Page "/docs/annexes/skill-tree" }}">{{ cond $fr "Par compétence" "By skill" }}</a> ·
-  <a href="{{ relref .Page "/docs/annexes/self-evaluation" }}">{{ cond $fr "Par niveau" "By level" }}</a> ·
-  <a href="#practice-history">{{ cond $fr "Ma progression" "My progress" }}</a></p>
-  <ul>{{ range hugo.Data.skills }}
-    <li><a data-topic="{{ .id }}" href="{{ relref $.Page (print "/docs/annexes/training-" .id) }}">{{ index . $.Page.Lang }}</a></li>
-  {{ end }}</ul>
-  {{ with .Site.GetPage "/docs/annexes/quiz" }}
-  <h2><a href="{{ .RelPermalink }}">{{ cond $fr "Quiz rapide" "Quick quiz" }}</a></h2>
-  <p>{{ .Description }}</p>
-  {{ end }}
-  <h2>{{ cond $fr "Réviser par thème" "Practise by topic" }}</h2>
-  {{ partial "practice-topics.html" .Page }}
-  {{ with .Site.GetPage "/docs/annexes/examens" }}
-  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-  <p>{{ .Description }}</p>
-  {{ end }}
-  {{ with .Site.GetPage "/docs/annexes/self-evaluation" }}
-  <h2><a href="{{ .RelPermalink }}">{{ cond $fr "Évaluer mes acquis sur l’eau" "Assess my skills on the water" }}</a></h2>
-  <p>{{ cond $fr "Choisissez un geste à montrer à votre moniteur et suivez vos acquis dans la grille." "Choose a skill to demonstrate to your instructor and update your checklist." }}</p>
+{{ $cards := slice
+  (dict "page" "quiz" "title" (cond $fr "Quiz rapide" "Quick quiz")
+    "text" (cond $fr "Répondez à 10 questions au hasard ou révisez un thème au choix." "Answer 10 random questions or practise a topic of your choice.")
+    "action" (cond $fr "Choisir un quiz" "Choose a quiz") "author" "Erwan Martin" "photo" "sHCQIXKs7fE")
+  (dict "page" "examens" "title" (cond $fr "Examens blancs" "Mock exams")
+    "text" (cond $fr "Prenez 15 minutes par sujet, puis évaluez vos réponses avec le corrigé." "Allow 15 minutes per paper, then mark your answers with the guide.")
+    "action" (cond $fr "Voir les sujets" "View papers") "author" "Keith Luke" "photo" "n17FzHpYrRk")
+  (dict "page" "progress" "title" (cond $fr "Ma progression" "My progress")
+    "text" (cond $fr "Consultez vos résultats et évaluez vos acquis par niveau ou par compétence." "Review your results and assess your skills by level or by skill.")
+    "action" (cond $fr "Voir mon bilan" "View my results") "author" "Vidar Nordli-Mathisen" "photo" "FzyPCvMLUyc")
+}}
+<div class="training-cards">
+  {{ range $cards }}
+    <a class="training-card" href="{{ relref $.Page (print "/docs/annexes/" .page) }}">
+      <img src="{{ printf "training/%s.jpg" .page | relURL }}" width="720" height="480" alt="">
+      <h2>{{ .title }}</h2>
+      <span>{{ .text }}</span>
+      <strong>{{ .action }} <span aria-hidden="true">→</span></strong>
+    </a>
   {{ end }}
 </div>
+<small class="training-credits">Photos · Unsplash ·
+  {{ range $i, $card := $cards }}{{ if $i }} · {{ end }}<a href="https://unsplash.com/photos/{{ .photo }}">{{ .author }}</a>{{ end }}
+</small>
