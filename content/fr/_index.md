@@ -1,34 +1,38 @@
 ---
 description: "Préparez le niveau 4 FFVoile en dériveur avec les cours de météo, réglages, manœuvres et régate. Évaluez vos acquis avant votre prochaine sortie."
 title: Cours théorique Niveau 4 FFV
-subtitle: "Vous voulez progresser en voile légère ? C'est par ici! 👇"
+subtitle: "Révisez la théorie, testez vos connaissances et préparez votre prochaine sortie."
 type: docs
 BookToC: false
 display_reading_time: false
 display_share_buttons: true
 ---
 
-{{< figure caption="Laséristes en compétition au Portugal" src="images/laser-solo.jpg" >}}
+{{< home-hero >}}
+{{< figure alt="Laséristes en compétition au Portugal" src="images/laser-solo.jpg" >}}
+{{< /home-hero >}}
 
-{{< wrapper "home_menu" >}}
-    {{< button_link title="Où en suis-je ?" relref="/docs/annexes/progress" class="book-btn" >}}
-    {{< button_link title="Préparer une sortie" relref="/docs/annexes/passage" class="book-btn" >}}
+{{< wrapper "home_menu home-actions" >}}
+  {{< home-card "/docs/annexes/training" "Suivi des compétences" "Choisissez les compétences à travailler." "🎯" >}}
+  {{< home-card "/docs/annexes/progress" "Où en suis-je ?" "Retrouvez vos résultats et vos objectifs." "📊" >}}
+  {{< home-card "/docs/annexes/passage" "Préparer une sortie" "Construisez votre programme sur l’eau." "⛵" >}}
 {{< /wrapper >}}
 
 ## Cours
+
 {{< wrapper "home_menu" >}}
-    {{< button_link title="🌦 Météo" relref="/docs/meteorology" class="book-btn" >}}
-    {{< button_link title="💨 Les vents" relref="/docs/winds" class="book-btn" >}}
-    {{< button_link title="⚖️ Mécanique du Dériveur" relref="/docs/dinghy_mecanic" class="book-btn" >}}
-    {{< button_link title="🛠 Les réglages" relref="/docs/settings" class="book-btn" >}}
-    {{< button_link title="🔂 Les chronologies" relref="/docs/chronologies" class="book-btn" >}}
-    {{< button_link title="🌊 Les marées" relref="/docs/tides" class="book-btn" >}}
-    {{< button_link title="🗺 Balisage et carte" relref="/docs/buoyage_system_and_map" class="book-btn" >}}
-    {{< button_link title="📖 Lexique de la voile" relref="/docs/annexes/glossary" class="book-btn" >}}
-    {{< button_link title="🏁 La régate" relref="/docs/regatta" class="book-btn" >}}
+  {{< home-card "/docs/meteorology" "Météo" "Lire un bulletin et anticiper les changements de temps." "🌦️" >}}
+  {{< home-card "/docs/winds" "Les vents" "Reconnaître les brises et les effets du relief." "💨" >}}
+  {{< home-card "/docs/dinghy_mecanic" "Mécanique du dériveur" "Comprendre les forces qui font avancer le bateau." "⚖️" >}}
+  {{< home-card "/docs/settings" "Les réglages" "Adapter la forme des voiles au vent." "🛠️" >}}
+  {{< home-card "/docs/chronologies" "Les chronologies" "Décomposer les manœuvres étape par étape." "🔂" >}}
+  {{< home-card "/docs/tides" "Les marées" "Calculer la hauteur d’eau à une heure donnée." "🌊" >}}
+  {{< home-card "/docs/buoyage_system_and_map" "Balisage et carte" "Identifier les marques et lire une carte marine." "🗺️" >}}
+  {{< home-card "/docs/annexes/glossary" "Lexique de la voile" "Retrouver le sens des termes nautiques." "📖" >}}
+  {{< home-card "/docs/regatta" "La régate" "Préparer le départ et connaître les règles de course." "🏁" >}}
 {{< /wrapper >}}
 
-## 📝 Ateliers et examens blancs {#ateliers-et-examens-blancs}
+## Ateliers et examens blancs {#ateliers-et-examens-blancs}
 
 {{< workshops >}}
 

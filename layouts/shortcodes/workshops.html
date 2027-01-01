@@ -17,7 +17,7 @@
 {{ if $sidebar }}<ul>{{ else }}<div class="home_menu" id="workshops">{{ end }}
   {{ range $workshops }}
     {{ if $sidebar }}<li>{{ end }}
-    <a{{ if not $sidebar }} class="book-btn"{{ end }} href="{{ .RelPermalink }}"><span aria-hidden="true">{{ index $icons .File.ContentBaseName | default "⛵" }}</span> {{ .Title }}</a>
+    <a{{ if not $sidebar }} class="home-card-workshop"{{ end }} href="{{ .RelPermalink }}"><span aria-hidden="true">{{ index $icons .File.ContentBaseName | default "⛵" }}</span> {{ .Title }}</a>
     {{ if $sidebar }}</li>{{ end }}
   {{ end }}
 {{ if $sidebar }}</ul>{{ else }}</div>{{ end }}
