@@ -21,6 +21,7 @@ jobs:
       - name: Run JavaScript tests
         run: node --test
   seo:
+    name: SEO, HTMLTest and Lighthouse CI
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -32,7 +33,26 @@ jobs:
           hugo-version: '0.173.2'
           dart-sass-version: '1.108.2'
       - run: hugo --minify
-      - run: ruby tests/seo.rb
+      - name: SEO linter
+        run: ruby tests/seo.rb
+      - name: Check internal links, fragments and assets with HTMLTest
+        run: |
+          curl -fsSL --retry 3 https://github.com/wjdp/htmltest/releases/download/v0.17.0/htmltest_0.17.0_linux_amd64.tar.gz -o htmltest.tar.gz
+          echo "775c597ee74899d6002cd2d93076f897f4ba68686bceabe2e5d72e84c57bc0fb  htmltest.tar.gz" | sha256sum --check
+          tar -xzf htmltest.tar.gz htmltest
+          ./htmltest
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Run Lighthouse CI
+        run: npx --yes @lhci/cli@0.15.1 autorun --failOnUploadFailure
+      - name: Save Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: lighthouse-reports/
+          retention-days: 14
   bump_version:
     permissions:
       contents: write

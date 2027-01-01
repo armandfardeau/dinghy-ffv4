@@ -5,6 +5,7 @@ root = ARGV.fetch(0, "public")
 base = "https://www.dinghyacademy.com/"
 pages = Dir.glob("#{root}/{,en/}{index.html,docs/**/index.html}")
 titles = {}
+descriptions = {}
 %w[index.html en/index.html docs/index.html en/docs/index.html].each do |path|
   abort "Missing #{path}" unless pages.include?(File.join(root, path))
 end
@@ -14,13 +15,22 @@ pages.each do |file|
   path = file.delete_prefix("#{root}/").delete_suffix("index.html")
   url = base + path
   lang = path.start_with?("en/") ? "en" : "fr"
-  title = html[%r{<title>(.*?)</title>}m, 1].to_s.strip
-  abort "Missing or duplicate title #{file}" if title.empty? || titles.key?(title)
+  abort "Expected one H1 in #{file}" unless html.scan(/<h1[\s>]/i).size == 1
+  page_titles = html.scan(%r{<title>(.*?)</title>}m).flatten
+  title = page_titles.first.to_s.strip
+  abort "Expected one non-empty title in #{file}" unless page_titles.one? && !title.empty?
+  abort "Duplicate title in #{file} and #{titles[title]}" if titles.key?(title)
   titles[title] = file
+
+  meta = html.scan(/<meta name=["']?description["']? content=(?:"([^"]*)"|'([^']*)'|([^\s>]+))/)
+  description = meta.first.to_a.compact.first.to_s.strip
+  abort "Expected one non-empty description in #{file}" unless meta.one? && !description.empty?
+  abort "Duplicate description in #{file} and #{descriptions[description]}" if descriptions.key?(description)
+  descriptions[description] = file
+
   links = html.scan(/<link [^>]+>/)
   canonical = links.grep(/rel=["']?canonical/).map { |link| link[/href=["']?([^"' >]+)/, 1] }
   abort "Canonical #{file}" unless canonical == [url]
-  abort "Description #{file}" unless html.match?(/<meta name=["']?description["']? content=["']?[^"' >]/)
   relative = path.delete_prefix("en/")
   expected = { "fr" => base + relative, "en" => base + "en/" + relative }
   locales = links.grep(/hreflang=/).map do |link|

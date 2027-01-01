@@ -1,0 +1,6 @@
+DirectoryPath: public
+CheckExternal: false
+# Sharing links let the visitor choose the recipient.
+CheckMailto: false
+# Decorative images may use alt="". Missing attributes still fail.
+IgnoreAltEmpty: true
