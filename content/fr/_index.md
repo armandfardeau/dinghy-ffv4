@@ -16,6 +16,9 @@ display_share_buttons: true
 {{< /wrapper >}}
 
 ## Cours
+
+[Choisir un parcours de révision]({{< relref "/docs" >}})
+
 {{< wrapper "home_menu" >}}
     {{< button_link title="🌦 Météo" relref="/docs/meteorology" class="book-btn" >}}
     {{< button_link title="💨 Les vents" relref="/docs/winds" class="book-btn" >}}

@@ -64,3 +64,5 @@ Change in wind direction **favorable** to the sailboat.
 Change in wind direction **unfavorable** to the sailboat
 {{< /tab >}}
 {{< /tabs >}}
+
+How does [a gust]({{< relref "/docs/winds/gust_of_wind" >}}) affect [sail trim]({{< relref "/docs/settings/dynamics" >}})?

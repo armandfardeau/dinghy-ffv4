@@ -70,3 +70,5 @@ La situation A est la **syzygie** alors que la situation B est la **quadrature**
 {{< /columns >}}
 
 [Tracer la route fond et compenser le courant]({{< relref "/docs/tides/courants" >}})
+
+Pour préparer un passage, [calculez la hauteur d’eau]({{< relref "/docs/tides/water_height_calculation" >}}) puis [estimez l’effet du courant sur votre route]({{< relref "/docs/tides/courants" >}}).

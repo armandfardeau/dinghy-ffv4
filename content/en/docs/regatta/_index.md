@@ -85,3 +85,5 @@ En résumé :
 
 {{< /tab >}}
 {{< /tabs >}}
+
+Plan the first leg by comparing your [starting strategy]({{< relref "/docs/regatta/getting_off_to_a_good_start" >}}) with the [laylines]({{< relref "/docs/regatta/laylines" >}}) and [racing rules]({{< relref "/docs/regatta/main_rules" >}}).

@@ -82,3 +82,5 @@ Les caractéristiques de la troposphère sont :
 
 - Epaisseur variable autour de 12km. Varie en fonction de la saison et du lieu : 8 km aux pôles jusqu'à 15 km à l’équateur.
 - Baisse régulière de la température : 6,5 ° C par km.
+
+Pour préparer votre sortie, [lisez une carte isobarique]({{< relref "/docs/meteorology/isobaric_map" >}}) puis [justifiez votre décision de départ]({{< relref "/docs/meteorology/decision-meteo" >}}).

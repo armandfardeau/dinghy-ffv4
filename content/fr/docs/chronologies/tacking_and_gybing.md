@@ -46,3 +46,5 @@ Par petit temps et sous supervision, observez comment le déplacement de l’éq
 En petit temps, repérez le moment où le bateau revient à plat. En course, vérifiez les limites de la règle 42 avant de travailler les bascules.
 
 [Coordonner le barreur et l’équipier en double]({{< relref "/docs/chronologies/equipage" >}})
+
+Avant de virer, [répartissez les rôles et les annonces]({{< relref "/docs/chronologies/equipage" >}}) puis vérifiez le [placement de l’équipage]({{< relref "/docs/settings/positions" >}}).

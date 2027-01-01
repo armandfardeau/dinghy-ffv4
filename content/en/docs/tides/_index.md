@@ -70,3 +70,5 @@ Situation A is **syzygy** while situation B is **quadrature**.
 {{< /columns >}}
 
 [Plotting ground track and compensating for current]({{< relref "/docs/tides/courants" >}})
+
+To plan a passage, [estimate the tidal height]({{< relref "/docs/tides/water_height_calculation" >}}) and [allow for the current on your course]({{< relref "/docs/tides/courants" >}}).

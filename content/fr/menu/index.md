@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**Tous les cours**]({{< relref "/docs" >}})
+
 - [**S’entraîner au niveau 4**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})

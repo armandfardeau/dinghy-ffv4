@@ -92,3 +92,5 @@ En résumé :
 
 {{< /tab >}}
 {{< /tabs >}}
+
+Pour préparer le premier bord, confrontez votre [stratégie de départ]({{< relref "/docs/regatta/getting_off_to_a_good_start" >}}) aux [laylines]({{< relref "/docs/regatta/laylines" >}}) et aux [règles de course]({{< relref "/docs/regatta/main_rules" >}}).
