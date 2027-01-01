@@ -18,9 +18,9 @@ What happens when a dinghy accelerates and when it slows down?
 ## Close-up speed
 
 {{< columns >}}
-{{< figure caption="Vectors" src="../images/pres-serre.svg" >}}
+{{< figure caption="Vectors" src="../images/pres-serre.svg" alt="Apparent wind when close-hauled" >}}
 <--->
-{{< figure caption="Vectors" src="../images/pres-abattu.svg" >}}
+{{< figure caption="Vectors" src="../images/pres-abattu.svg" alt="Apparent wind when bearing away upwind" >}}
 {{< /columns >}}
 Upwind, if you accelerate, the apparent wind increases and refuses.
 To keep the right trim: tuck in or drop out.
@@ -28,14 +28,14 @@ To keep the right trim: tuck in or drop out.
 ## Downwind point of sail
 
 {{< columns >}}
-{{< figure caption="Vectors" src="../images/largue.svg" >}}
+{{< figure caption="Vectors" src="../images/largue.svg" alt="Apparent wind on a reach" >}}
 <--->
-{{< figure caption="Vectors" src="../images/largue-abattu.svg" >}}
+{{< figure caption="Vectors" src="../images/largue-abattu.svg" alt="Apparent wind on a broad reach" >}}
 {{< /columns >}}
 Downwind, if you speed up, the apparent wind increases and refuses.
 The faster the dinghy, you can have a very luffy apparent wind downwind.
 {{<columns >}}
-{{< figure caption="Vectors" src="../images/vent-arriere.svg" >}}
+{{< figure caption="Vectors" src="../images/vent-arriere.svg" alt="Apparent wind on a run" >}}
 <--->
 The faster you go downwind, the weaker the apparent wind.
 {{< /columns >}}
