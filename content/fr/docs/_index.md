@@ -15,7 +15,7 @@ Commencez par la [météo marine]({{< relref "/docs/meteorology" >}}). Comparez 
 
 Si le bateau ralentit, observez d’abord le [vent apparent]({{< relref "/docs/winds" >}}). La [mécanique du dériveur]({{< relref "/docs/dinghy_mecanic" >}}) aide à comprendre pourquoi un changement de [réglage]({{< relref "/docs/settings" >}}) modifie aussi l’équilibre.
 
-**Sur l’eau** — [Comparez deux réglages]({{< relref "/docs/annexes/training-trim" >}}) en gardant la même allure.
+**Sur l’eau** — [Observez les penons]({{< relref "/docs/annexes/training-trim" >}}) après un petit changement d’écoute.
 
 ## Manœuvrer en équipage
 

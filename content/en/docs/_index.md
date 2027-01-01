@@ -15,7 +15,7 @@ Start with [marine weather]({{< relref "/docs/meteorology" >}}). Compare the for
 
 If the boat slows down, observe the [apparent wind]({{< relref "/docs/winds" >}}) first. [Dinghy mechanics]({{< relref "/docs/dinghy_mecanic" >}}) helps explain why a change in [sail trim]({{< relref "/docs/settings" >}}) also affects balance.
 
-**On the water** — [Compare two settings]({{< relref "/docs/annexes/training-trim" >}}) on the same point of sail.
+**On the water** — [Watch the telltales]({{< relref "/docs/annexes/training-trim" >}}) after a small adjustment to the sheet.
 
 ## Manoeuvre together
 
