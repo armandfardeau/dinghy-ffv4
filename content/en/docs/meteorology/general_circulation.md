@@ -8,7 +8,6 @@ navigation:
   - "/docs/meteorology/wind"
 ---
 
-# General Circulation
 
 ## Explanation of temperature differences on earth
 
