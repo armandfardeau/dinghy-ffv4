@@ -1,4 +1,5 @@
 ---
+description: "Préparez les réglages du gréement à terre et identifiez ceux qui seront difficiles à modifier sur l’eau."
 subtitle: "Pour une même coque de Laser, trois surfaces de voile sont possibles. Comparez-les en tenant compte du vent prévu et du gabarit du barreur."
 title: "Les réglages statiques"
 weight: 2

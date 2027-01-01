@@ -1,4 +1,6 @@
 ---
+description: "Décomposez les manœuvres en dériveur et retrouvez les étapes à coordonner entre la barre et l’équipage."
+seoTitle: "Manœuvres en dériveur étape par étape"
 subtitle: "Comment immobiliser le dériveur, reculer ou rejoindre la plage ? Décomposez chaque manœuvre pour coordonner la barre, la voile et vos déplacements."
 title: "🔂 Chronologies"
 weight: 1

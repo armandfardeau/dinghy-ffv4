@@ -1,4 +1,5 @@
 ---
+description: "Révisez la manœuvre de récupération d’une personne à la mer et le rôle de chaque équipier pendant l’approche."
 subtitle: "Un équipier tombe à l’eau. Comment le garder en vue pendant que le bateau manœuvre pour le rejoindre ?"
 title: "Homme à la mer"
 weight: 5

@@ -1,4 +1,6 @@
 ---
+description: "Distinguez vent réel, vent vitesse et vent apparent à l’aide de schémas adaptés à la navigation en dériveur."
+seoTitle: "Vent réel, vent vitesse et vent apparent en voile"
 subtitle: "À bord, la girouette tourne quand le dériveur accélère. Construisez le vent apparent à l’aide de flèches pour voir ce qui change avec la vitesse et le courant."
 title: "💨 Les vents"
 weight: 1

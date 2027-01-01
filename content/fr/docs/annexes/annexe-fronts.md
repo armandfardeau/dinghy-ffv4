@@ -1,4 +1,5 @@
 ---
+description: "Reconnaissez les symboles des fronts sur une carte météo et comparez les nuages associés aux fronts chauds et froids."
 subtitle: "Sur une carte météo, que représentent les triangles et les demi-cercles ? Comparez les symboles aux coupes verticales pour visualiser le contact entre les masses d’air."
 title: "Annexe: les fronts"
 weight: 1

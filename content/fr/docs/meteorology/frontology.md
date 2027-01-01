@@ -1,4 +1,6 @@
 ---
+description: "Suivez la formation d’une perturbation et repérez ses fronts chaud et froid sur les schémas météo."
+seoTitle: "Front chaud, front froid et perturbations en mer"
 subtitle: "Que se passe-t-il quand deux masses d’air se rencontrent ? Suivez la formation d’une perturbation et repérez ses fronts sur une vue de dessus."
 title: "Frontologie"
 weight: 5

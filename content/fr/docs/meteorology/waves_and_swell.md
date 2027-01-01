@@ -1,4 +1,6 @@
 ---
+description: "Distinguez houle et mer du vent, puis explorez le rôle du fetch dans la formation des vagues et le transport d’énergie."
+seoTitle: "Quelle différence entre vagues et houle ?"
 subtitle: "La houle peut arriver de travers alors que vous naviguez face au vent. Pour comprendre ce décalage, suivez les vagues depuis la zone où elles se forment."
 title: "Les vagues et la houle"
 weight: 9

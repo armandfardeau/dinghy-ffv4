@@ -1,4 +1,5 @@
 ---
+description: "Reliez barre, voile et poids de l’équipage à leurs effets directs et indirects sur la trajectoire et l’équilibre."
 subtitle: "Peut-on faire tourner le bateau sans toucher à la barre ? Suivez les effets d’un déplacement de l’équipage ou d’un changement de réglage sur le cap."
 title: "Liaisons directes et indirectes"
 weight: 4

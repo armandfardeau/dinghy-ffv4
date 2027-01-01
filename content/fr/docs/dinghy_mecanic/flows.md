@@ -1,4 +1,5 @@
 ---
+description: "Apprenez à lire les penons pour visualiser l’écoulement de l’air sur la voile et relier vitesse et pression."
 subtitle: "Un penon se soulève, l’autre reste horizontal. Apprenez à lire ces deux indices pour visualiser le trajet de l’air sur chaque face de la voile."
 title: "Les écoulements"
 weight: 1

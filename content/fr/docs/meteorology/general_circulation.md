@@ -1,4 +1,5 @@
 ---
+description: "Reliez les écarts de température sur Terre aux grands mouvements de l’atmosphère et aux vents dominants."
 subtitle: "Pour comprendre pourquoi les vents dominants varient avec la latitude, suivez le trajet de l’air entre les régions chaudes et les régions froides du globe."
 title: "Circulation générale"
 weight: 1

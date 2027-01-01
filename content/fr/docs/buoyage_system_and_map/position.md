@@ -1,4 +1,5 @@
 ---
+description: "Faites le point sur une carte marine et estimez l’incertitude de votre position à partir de repères à terre."
 subtitle: "Depuis le dériveur, vous reconnaissez deux points fixes sur la côte. Utilisez leurs relèvements pour vous situer sur la carte et préparer la route du retour."
 title: "Se positionner et construire une route sur carte"
 practice: 5
