@@ -2,7 +2,7 @@
 headless: true
 ---
 
-- [**Suivi des compétences**]({{< relref "/docs/annexes/training" >}})
+- [**🎯 Suivi des compétences**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})
     - [Circulation générale]({{<relref"/docs/meteorology/general_circulation">}})
