@@ -1,4 +1,5 @@
 ---
+subtitle: "Who should you call in France, and how can you describe your position to rescuers?"
 description: "Review the information needed to call for help at sea in France and distinguish distress from a delayed return."
 title: "Calling for help and planning a safe return"
 weight: 8

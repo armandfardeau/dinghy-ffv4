@@ -1,4 +1,5 @@
 ---
+subtitle: "Pourquoi le vent suit-il souvent les isobares ? Découvrez les forces qui orientent le vent, puis apprenez à estimer sa force en observant la mer."
 title: "Le vent"
 weight: 2
 display_reading_time: true

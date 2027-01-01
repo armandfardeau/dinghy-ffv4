@@ -1,4 +1,5 @@
 ---
+subtitle: "Why might the pressure drop while the sky is still clear? Start by exploring how pressure, temperature and humidity interact as the weather changes."
 seoTitle: "Marine weather for dinghy sailors"
 description: "Learn how pressure, humidity and temperature help explain the weather before a dinghy sail."
 weight: 1

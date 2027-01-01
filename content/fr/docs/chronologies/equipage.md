@@ -1,4 +1,5 @@
 ---
+subtitle: "Entre l’annonce du barreur et le passage de la voile, chacun a un rôle à jouer. Répétez à deux les échanges et les gestes d’un changement d’amure."
 title: "Coordonner le barreur et l’équipier en double"
 practice: 8
 weight: 28

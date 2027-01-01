@@ -1,4 +1,5 @@
 ---
+subtitle: "From the helm’s first call to the sail crossing the boat, each sailor has a job. Practise the calls and movements together for a tack or a gybe."
 description: "Agree on roles and practise short calls to coordinate manoeuvres between helm and crew."
 title: "Coordinating helm and crew in a double"
 practice: 8

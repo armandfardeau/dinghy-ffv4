@@ -1,4 +1,5 @@
 ---
+subtitle: "Two models predict different winds for the same outing. Compare their coverage, resolution and forecast times to make sense of the difference."
 description: "Compare weather model grid sizes and interpret differences between forecasts for the same area."
 title: Modèles méteo
 weight: 9

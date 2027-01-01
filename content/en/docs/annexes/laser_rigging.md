@@ -1,4 +1,5 @@
 ---
+subtitle: "From a rolled sail to a dinghy ready to launch, follow the Laser rigging sequence and trace the path of each line."
 description: "Follow the sequence for rigging a Laser dinghy, from preparing the sail to checking the control lines."
 title: Rigging a Laser
 weight: 2

@@ -1,4 +1,5 @@
 ---
+subtitle: "Pourquoi la pression baisse-t-elle alors que le ciel est encore clair ? Pour interpréter un changement de temps, commencez par relier pression, température et humidité."
 weight: 1
 title: "🌦 Méteo"
 display_reading_time: true

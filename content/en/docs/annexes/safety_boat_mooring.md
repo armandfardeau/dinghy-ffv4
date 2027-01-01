@@ -1,4 +1,5 @@
 ---
+subtitle: "How can you keep the safety boat off the beach and still bring it back to shore? Trace the two anchor lines in the diagrams."
 description: "Review the choice of anchoring spot and the checks involved in anchoring a safety boat."
 title: "Dinghy: Anchoring your safety boat"
 weight: 6

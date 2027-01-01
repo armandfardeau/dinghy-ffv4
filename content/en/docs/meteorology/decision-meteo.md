@@ -1,4 +1,5 @@
 ---
+subtitle: "When will you need to turn back? Use a sample forecast to brief your crew on the expected wind and how quickly you can sail home."
 description: "Compare a forecast with observations on the water and explain whether you would launch, change the plan or stay ashore."
 title: "Turning a forecast into a sailing plan"
 practice: 11

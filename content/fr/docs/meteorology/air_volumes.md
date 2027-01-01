@@ -1,4 +1,5 @@
 ---
+subtitle: "L’air qui arrive sur votre plan d’eau a-t-il traversé un océan ou un continent ? Son trajet et sa stabilité donnent des indices sur le temps à venir."
 title: "Les masses d'air"
 weight: 3
 display_reading_time: true

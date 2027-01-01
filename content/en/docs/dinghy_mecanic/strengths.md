@@ -1,4 +1,5 @@
 ---
+subtitle: "Part of the force on the sail pushes the boat sideways. Break down the forces on the sail, centreboard and hull to explain the course the dinghy takes."
 description: "Identify the forces acting on a sailing dinghy and see how they affect forward motion and leeway."
 title: Forces
 weight: 2

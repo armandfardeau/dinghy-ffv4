@@ -1,4 +1,5 @@
 ---
+subtitle: "The same Laser hull can carry three sail sizes. Compare them against the forecast wind and the sailor’s build."
 description: "Plan your rig settings ashore and identify adjustments that will be difficult to make afloat."
 title: Statics settings
 weight: 2

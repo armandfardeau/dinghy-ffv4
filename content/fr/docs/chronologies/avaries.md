@@ -1,4 +1,5 @@
 ---
+subtitle: "Une pièce casse et le dériveur dérive vers la côte. Évaluez le temps disponible et ce qui reste manœuvrable pour décider comment rentrer."
 title: "Garder le contrôle après une avarie"
 practice: 1
 weight: 21

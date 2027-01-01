@@ -1,4 +1,5 @@
 ---
+subtitle: "A darker patch of water is approaching. Track how the apparent wind changes as the gust reaches the sails and the dinghy picks up speed."
 description: "Compare how a gust changes apparent wind upwind and downwind and what that means for sail trim."
 title: Sailing through a gust
 weight: 3

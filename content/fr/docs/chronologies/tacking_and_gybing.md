@@ -1,4 +1,5 @@
 ---
+subtitle: "Vous changez d’amure. Comparez les deux façons de faire passer la voile d’un bord à l’autre et repérez le moment où vous devez changer de côté."
 seoTitle: "Virement et empannage en dériveur"
 description: "Comparez les deux changements d’amure, le rôle de la barre et la coordination des équipiers à chaque étape."
 title: "Virement et Empannage"

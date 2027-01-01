@@ -1,4 +1,5 @@
 ---
+subtitle: "Pour une même coque de Laser, trois surfaces de voile sont possibles. Comparez-les en tenant compte du vent prévu et du gabarit du barreur."
 title: "Les réglages statiques"
 weight: 2
 display_reading_time: true

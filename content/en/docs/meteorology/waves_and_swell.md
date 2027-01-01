@@ -1,4 +1,5 @@
 ---
+subtitle: "Swell can roll in from the side as you sail upwind. Trace waves back to where they formed to understand why their direction can differ from the local wind."
 seoTitle: "What is the difference between wind waves and swell?"
 description: "Distinguish swell from local wind waves and explore how fetch affects wave formation and energy transfer."
 title: The waves and the swell

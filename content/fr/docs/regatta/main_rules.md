@@ -1,4 +1,5 @@
 ---
+subtitle: "Quand deux concurrents se rapprochent, que peut faire le bateau prioritaire ? Comparez les obligations de chacun en route libre, en cas d’engagement et à la marque."
 title: "Principales règles"
 weight: 2
 display_reading_time: true

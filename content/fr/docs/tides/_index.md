@@ -1,4 +1,5 @@
 ---
+subtitle: "Pourquoi la mer monte-t-elle davantage certains jours ? Reliez les positions de la Terre, de la Lune et du Soleil aux variations du marnage."
 title: "🌊 Les marées"
 weight: 1
 display_reading_time: true

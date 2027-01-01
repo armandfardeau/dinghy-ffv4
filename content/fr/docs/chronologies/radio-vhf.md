@@ -1,4 +1,5 @@
 ---
+subtitle: "Exercez-vous à choisir le signal adapté à la situation et à transmettre un message clair lors d’une simulation à deux, radio éteinte."
 title: "Transmettre une alerte en VHF"
 practice: 2
 weight: 22

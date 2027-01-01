@@ -1,4 +1,5 @@
 ---
+subtitle: "Why does the tide rise farther on some days? Connect changes in tidal range to the positions of the Earth, Moon and Sun."
 seoTitle: "Understanding tides for sailing"
 description: "Learn the terms used in tide tables and the reference levels needed to understand changes in sea level."
 title: 🌊 The tides

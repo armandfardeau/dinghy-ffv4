@@ -1,4 +1,5 @@
 ---
+subtitle: "Jusqu’à quelle heure pourrez-vous franchir un seuil au retour ? Partez des hauteurs de pleine et de basse mer pour estimer l’eau disponible à l’heure voulue."
 title: "Calcul de la hauteur d'eau"
 weight: 2
 navigation:

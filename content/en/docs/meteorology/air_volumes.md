@@ -1,4 +1,5 @@
 ---
+subtitle: "Has the air reaching your sailing area crossed an ocean or a continent? Its path and stability offer clues to the weather ahead."
 description: "Compare air masses by origin, temperature and humidity to understand changing weather."
 title: Air masses
 weight: 3

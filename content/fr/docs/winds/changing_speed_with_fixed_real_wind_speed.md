@@ -1,4 +1,5 @@
 ---
+subtitle: "Le vent réel reste stable, mais le bateau ralentit dans une vague. Comparez le près et le portant pour savoir comment reprendre le réglage des voiles."
 title: "Changement de vitesse à vent réel fixé"
 weight: 2
 navigation:

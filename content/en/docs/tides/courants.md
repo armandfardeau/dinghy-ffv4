@@ -1,4 +1,5 @@
 ---
+subtitle: "You’re steering towards a buoy but the tide is setting you sideways. Use your passage time to find the right tidal stream arrow and plot your track over the ground."
 description: "Read tidal stream arrows and plot a ground track to work out how to allow for current."
 title: "Plotting ground track and compensating for current"
 practice: 4

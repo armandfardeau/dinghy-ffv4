@@ -1,4 +1,5 @@
 ---
+subtitle: "The true wind holds steady as a wave slows the boat. Compare upwind and downwind sailing to work out how to adjust your sails."
 description: "See how apparent wind changes as a dinghy speeds up or slows down in steady true wind."
 title: Change of speed with real wind fixed
 weight: 2

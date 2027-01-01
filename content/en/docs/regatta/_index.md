@@ -1,4 +1,5 @@
 ---
+subtitle: "What happens between the starting signal and the finish? Explore different race formats and follow the fleet from mark to mark."
 description: "Get to know dinghy racing through start procedures, course diagrams and the rules that apply on the water."
 title: 🏁 The regatta
 weight: 1

@@ -1,4 +1,5 @@
 ---
+subtitle: "A fitting breaks and the dinghy drifts towards shore. Assess how much time you have and which controls still work to decide how to get back."
 description: "Assess drift, time available and the controls that still work after a dinghy suffers damage."
 title: "Keeping control after gear failure"
 practice: 1

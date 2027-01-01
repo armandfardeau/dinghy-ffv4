@@ -1,4 +1,5 @@
 ---
+subtitle: "Pour comprendre pourquoi les vents dominants varient avec la latitude, suivez le trajet de l’air entre les régions chaudes et les régions froides du globe."
 title: "Circulation générale"
 weight: 1
 display_reading_time: true
