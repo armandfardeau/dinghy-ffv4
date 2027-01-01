@@ -1,4 +1,6 @@
 ---
+seoTitle: "Comprendre les marées en navigation"
+description: "Retrouvez le vocabulaire des marées et les repères nécessaires pour comprendre la variation du niveau de la mer."
 title: "🌊 Les marées"
 weight: 1
 display_reading_time: true

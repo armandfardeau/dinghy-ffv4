@@ -1,4 +1,5 @@
 ---
+description: "Suivez les changements de vent, de nuages et de précipitations au passage d’une perturbation."
 title: "Temps associé à une perturbation"
 weight: 6
 display_reading_time: true

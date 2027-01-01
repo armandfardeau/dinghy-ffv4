@@ -1,4 +1,6 @@
 ---
+seoTitle: "Manœuvres en dériveur étape par étape"
+description: "Décomposez les manœuvres en dériveur et retrouvez les étapes à coordonner entre la barre et l’équipage."
 title: "🔂 Chronologies"
 weight: 1
 display_reading_time: true

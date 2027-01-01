@@ -1,4 +1,5 @@
 ---
+description: "Étudiez le cas d’un démâtage en dériveur et identifiez les risques liés au gréement dans l’eau."
 title: "Remorquage à la voile après un démâtage"
 weight: 6
 display_reading_time: true

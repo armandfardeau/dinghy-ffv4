@@ -1,4 +1,5 @@
 ---
+description: "Reliez les écarts de température sur Terre aux grands mouvements de l’atmosphère et aux vents dominants."
 title: "Circulation générale"
 weight: 1
 display_reading_time: true

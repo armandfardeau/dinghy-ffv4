@@ -1,4 +1,5 @@
 ---
+description: "Révisez les règles de course à la voile sur les priorités, la place à la marque et les limites de la propulsion."
 title: "Principales règles"
 weight: 2
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+description: "Entraînez-vous à reconnaître les familles de nuages à partir de photographies et de leurs caractéristiques visibles."
 title: "Annexe: Reconnaître les nuages"
 weight: 1
 display_reading_time: true

@@ -1,4 +1,5 @@
 ---
+description: "Adaptez votre position dans le dériveur pour agir sur la gîte et l’assiette selon le vent et l’allure."
 title: "Position de l'équipage"
 weight: 2
 display_reading_time: true

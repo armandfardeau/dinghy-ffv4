@@ -1,4 +1,5 @@
 ---
+description: "Préparez une sortie aux Glénan en repérant les habitats sensibles et les usages du rivage à partir du cas de Bananec."
 title: "Préserver les milieux de l’archipel des Glénan"
 practice: 10
 weight: 30

@@ -1,4 +1,5 @@
 ---
+description: "Comparez les masses d’air selon leur origine, leur température et leur humidité pour comprendre les changements de temps."
 title: "Les masses d'air"
 weight: 3
 display_reading_time: true

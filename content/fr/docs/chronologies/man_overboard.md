@@ -1,4 +1,5 @@
 ---
+description: "Révisez la manœuvre de récupération d’une personne à la mer et le rôle de chaque équipier pendant l’approche."
 title: "Homme à la mer"
 weight: 5
 display_reading_time: true

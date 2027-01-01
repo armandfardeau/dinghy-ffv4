@@ -1,4 +1,5 @@
 ---
+description: "Apprenez à lire les penons pour visualiser l’écoulement de l’air sur la voile et relier vitesse et pression."
 title: "Les écoulements"
 weight: 1
 display_reading_time: true

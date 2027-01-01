@@ -1,4 +1,6 @@
 ---
+seoTitle: "Réglage des voiles et du gréement en dériveur"
+description: "Distinguez les réglages du gréement à terre, les commandes utilisables en navigation et le rôle du placement à bord."
 title: "Les réglages"
 weight: 1
 display_reading_time: true

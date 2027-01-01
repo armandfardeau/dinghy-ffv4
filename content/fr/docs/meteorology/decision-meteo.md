@@ -1,4 +1,5 @@
 ---
+description: "Comparez les prévisions aux observations sur le plan d’eau et expliquez votre décision de partir, d’adapter la sortie ou de renoncer."
 title: "Transformer un bulletin en stratégie de navigation"
 practice: 11
 weight: 31

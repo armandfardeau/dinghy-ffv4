@@ -1,4 +1,5 @@
 ---
+description: "Lisez les flèches de courant sur la carte et tracez une route fond pour comprendre comment compenser la dérive."
 title: "Tracer la route fond et compenser le courant"
 practice: 4
 weight: 24

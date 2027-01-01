@@ -1,4 +1,5 @@
 ---
+description: "Repérez les effets de l’immersion en eau froide et les signes qui doivent alerter l’équipage après un dessalage."
 title: "Prévenir le froid, l’épuisement et le coincement"
 practice: 3
 weight: 23

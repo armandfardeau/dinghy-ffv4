@@ -1,4 +1,6 @@
 ---
+seoTitle: "Front chaud, front froid et perturbations en mer"
+description: "Suivez la formation d’une perturbation et repérez ses fronts chaud et froid sur les schémas météo."
 title: "Frontologie"
 weight: 5
 display_reading_time: true

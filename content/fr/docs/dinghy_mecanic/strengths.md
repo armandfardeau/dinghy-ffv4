@@ -1,4 +1,5 @@
 ---
+description: "Identifiez les forces qui agissent sur le dériveur et décomposez leurs effets sur sa vitesse et sa dérive."
 title: "Les forces"
 weight: 2
 display_reading_time: true

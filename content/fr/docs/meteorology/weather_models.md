@@ -1,4 +1,5 @@
 ---
+description: "Comparez les mailles des modèles météo et interprétez les écarts entre deux prévisions pour une même zone."
 title: "Modèles méteo"
 weight: 9
 display_reading_time: true

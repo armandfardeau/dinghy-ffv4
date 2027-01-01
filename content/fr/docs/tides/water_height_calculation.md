@@ -1,4 +1,6 @@
 ---
+seoTitle: "Comment calculer la hauteur d’eau à une heure donnée ?"
+description: "Estimez la hauteur d’eau à marée montante et descendante, puis calculez une heure limite de passage à partir d’un exemple."
 title: "Calcul de la hauteur d'eau"
 weight: 2
 navigation:

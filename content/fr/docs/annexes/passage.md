@@ -1,4 +1,5 @@
 ---
+description: "Croisez météo, marée, carte et expérience de l’équipage pour décider du départ, prévoir un repli et organiser le retour."
 title: "Préparer une sortie en dériveur"
 weight: 2
 ---

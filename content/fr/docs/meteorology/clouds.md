@@ -1,4 +1,5 @@
 ---
+description: "Comprenez la formation des nuages et apprenez à les classer selon leur altitude et leur aspect."
 title: "Les nuages"
 weight: 4
 display_reading_time: true

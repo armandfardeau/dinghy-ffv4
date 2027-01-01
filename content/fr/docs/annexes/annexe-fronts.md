@@ -1,4 +1,5 @@
 ---
+description: "Reconnaissez les symboles des fronts sur une carte météo et comparez les nuages associés aux fronts chauds et froids."
 title: "Annexe: les fronts"
 weight: 1
 display_reading_time: true

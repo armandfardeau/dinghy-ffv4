@@ -1,4 +1,5 @@
 ---
+description: "Analysez des situations de croisement en dériveur et justifiez vos choix à partir des trajectoires observées."
 title: "Résoudre des croisements avec le RIPAM"
 practice: 6
 weight: 26

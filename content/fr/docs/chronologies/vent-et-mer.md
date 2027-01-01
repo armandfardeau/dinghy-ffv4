@@ -1,4 +1,5 @@
 ---
+description: "Testez un changement de pilotage sur un bord témoin et comparez les effets du vent et des vagues sur le dériveur."
 title: "Adapter le pilotage au vent, aux vagues et à la plage"
 practice: 9
 weight: 29

@@ -1,4 +1,6 @@
 ---
+seoTitle: "Balisage maritime et lecture de carte marine"
+description: "Repérez les marques de balisage et reliez les symboles de la carte marine aux dangers visibles sur le plan d’eau."
 title: "🗺 Balisage et carte"
 weight: 1
 display_reading_time: true

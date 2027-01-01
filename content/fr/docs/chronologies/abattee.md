@@ -1,4 +1,5 @@
 ---
+description: "Préparez l’abattée à la bouée en coordonnant la barre, le réglage des voiles et le déplacement de l’équipage."
 title: "L'abattée à la bouée"
 weight: 3
 display_reading_time: true

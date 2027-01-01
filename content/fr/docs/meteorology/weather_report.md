@@ -1,4 +1,5 @@
 ---
+description: "Apprenez à lire un bulletin météo marine en repérant la zone, la période de validité et les conditions annoncées."
 title: "Le bulletin météo"
 weight: 9
 display_reading_time: true

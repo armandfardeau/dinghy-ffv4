@@ -1,4 +1,5 @@
 ---
+description: "Reliez barre, voile et poids de l’équipage à leurs effets directs et indirects sur la trajectoire et l’équilibre."
 title: "Liaisons directes et indirectes"
 weight: 4
 display_reading_time: true

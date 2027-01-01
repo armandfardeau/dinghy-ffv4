@@ -1,4 +1,5 @@
 ---
+description: "Quel nœud choisir à bord ? Comparez les usages des nœuds marins et vérifiez votre travail avant de mettre le bout en tension."
 title: "Choisir un nœud et contrôler une réparation"
 practice: 7
 weight: 27

@@ -1,4 +1,5 @@
 ---
+description: "Préparez les réglages du gréement à terre et identifiez ceux qui seront difficiles à modifier sur l’eau."
 title: "Les réglages statiques"
 weight: 2
 display_reading_time: true

@@ -1,4 +1,6 @@
 ---
+seoTitle: "Vent réel, vent vitesse et vent apparent en voile"
+description: "Distinguez vent réel, vent vitesse et vent apparent à l’aide de schémas adaptés à la navigation en dériveur."
 title: "💨 Les vents"
 weight: 1
 navigation:

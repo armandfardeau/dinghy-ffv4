@@ -1,4 +1,6 @@
 ---
+seoTitle: "Météo marine pour la voile légère"
+description: "Découvrez comment pression, humidité et température aident à comprendre la météo avant une sortie en dériveur."
 weight: 1
 title: "🌦 Méteo"
 display_reading_time: true

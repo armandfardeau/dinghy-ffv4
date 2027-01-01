@@ -1,4 +1,5 @@
 ---
+description: "Observez comment le vent apparent change lorsque le dériveur accélère ou ralentit à vent réel constant."
 title: "Changement de vitesse à vent réel fixé"
 weight: 2
 navigation:

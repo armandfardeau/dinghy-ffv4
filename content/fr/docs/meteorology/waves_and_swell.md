@@ -1,4 +1,6 @@
 ---
+seoTitle: "Quelle différence entre vagues et houle ?"
+description: "Distinguez houle et mer du vent, puis explorez le rôle du fetch dans la formation des vagues et le transport d’énergie."
 title: "Les vagues et la houle"
 weight: 9
 display_reading_time: true

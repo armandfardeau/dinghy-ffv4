@@ -1,4 +1,5 @@
 ---
+seoTitle: "Examens blancs du niveau 4 FFVoile en dériveur"
 title: "Deux examens blancs en dériveur"
 description: "Deux mises en situation de quinze minutes pour justifier vos décisions en dériveur, avec une autocorrection guidée sur dix points par sujet."
 practice: 12

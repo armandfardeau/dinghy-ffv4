@@ -1,4 +1,5 @@
 ---
+description: "Évaluez la dérive, le temps disponible et les commandes encore utilisables après une avarie en dériveur."
 title: "Garder le contrôle après une avarie"
 practice: 1
 weight: 21

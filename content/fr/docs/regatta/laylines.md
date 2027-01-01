@@ -1,4 +1,5 @@
 ---
+description: "Visualisez les laylines pour choisir le moment de virer et rejoindre la marque au vent en régate."
 title: "Notions de cadre"
 weight: 4
 display_reading_time: true

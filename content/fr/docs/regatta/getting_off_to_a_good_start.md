@@ -1,4 +1,5 @@
 ---
+description: "Préparez votre départ en régate en analysant la ligne, le vent et le temps disponible avant le signal."
 title: "Prendre un bon départ"
 weight: 1
 display_reading_time: true

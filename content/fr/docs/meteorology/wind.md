@@ -1,4 +1,6 @@
 ---
+seoTitle: "Formation du vent et échelle de Beaufort"
+description: "Comprenez le rôle de la pression et de la force de Coriolis dans le vent et retrouvez les degrés de l’échelle de Beaufort."
 title: "Le vent"
 weight: 2
 display_reading_time: true

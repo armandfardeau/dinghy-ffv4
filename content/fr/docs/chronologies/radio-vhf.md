@@ -1,4 +1,5 @@
 ---
+description: "Entraînez-vous à choisir le type d’appel VHF adapté à la situation et à transmettre une position compréhensible."
 title: "Transmettre une alerte en VHF"
 practice: 2
 weight: 22

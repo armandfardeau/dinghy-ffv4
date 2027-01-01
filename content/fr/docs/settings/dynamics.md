@@ -1,4 +1,6 @@
 ---
+seoTitle: "Régler le hale-bas, le cunningham et la bordure"
+description: "Explorez les effets de l’écoute, du hale-bas, du cunningham et de la bordure sur la forme de la voile."
 title: "Les réglages dynamiques"
 weight: 1
 display_reading_time: true

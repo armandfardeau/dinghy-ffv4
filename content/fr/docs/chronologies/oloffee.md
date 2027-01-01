@@ -1,4 +1,5 @@
 ---
+description: "Étudiez le passage de bouée en lofant et la coordination de la barre, des voiles et du poids de l’équipage."
 title: "L'oloffée à la bouée"
 weight: 3
 display_reading_time: true

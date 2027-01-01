@@ -1,4 +1,5 @@
 ---
+seoTitle: "Niveau 4 FFVoile en dériveur – Cours et exercices"
 description: "Préparez le niveau 4 FFVoile en dériveur avec les cours de météo, réglages, manœuvres et régate. Évaluez vos acquis avant votre prochaine sortie."
 title: Cours théorique Niveau 4 FFV
 subtitle: "Vous voulez progresser en voile légère ? C'est par ici! 👇"

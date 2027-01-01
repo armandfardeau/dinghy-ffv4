@@ -1,4 +1,5 @@
 ---
+description: "Découvrez le rôle du moniteur lors d’une prise de mât et les risques de cette aide au ressalage."
 title: "Prise de mât"
 weight: 5
 display_reading_time: true

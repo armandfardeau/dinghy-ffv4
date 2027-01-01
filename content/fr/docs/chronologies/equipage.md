@@ -1,4 +1,5 @@
 ---
+description: "Préparez les rôles à bord et choisissez des annonces courtes pour coordonner les manœuvres en équipage."
 title: "Coordonner le barreur et l’équipier en double"
 practice: 8
 weight: 28
