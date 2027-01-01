@@ -2,7 +2,7 @@
 require "json"
 
 root = ARGV.fetch(0, "public")
-base = "https://armandfardeau.github.io/dinghy-ffv4/"
+base = "https://www.dinghyacademy.com/"
 pages = Dir.glob("#{root}/{,en/}{index.html,docs/**/index.html}")
 titles = {}
 %w[index.html en/index.html docs/index.html en/docs/index.html].each do |path|

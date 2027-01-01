@@ -14,7 +14,7 @@ keys = %w[fr en].map do |lang|
     abort "Duplicate ID" unless questions.uniq { |q| q.fetch("id") }.size == questions.size
     answers = questions.map do |q|
       lesson = q.fetch("lesson")
-      abort "Missing lesson #{lesson}" unless html.include?("/dinghy-ffv4/#{prefix}#{lesson.delete_prefix('/')}/")
+      abort "Missing lesson #{lesson}" unless html.include?("/#{prefix}#{lesson.delete_prefix('/')}/")
       abort "Missing question" unless html.match?(/data-id=["']?#{Regexp.escape(q["id"])}["' >]/)
       if q["options"]
         abort "Invalid choices" unless q["options"].uniq.size == 3 && (0..2).cover?(q.fetch("correct"))
@@ -100,9 +100,9 @@ end
     abort "Missing sitemap entry #{path}" unless sitemap.include?("/#{prefix}#{path}</loc>")
     %w[fr en].each do |locale|
       link = html.scan(/<link [^>]+>/).find { |tag| tag.match?(/hreflang=["']?#{locale}/) }
-      abort "Wrong alternate #{path}" unless link&.include?("/dinghy-ffv4/#{locale == 'fr' ? '' : 'en/'}#{path}")
+      abort "Wrong alternate #{path}" unless link&.include?("/#{locale == 'fr' ? '' : 'en/'}#{path}")
     end
-    html.scan(/<a [^>]*href=["']?\/dinghy-ffv4\/([^"' >?#]*)/).flatten.each do |href|
+    html.scan(/<a [^>]*href=["']?\/([^"' >?#]*)/).flatten.each do |href|
       abort "Broken link #{href}" unless File.file?(File.join(root, href, "index.html")) || File.file?(File.join(root, href))
     end
   end
