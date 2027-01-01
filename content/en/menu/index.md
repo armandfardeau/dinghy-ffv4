@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**All lessons**]({{< relref "/docs" >}})
+
 - [**🎯 Skills tracking**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Weather forecast**]({{<relref"/docs/meteorology">}})

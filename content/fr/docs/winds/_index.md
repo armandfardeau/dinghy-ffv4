@@ -69,3 +69,5 @@ Changement de sens du vent **favorable** au voilier
 Changement de sens du vent **défavorable** au voilier
 {{< /tab >}}
 {{< /tabs >}}
+
+Que change [une risée]({{< relref "/docs/winds/gust_of_wind" >}}) pour le [réglage des voiles]({{< relref "/docs/settings/dynamics" >}}) ?

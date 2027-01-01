@@ -2,6 +2,8 @@
 headless: true
 ---
 
+- [**Tous les cours**]({{< relref "/docs" >}})
+
 - [**🎯 Suivi des compétences**]({{< relref "/docs/annexes/training" >}})
 
 - [**🌦 Météo**]({{<relref"/docs/meteorology">}})

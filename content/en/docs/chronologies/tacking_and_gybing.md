@@ -43,4 +43,4 @@ In supervised light-air practice, watch how crew movement helps the turn and rec
 
 In light air, watch when the boat returns to level trim. When racing check rule 42 limits before practising roll techniques.
 
-[Coordinating helm and crew in a double]({{< relref "/docs/chronologies/equipage" >}})
+Before tacking, [agree on roles and calls]({{< relref "/docs/chronologies/equipage" >}}) and check [crew position]({{< relref "/docs/settings/positions" >}}).

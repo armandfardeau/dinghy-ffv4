@@ -21,6 +21,8 @@ display_share_buttons: true
 
 ## Cours
 
+[Choisir un parcours de révision]({{< relref "/docs" >}})
+
 {{< wrapper "home_menu" >}}
   {{< home-card "/docs/meteorology" "Météo" "Lire un bulletin et anticiper les changements de temps." "🌦️" >}}
   {{< home-card "/docs/winds" "Les vents" "Reconnaître les brises et les effets du relief." "💨" >}}
