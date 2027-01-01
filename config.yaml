@@ -4,6 +4,7 @@ baseURL: https://armandfardeau.github.io/dinghy-ffv4/
 title: Dériveur - FFV4
 theme: book
 defaultContentLanguage: fr
+disableKinds: [taxonomy, term]
 services:
   googleAnalytics:
     id: "G-YDQ4RB1BW5"
