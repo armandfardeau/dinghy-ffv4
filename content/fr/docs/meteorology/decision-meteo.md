@@ -1,4 +1,5 @@
 ---
+description: "Comparez les prévisions aux observations sur le plan d’eau et expliquez votre décision de partir, d’adapter la sortie ou de renoncer."
 subtitle: "À quelle heure faudra-t-il faire demi-tour ? À partir d’un bulletin fictif, préparez un briefing qui tient compte du vent prévu et de votre vitesse de retour."
 title: "Transformer un bulletin en stratégie de navigation"
 practice: 11

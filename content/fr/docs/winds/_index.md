@@ -1,4 +1,6 @@
 ---
+description: "Distinguez vent réel, vent vitesse et vent apparent à l’aide de schémas adaptés à la navigation en dériveur."
+seoTitle: "Vent réel, vent vitesse et vent apparent en voile"
 subtitle: "À bord, la girouette tourne quand le dériveur accélère. Construisez le vent apparent à l’aide de flèches pour voir ce qui change avec la vitesse et le courant."
 title: "💨 Les vents"
 weight: 1
@@ -67,3 +69,5 @@ Changement de sens du vent **favorable** au voilier
 Changement de sens du vent **défavorable** au voilier
 {{< /tab >}}
 {{< /tabs >}}
+
+Que change [une risée]({{< relref "/docs/winds/gust_of_wind" >}}) pour le [réglage des voiles]({{< relref "/docs/settings/dynamics" >}}) ?

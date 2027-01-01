@@ -1,4 +1,5 @@
 ---
+description: "Passez en revue les contrôles du bateau à moteur avant le démarrage, puis les points à surveiller pendant son utilisation."
 subtitle: "Avant de quitter le mouillage, quels contrôles permettent au pilote de vérifier le fonctionnement du moteur et de son coupe-circuit ?"
 title: "Du bon usage d’un bateau à moteur"
 weight: 5

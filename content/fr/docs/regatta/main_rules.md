@@ -1,4 +1,5 @@
 ---
+description: "Révisez les règles de course à la voile sur les priorités, la place à la marque et les limites de la propulsion."
 subtitle: "Quand deux concurrents se rapprochent, que peut faire le bateau prioritaire ? Comparez les obligations de chacun en route libre, en cas d’engagement et à la marque."
 title: "Principales règles"
 weight: 2

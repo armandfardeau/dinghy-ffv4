@@ -1,4 +1,5 @@
 ---
+description: "Observez comment le vent apparent change lorsque le dériveur accélère ou ralentit à vent réel constant."
 subtitle: "Le vent réel reste stable, mais le bateau ralentit dans une vague. Comparez le près et le portant pour savoir comment reprendre le réglage des voiles."
 title: "Changement de vitesse à vent réel fixé"
 weight: 2

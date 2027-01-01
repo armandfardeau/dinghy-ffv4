@@ -1,4 +1,5 @@
 ---
+description: "Croisez météo, marée, carte et expérience de l’équipage pour décider du départ, prévoir un repli et organiser le retour."
 subtitle: "Pourrez-vous encore rentrer si le vent tourne ou si la marée descend ? Préparez votre sortie en repérant les limites du parcours et les solutions de repli."
 title: "Préparer une sortie en dériveur"
 weight: 2

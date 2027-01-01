@@ -1,4 +1,5 @@
 ---
+description: "Comprenez la formation des nuages et apprenez à les classer selon leur altitude et leur aspect."
 subtitle: "Certains nuages s’étalent en nappes, d’autres montent en tours. Reliez leur forme et leur altitude à la façon dont l’air se refroidit."
 title: "Les nuages"
 weight: 4

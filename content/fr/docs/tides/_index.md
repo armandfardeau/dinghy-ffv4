@@ -1,4 +1,6 @@
 ---
+description: "Retrouvez le vocabulaire des marées et les repères nécessaires pour comprendre la variation du niveau de la mer."
+seoTitle: "Comprendre les marées en navigation"
 subtitle: "Pourquoi la mer monte-t-elle davantage certains jours ? Reliez les positions de la Terre, de la Lune et du Soleil aux variations du marnage."
 title: "🌊 Les marées"
 weight: 1
@@ -70,4 +72,4 @@ La situation A est la **syzygie** alors que la situation B est la **quadrature**
 **La quadrature** est la position des astres telle que leurs actions **s’annulent**, c'est à dire un ensemble Terre-Lune-Soleil à angle droit. Cela correspond à la **période de morte-eau**.
 {{< /columns >}}
 
-[Tracer la route fond et compenser le courant]({{< relref "/docs/tides/courants" >}})
+Pour préparer un passage, [calculez la hauteur d’eau]({{< relref "/docs/tides/water_height_calculation" >}}) puis [estimez l’effet du courant sur votre route]({{< relref "/docs/tides/courants" >}}).

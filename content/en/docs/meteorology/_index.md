@@ -85,3 +85,5 @@ The characteristics of the troposphere are :
 
 - Variable thickness around 12km. Varies according to the season and location: 8 km at the poles to 15 km at the equator.
 - Regular drop in temperature: 6.5 ° C per km.
+
+To plan your sail, [read an isobar chart]({{< relref "/docs/meteorology/isobaric_map" >}}) and [explain your launch decision]({{< relref "/docs/meteorology/decision-meteo" >}}).

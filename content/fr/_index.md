@@ -1,4 +1,5 @@
 ---
+seoTitle: "Niveau 4 FFVoile en dériveur – Cours et exercices"
 description: "Préparez le niveau 4 FFVoile en dériveur avec les cours de météo, réglages, manœuvres et régate. Évaluez vos acquis avant votre prochaine sortie."
 title: Cours théorique Niveau 4 FFV
 subtitle: "Révisez la théorie, testez vos connaissances et préparez votre prochaine sortie."
@@ -19,6 +20,8 @@ display_share_buttons: true
 {{< /wrapper >}}
 
 ## Cours
+
+[Choisir un parcours de révision]({{< relref "/docs" >}})
 
 {{< wrapper "home_menu" >}}
   {{< home-card "/docs/meteorology" "Météo" "Lire un bulletin et anticiper les changements de temps." "🌦️" >}}

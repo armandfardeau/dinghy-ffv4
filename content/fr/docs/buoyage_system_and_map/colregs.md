@@ -1,4 +1,6 @@
 ---
+description: "Comprenez les règles de route du RIPAM et apprenez à repérer un risque de collision entre deux bateaux."
+seoTitle: "RIPAM – Prévenir les collisions en mer"
 subtitle: "Un autre bateau se rapproche. Apprenez à repérer un risque de collision puis à déterminer lequel des deux bateaux doit s’écarter."
 title: "Éviter les collisions en mer"
 weight: 2

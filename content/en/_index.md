@@ -19,6 +19,8 @@ BookToC: false
 
 ## Lessons
 
+[Choose a study path]({{< relref "/docs" >}})
+
 {{< wrapper "home_menu" >}}
   {{< home-card "/docs/meteorology" "Weather forecast" "Read a forecast and anticipate changes in the weather." "🌦️" >}}
   {{< home-card "/docs/winds" "Winds" "Recognise breezes and the effects of terrain." "💨" >}}

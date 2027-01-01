@@ -1,4 +1,5 @@
 ---
+description: "Entraînez-vous à choisir le type d’appel VHF adapté à la situation et à transmettre une position compréhensible."
 subtitle: "Exercez-vous à choisir le signal adapté à la situation et à transmettre un message clair lors d’une simulation à deux, radio éteinte."
 title: "Transmettre une alerte en VHF"
 practice: 2

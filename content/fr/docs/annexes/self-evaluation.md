@@ -1,4 +1,6 @@
 ---
+description: "Évaluez vos acquis en dériveur et repérez les compétences à travailler avant votre prochaine séance de voile."
+seoTitle: "Quel est mon niveau en dériveur ? Auto-évaluation"
 title: "S'auto-évaluer"
 weight: 1
 BookToC: false
